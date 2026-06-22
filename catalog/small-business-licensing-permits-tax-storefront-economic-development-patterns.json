@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.small_business_licensing_permits_tax_storefront_economic_development_patterns.v1",
+  "patterns": [
+    "Small Business Entity Registration DBA Packet",
+    "EIN Tax ID Registration Packet",
+    "License Permit Inventory Packet",
+    "BOI Reporting Status Packet",
+    "Trademark Name Clearance Packet",
+    "State Local Tax Registration Packet",
+    "Payroll Tax Account Packet",
+    "Zoning Use Occupancy Packet",
+    "Building Tenant Improvement Permit Packet",
+    "Signage Right Of Way Permit Packet",
+    "Sidewalk Cafe Outdoor Dining Permit Packet",
+    "Fire Life Safety Preinspection Packet",
+    "Health Department Food Permit Packet",
+    "Corrective Action Reinspection Packet",
+    "Storefront ADA Barrier Removal Packet",
+    "Workplace Poster Compliance Packet",
+    "Storefront Occupancy Capacity Egress Packet",
+    "Storefront Insurance Certificate Requirements Packet",
+    "Storefront Emergency Preparedness Continuity Packet",
+    "Alcohol Tobacco Permit Packet",
+    "Professional License Roster Packet",
+    "SBDC Counseling Intake Packet",
+    "Grant Incentive Eligibility Packet",
+    "Market Area Demographics Packet",
+    "Federal Contracting Registration Packet"
+  ],
+  "updated_at": "2026-06-10T06:04:50Z"
+}

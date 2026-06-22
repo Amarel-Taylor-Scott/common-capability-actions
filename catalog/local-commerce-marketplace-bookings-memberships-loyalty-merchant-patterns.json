@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.local_commerce_marketplace_bookings_memberships_loyalty_merchant_patterns.v1",
+  "patterns": [
+    "Google Business Profile Location Sync Packet",
+    "Local Hours Holiday Exception Packet",
+    "Local Review Response Packet",
+    "Duplicate Listing Claim Packet",
+    "Local Offer Menu Service Disclosure Packet",
+    "Marketplace Seller Onboarding KYC Tax Packet",
+    "Marketplace Seller Listing Policy Readiness Packet",
+    "Marketplace Buyer Seller Message Safety Packet",
+    "Classified Listing Identity Contact Safety Packet",
+    "Classified Prohibited Item Policy Screen Packet",
+    "Classified Meetup Payment Risk Notice Packet",
+    "Service Availability Slot Packet",
+    "Deposit Cancellation No-Show Packet",
+    "Waitlist Capacity Notification Packet",
+    "Event Ticket Refund Transfer Packet",
+    "Membership Enrollment Consent Profile Packet",
+    "Recurring Membership Billing Packet",
+    "Membership Access Check-In Entitlement Packet",
+    "Loyalty Points Accrual Redemption Packet",
+    "Promotion Coupon Stack Packet",
+    "Gift Card Balance Redemption Packet",
+    "Merchant POS Catalog Price Sync Packet",
+    "Merchant Order Refund Dispute Packet",
+    "Merchant Chargeback Evidence Packet",
+    "Merchant Payout Reconciliation Packet"
+  ],
+  "updated_at": "2026-06-10T05:55:56Z"
+}

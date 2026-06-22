@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.home_organization_junk_removal_donation_recycling_resale_circular_commerce_patterns.v1",
+  "patterns": [
+    "Room Inventory Declutter Plan Packet",
+    "Keep Donate Recycle Discard Packet",
+    "Sensitive Document Data Disposal Packet",
+    "Household Hazardous Item Sort Packet",
+    "Accessibility Safety Path Packet",
+    "Junk Removal Volume Weight Quote Packet",
+    "Junk Removal Heavy Item Labor Safety Packet",
+    "Appliance Refrigerant Recycling Packet",
+    "Mattress Bedbug Bulk Item Packet",
+    "Construction Debris Disposal Packet",
+    "Electronics E-Waste Data Wipe Packet",
+    "Donation Pickup Charity Eligibility Receipt Packet",
+    "Donation Pickup Item Condition Acceptance Packet",
+    "Donation Pickup Tax Acknowledgement 8283 Packet",
+    "Donation Pickup Route Handoff Proof Packet",
+    "Recycling Material Stream Sort Packet",
+    "Battery Lithium Hazard Packet",
+    "Scrap Metal Appliance Packet",
+    "Compost Food Scrap Packet",
+    "Resale Item Listing Condition Disclosure Packet",
+    "Recalled Product Block Packet",
+    "Resale Payment Refund Dispute Packet",
+    "Resale Customer Meetup Pickup Safety Packet",
+    "Repair Reuse Refurbish Packet",
+    "Impact Diversion Receipt Packet"
+  ],
+  "updated_at": "2026-06-10T07:32:54Z"
+}

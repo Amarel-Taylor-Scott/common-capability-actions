@@ -1,0 +1,11 @@
+kind: K8sWorkerActionCard
+name: example-k8s-worker-action
+capability_action_id: example.action
+runtime_class: k8s_job
+completion_policy:
+  backoff_limit: bounded
+  completion_receipt_required: true
+observability:
+  collect_logs: true
+  collect_artifact_refs: true
+  collect_exit_code: true

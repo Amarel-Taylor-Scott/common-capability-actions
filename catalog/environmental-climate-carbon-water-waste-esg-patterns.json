@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.environmental_climate_carbon_water_waste_esg_patterns.v1",
+  "patterns": [
+    "GHG Inventory Boundary Packet",
+    "Scope 2 Market Location Reconciliation Packet",
+    "Scope 3 Supplier Activity Data Packet",
+    "Financed Emissions PCAF Packet",
+    "Offset And REC Retirement Claim Packet",
+    "Physical Climate Risk Asset Screening Packet",
+    "Transition Risk Scenario Packet",
+    "ISSB IFRS S2 Disclosure Packet",
+    "GRI Topic Materiality Packet",
+    "ESRS CSRD Datapoint Packet",
+    "SBTi Target Progress Packet",
+    "EPA Facility Compliance ECHO Packet",
+    "TRI Release Inventory Packet",
+    "RCRA Waste Manifest Packet",
+    "WARM Material Diversion Packet",
+    "Hazardous Waste Generator Status Packet",
+    "USGS Withdrawal Streamflow Risk Packet",
+    "Water Quality Permit Monitoring Packet",
+    "Drinking Water SDWIS Compliance Packet",
+    "Facility Water Efficiency Benchmark Packet",
+    "Portfolio Manager Energy Water Packet",
+    "eGRID Location Factor Packet",
+    "Facility GHGRP FLIGHT Packet",
+    "ESG Data Lineage Assurance Packet",
+    "Double Materiality Stakeholder Packet"
+  ],
+  "updated_at": "2026-06-10T04:59:12Z"
+}

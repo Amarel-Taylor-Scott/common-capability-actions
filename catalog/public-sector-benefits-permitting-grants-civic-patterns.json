@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.public_sector_benefits_permitting_grants_civic_patterns.v1",
+  "patterns": [
+    "Public Sector Identity Proofing Access Packet",
+    "Accessibility Plain-Language Packet",
+    "Benefits Eligibility Intake Evidence Packet",
+    "Coverage Eligibility Verification Packet",
+    "Benefits Claim Status Reconciliation Packet",
+    "Beneficiary Record Reconciliation Packet",
+    "Notice Of Funding Change Packet",
+    "SAM Entity Registration Packet",
+    "Subrecipient Risk Screen Packet",
+    "Award Drawdown Reimbursement Packet",
+    "Grant Performance Report Due Packet",
+    "Vendor Responsibility Packet",
+    "Solicitation Opportunity Packet",
+    "Address Parcel Validation Packet",
+    "Permit Application Completeness Packet",
+    "Plan Review Routing Packet",
+    "Inspection Result Packet",
+    "Violation Notice Packet",
+    "Open311 Duplicate Cluster Packet",
+    "Civic Service Request SLA Packet",
+    "Public Comment Docket Packet",
+    "FOIA Redaction Review Packet",
+    "Constituent Case Intake Packet",
+    "Agency Referral Packet",
+    "Open Data Release Packet"
+  ],
+  "updated_at": "2026-06-10T03:40:24Z"
+}

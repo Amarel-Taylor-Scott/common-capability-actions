@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-done-right.local/schemas/CapabilityAction.v1.schema.json",
+  "title": "CapabilityAction",
+  "type": "object",
+  "required": [
+    "action_id",
+    "display_name",
+    "category",
+    "one_liner",
+    "common_current_implementations",
+    "agent_problem_it_solves",
+    "input_contract",
+    "output_contract",
+    "runtime_classes",
+    "agent_interfaces",
+    "success_criteria",
+    "security_policy",
+    "receipt_fields",
+    "openhubs",
+    "scores",
+    "teleon_fit_score",
+    "source_urls",
+    "integration_status"
+  ],
+  "properties": {
+    "action_id": {"type": "string", "pattern": "^[a-z0-9_.-]+$"},
+    "display_name": {"type": "string"},
+    "category": {"type": "string"},
+    "one_liner": {"type": "string"},
+    "common_current_implementations": {"type": "array", "items": {"type": "string"}},
+    "agent_problem_it_solves": {"type": "string"},
+    "input_contract": {"type": "string"},
+    "output_contract": {"type": "string"},
+    "runtime_classes": {"type": "array", "items": {"type": "string"}},
+    "agent_interfaces": {"type": "array", "items": {"type": "string"}},
+    "deterministic_first_path": {"type": "string"},
+    "fallback_path": {"type": "string"},
+    "success_criteria": {"type": "array", "items": {"type": "string"}},
+    "idempotency_strategy": {"type": "string"},
+    "retry_strategy": {"type": "string"},
+    "dlq_strategy": {"type": "string"},
+    "security_policy": {
+      "type": "object",
+      "required": ["secrets_required", "forbidden"],
+      "properties": {
+        "secrets_required": {"type": "boolean"},
+        "forbidden": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "receipt_fields": {"type": "array", "items": {"type": "string"}},
+    "openhubs": {"type": "array", "items": {"type": "string"}},
+    "scores": {"$ref": "Scoring.v1.schema.json"},
+    "teleon_fit_score": {"type": "integer", "minimum": 10, "maximum": 50},
+    "source_urls": {"type": "array", "items": {"type": "string", "format": "uri"}},
+    "integration_status": {"type": "string"},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.security_ops_resilience_patterns.v1",
+  "patterns": [
+    "CSF Profile Gap Packet",
+    "Security Log Source Coverage Packet",
+    "Detection Rule Sigma Pack Review",
+    "YARA Rule Validation Packet",
+    "OCSF Event Normalization Packet",
+    "Threat Intel STIX TAXII Ingest Packet",
+    "ATT&CK Technique Detection Mapping Packet",
+    "CVE Record Normalization Packet",
+    "NVD Enrichment Receipt",
+    "CVSS v4 Environmental Scoring Packet",
+    "EPSS KEV Prioritization Packet",
+    "CSAF Advisory Ingest Packet",
+    "VEX Affected Status Gate",
+    "OSV Package Advisory Reconcile",
+    "Patch Exception Risk Acceptance Gate",
+    "Remediation SLA Tracking Packet",
+    "Incident Triage Severity Packet",
+    "Containment Action Approval Gate",
+    "Forensic Evidence Chain Packet",
+    "Ransomware Response Readiness Packet",
+    "Post Incident Lessons Learned Packet",
+    "Cyber Resiliency Objective Mapping Packet",
+    "Backup Restore Test Receipt",
+    "Disaster Recovery Runbook Exercise Packet",
+    "Business Continuity Dependency Packet"
+  ],
+  "updated_at": "2026-06-10T01:04:24Z"
+}

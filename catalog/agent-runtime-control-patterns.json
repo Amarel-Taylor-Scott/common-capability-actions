@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.agent_runtime_control_patterns.v1",
+  "patterns": [
+    "OpenAI agent loop tool handoff trace review",
+    "OpenAI guardrail input output policy check",
+    "OpenAI session memory resume review",
+    "OpenAI sandbox manifest permission review",
+    "LangGraph checkpoint thread resume review",
+    "LangGraph interrupt human approval review",
+    "LangGraph stream event trace projection check",
+    "AutoGen team termination policy review",
+    "AutoGen human input handoff review",
+    "CrewAI role goal tool limit review",
+    "CrewAI process delegation replay review",
+    "CrewAI memory context window review",
+    "LlamaIndex tool retrieval plan review",
+    "LlamaIndex workflow event step review",
+    "LlamaIndex memory persistence review",
+    "Semantic Kernel orchestration pattern review",
+    "Semantic Kernel function call schema review",
+    "Haystack tool pipeline contract review",
+    "Pydantic AI dependency output retry review",
+    "MCP tool catalog permission review",
+    "MCP resource root scope review",
+    "smolagents code agent sandbox review",
+    "model gateway budget access guard",
+    "agent trace dataset regression gate",
+    "GenAI span trace receipt"
+  ],
+  "updated_at": "2026-06-09T22:06:11Z"
+}

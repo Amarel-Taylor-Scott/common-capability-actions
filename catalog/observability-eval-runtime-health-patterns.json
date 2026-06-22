@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.observability_eval_runtime_health_patterns.v1",
+  "patterns": [
+    "OTel Collector Pipeline Config Receipt",
+    "OTLP Exporter Delivery Health Receipt",
+    "OTLP Protocol Compatibility Check",
+    "Prometheus Scrape Target Health Snapshot",
+    "Prometheus Recording Rule Lag Check",
+    "OpenMetrics Exposition Contract Check",
+    "Loki Log Label Cardinality Review",
+    "Tempo TraceQL Critical Path Pack",
+    "Jaeger Service Dependency Trace Pack",
+    "Trace Metric Exemplar Correlation Pack",
+    "K8s Probe Failure Evidence Pack",
+    "K8s Event Warning Timeline Pack",
+    "k6 Load Scenario Receipt",
+    "Locust Swarm Result Receipt",
+    "Performance Baseline Regression Gate",
+    "LangSmith Online Eval Rule Receipt",
+    "MLflow GenAI Metric Monitor Receipt",
+    "Phoenix Trace Eval Dataset Promotion",
+    "Ragas Metric Drift Review",
+    "DeepEval Test Suite Receipt",
+    "Promptfoo Matrix Redteam Receipt",
+    "Escalation Policy Coverage Check",
+    "Statuspage Update Review Packet",
+    "GitHub Workflow Log Failure Pack",
+    "Healthcheck Dependency Readiness Gate"
+  ],
+  "updated_at": "2026-06-10T00:43:18Z"
+}

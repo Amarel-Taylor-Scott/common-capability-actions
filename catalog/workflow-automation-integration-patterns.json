@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.workflow_automation_integration_patterns.v1",
+  "patterns": [
+    "Automation Template Intake Packet",
+    "Connector Capability Manifest Packet",
+    "Credential Scope Rotation Packet",
+    "Trigger Event Contract Gate",
+    "Webhook Trigger Validation Packet",
+    "Action Step Side Effect Packet",
+    "Filter Branch Condition Gate",
+    "Loop Batch Fanout Packet",
+    "Human Approval Pause Packet",
+    "Error Handler Route Packet",
+    "Execution History Replay Packet",
+    "Workflow Version Publish Rollback Packet",
+    "No Code Agent Prompt Step Gate",
+    "CRM Lead Routing Packet",
+    "Support Ticket Triage Automation Packet",
+    "Invoice Receipt Sync Packet",
+    "Form Submission Enrichment Packet",
+    "SLA Notification Escalation Packet",
+    "Calendar Meeting Followup Packet",
+    "Slack Approval Workflow Packet",
+    "GitHub Issue PR Automation Packet",
+    "Jira Ticket Transition Policy Packet",
+    "Airtable Record Sync Packet",
+    "Power Automate Connector Policy Packet",
+    "BPMN Process Model Conformance Packet"
+  ],
+  "updated_at": "2026-06-10T01:48:39Z"
+}

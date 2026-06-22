@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.selfstorage_moving_packing_relocation_local_logistics_patterns.v1",
+  "patterns": [
+    "Self-Storage Rental Agreement Unit Access Packet",
+    "Self-Storage Tenant Identity Gate Code Packet",
+    "Self-Storage Prohibited Items Hazmat Packet",
+    "Self-Storage Climate Control Moisture Packet",
+    "Self-Storage Delinquency Lien Auction Packet",
+    "Self-Storage Move-In Inventory Condition Packet",
+    "Self-Storage Unit Lock Cut Access Exception Packet",
+    "Self-Storage Insurance Declared Value Packet",
+    "Self-Storage Facility Safety Fire Access Packet",
+    "Self-Storage Pest Mold Bedbug Claim Packet",
+    "Moving Mover Registration Estimate Packet",
+    "Household Goods Bill of Lading Inventory Packet",
+    "Moving Packing Fragile High Value Packet",
+    "Moving Damage Loss Claim Packet",
+    "Moving Delivery Window Address Change Packet",
+    "Moving Local Route Crew Dispatch Packet",
+    "Moving Heavy Item Stairs Elevator Risk Packet",
+    "Moving Storage-In-Transit Release Packet",
+    "Packing Materials Box Label Hazmat Packet",
+    "Packing Inventory Photo Manifest Packet",
+    "Relocation Change Address Mail Forwarding Packet",
+    "Relocation Accessibility Accommodation Moving Packet",
+    "Local Logistics Pickup Delivery Proof Packet",
+    "Local Logistics Route Dispatch Access Instruction Packet",
+    "Local Logistics Item Chain of Custody Exception Packet"
+  ],
+  "updated_at": "2026-06-10T07:21:27Z"
+}

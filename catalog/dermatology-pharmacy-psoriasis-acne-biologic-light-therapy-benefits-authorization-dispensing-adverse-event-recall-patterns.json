@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.dermatology_pharmacy_psoriasis_acne_biologic_light_therapy_benefits_authorization_dispensing_adverse_event_recall_patterns.v1",
+  "patterns": [
+    "Psoriasis Medication History Packet",
+    "Acne Medication History Packet",
+    "Topical Steroid Counseling Packet",
+    "Calcipotriene Dispense Monitoring Packet",
+    "Psoriasis Biologic Adherence Packet",
+    "Psoriasis Flare Handoff Packet",
+    "Topical Retinoid Start Packet",
+    "Clindamycin Benzoyl Peroxide Packet",
+    "Isotretinoin REMS Readiness Packet",
+    "Isotretinoin Lab Monitoring Packet",
+    "Acne Antibiotic Stewardship Packet",
+    "Adalimumab Psoriasis Handoff Packet",
+    "Secukinumab Injection Handoff Packet",
+    "Ustekinumab Infusion Injection Handoff Packet",
+    "Dermatology Biologic Infection Risk Screen Packet",
+    "Phototherapy Referral Packet",
+    "Home UVB Device Training Packet",
+    "Topical Medication Dispense Education Packet",
+    "Dermatology Biologic Cold Chain Packet",
+    "Phototherapy Benefit Packet",
+    "Psoriasis Biologic Benefit Packet",
+    "Isotretinoin Prior Authorization Packet",
+    "Psoriasis Biologic Prior Authorization Packet",
+    "Isotretinoin Pregnancy Event Packet",
+    "Dermatology Drug Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T12:37:54Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.audiology_hearing_aids_ent_referrals_hearing_benefits_recall_patterns.v1",
+  "patterns": [
+    "Audiology Intake Case History Packet",
+    "Hearing Screening Packet",
+    "Comprehensive Audiogram Packet",
+    "Speech Recognition Assessment Packet",
+    "Tympanometry Middle Ear Packet",
+    "Tinnitus Assessment Referral Packet",
+    "Noise Exposure Conservation Packet",
+    "Pediatric Hearing Screening Packet",
+    "Ear Infection ENT Referral Packet",
+    "Sudden Hearing Loss Triage Packet",
+    "OTC Hearing Aid Eligibility Packet",
+    "Prescription Hearing Aid Fit Verification Packet",
+    "Hearing Aid Device Orientation Packet",
+    "Hearing Aid Follow-Up Adjustment Packet",
+    "Hearing Aid Battery Supplies Reorder Packet",
+    "Hearing Aid Loss Damage Repair Packet",
+    "Assistive Listening Device Packet",
+    "Cochlear Implant Candidacy Referral Packet",
+    "Cochlear Device Mapping Follow-Up Packet",
+    "Balance Dizziness ENT Referral Packet",
+    "Medical Clearance Hearing Aid Packet",
+    "Medicare Hearing Coverage Packet",
+    "Medicaid EPSDT Hearing Packet",
+    "Marketplace Hearing Benefit Packet",
+    "Annual Hearing Check Recall Packet"
+  ],
+  "updated_at": "2026-06-10T09:29:23Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.vision_optometry_ophthalmology_eye_exams_eyewear_benefits_recall_patterns.v1",
+  "patterns": [
+    "Eye Exam Intake Packet",
+    "Visual Acuity Screening Packet",
+    "Refraction Prescription Packet",
+    "Eyeglass Order Fit Packet",
+    "Contact Lens Fit Safety Packet",
+    "Dilated Eye Exam Packet",
+    "Diabetic Eye Exam Recall Packet",
+    "Glaucoma Screening Follow-Up Packet",
+    "Cataract Referral Packet",
+    "Macular Degeneration Monitor Packet",
+    "Dry Eye Follow-Up Packet",
+    "Pediatric Vision Screening Packet",
+    "Low Vision Services Packet",
+    "Eye Injury Triage Packet",
+    "Teleophthalmology Image Review Packet",
+    "Ophthalmology Surgery Prior Authorization Packet",
+    "Ophthalmology Postoperative Follow-Up Packet",
+    "Retinal Imaging Release Packet",
+    "Optometry Practice Referral Packet",
+    "Lens Benefit Order Packet",
+    "Contact Lens Reorder Packet",
+    "Medicaid Vision Coverage Packet",
+    "Medicare Eye Exam Coverage Packet",
+    "Marketplace Vision Coverage Packet",
+    "Annual Eye Exam Recall Packet"
+  ],
+  "updated_at": "2026-06-10T09:22:08Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.fitness_studios_gyms_memberships_classes_personal_training_wellness_events_patterns.v1",
+  "patterns": [
+    "Fitness Studio Facility Accessibility Layout Packet",
+    "Fitness Studio Equipment Safety Maintenance Packet",
+    "Fitness Studio Cleaning Disinfection Schedule Packet",
+    "Fitness Studio Emergency Incident Response Packet",
+    "Fitness Studio Heat Hydration Outdoor Class Packet",
+    "Gym Member Check-In Access Entitlement Packet",
+    "Gym Locker Room Privacy Lost Found Packet",
+    "Gym Pool Sauna Aquatics Safety Packet",
+    "Gym Child Watch Minor Guardian Packet",
+    "Gym Facility Capacity Classroom Packet",
+    "Fitness Membership Pause Cancel Refund Packet",
+    "Fitness Membership Intro Offer Trial Disclosure Packet",
+    "Fitness Membership Contract Waiver Acknowledgement Packet",
+    "Fitness Membership Chargeback Dispute Packet",
+    "Fitness Membership Tax Receipt Revenue Closeout Packet",
+    "Fitness Class Schedule Waitlist Packet",
+    "Fitness Class Attendance No-Show Late Cancel Packet",
+    "Fitness Class Instructor Substitute Credential Packet",
+    "Fitness Class Intensity Readiness Modification Packet",
+    "Fitness Class Media Testimonial Release Packet",
+    "Personal Training Intake Goal Contraindication Packet",
+    "Personal Training Progress Plan Packet",
+    "Personal Training Client Messaging Consent Packet",
+    "Personal Training Injury Incident Referral Packet",
+    "Wellness Event Health Claim Supplement Review Packet"
+  ],
+  "updated_at": "2026-06-10T08:07:02Z"
+}

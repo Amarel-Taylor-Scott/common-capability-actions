@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.food_agriculture_traceability_animal_nutrition_quality_patterns.v1",
+  "patterns": [
+    "FSMA Preventive Controls Food Safety Plan Packet",
+    "FSMA Traceability Lot CTE KDE Packet",
+    "Produce Safety Agricultural Water Packet",
+    "Reportable Food Registry Triage Packet",
+    "Recall Classification And Effectiveness Packet",
+    "Imported Food Prior Notice Entry Packet",
+    "Food Label Nutrition Allergen Claim Packet",
+    "HACCP Critical Control Point Packet",
+    "FSIS Recall Public Health Alert Packet",
+    "FSIS Label Approval Claim Packet",
+    "USDA Organic Certification Compliance Packet",
+    "GAP GHP Audit Readiness Packet",
+    "PACA Supplier Dispute Packet",
+    "Market News Price And Grade Packet",
+    "Pesticide WPS Reentry Interval Packet",
+    "Animal Disease Traceability Movement Packet",
+    "Animal Export Health Certificate Packet",
+    "Herd Health Biosecurity Packet",
+    "Reportable Animal Disease Response Packet",
+    "FoodData Nutrient Claim Packet",
+    "School Meal Pattern Compliance Packet",
+    "EPCIS Food Lot Event Packet",
+    "Cold Chain Temperature Excursion Packet",
+    "Supplier COA Specification Release Packet",
+    "Foreign Material Incident CAPA Packet"
+  ],
+  "updated_at": "2026-06-10T05:08:12Z"
+}

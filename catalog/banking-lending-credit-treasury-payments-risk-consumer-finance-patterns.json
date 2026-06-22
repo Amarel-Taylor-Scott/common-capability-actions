@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.banking_lending_credit_treasury_payments_risk_consumer_finance_patterns.v1",
+  "patterns": [
+    "KYC CIP Customer Identity Packet",
+    "OFAC Sanctions Screening Receipt",
+    "BSA AML Transaction Monitoring Packet",
+    "Customer Due Diligence Risk Refresh Packet",
+    "Deposit Account Opening Disclosure Packet",
+    "Account Balance Transaction Sync Packet",
+    "Statement Reconciliation Exception Packet",
+    "Open Banking Consent Scope Packet",
+    "ACH File Originator Validation Packet",
+    "Same Day ACH Cutoff Limit Packet",
+    "Instant Payment FedNow Readiness Packet",
+    "Wire Transfer Dual Control Packet",
+    "Card Dispute Chargeback Evidence Packet",
+    "PCI Card Data Handling Gate",
+    "Cash Position Liquidity Snapshot",
+    "Bank Counterparty Exposure Packet",
+    "FX Rate Source Hedge Exposure Packet",
+    "Payment Run Approval Packet",
+    "Loan Application Completeness Packet",
+    "Adverse Action Notice Packet",
+    "HMDA LAR Reporting Packet",
+    "Ability To Repay Qualified Mortgage Packet",
+    "Consumer Report Permissible Purpose Packet",
+    "Credit Policy Exception Review Packet",
+    "Fraud Alert Velocity Packet"
+  ],
+  "updated_at": "2026-06-10T04:28:14Z"
+}

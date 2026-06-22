@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.dialysis_center_pharmacy_renal_medications_vascular_access_supplies_benefits_authorization_adverse_event_patient_messaging_recall_patterns.v1",
+  "patterns": [
+    "Dialysis Treatment Medication Reconciliation Packet",
+    "Hemodialysis Schedule Medication Timing Packet",
+    "Missed Treatment Medication Risk Packet",
+    "Intradialytic Heparin Review Packet",
+    "Intradialytic Hypotension Medication Adjustment Packet",
+    "Dialysate Potassium Calcium Order Packet",
+    "Dialyzer Reuse Or Single-Use Packet",
+    "AV Fistula Graft Infection Packet",
+    "Dialysis Catheter Lock Solution Packet",
+    "Dialysis Central Line Catheter Care Packet",
+    "Peritoneal Dialysis Solution Order Packet",
+    "Peritoneal Dialysis Peritonitis Antibiotic Packet",
+    "Peritoneal Dialysis Exit-Site Medication Packet",
+    "ESA Hemoglobin Monitoring Packet",
+    "Dialysis Iron Supplement Protocol Packet",
+    "Sevelamer Meal Timing Packet",
+    "Cinacalcet Calcium Monitoring Packet",
+    "Dialysis Hyperkalemia Action Packet",
+    "Dialysis Renal Dose Adjustment Packet",
+    "ESRD Dialysis Service Coverage Packet",
+    "Home Dialysis Supply Authorization Packet",
+    "Missed Dialysis Treatment Outreach Packet",
+    "Dialysis Access Infection Warning Packet",
+    "Dialysis Medication Event Packet",
+    "Dialysis Drug Device Supply Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T14:34:14Z"
+}

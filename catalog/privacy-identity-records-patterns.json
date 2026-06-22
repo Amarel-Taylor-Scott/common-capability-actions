@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.privacy_identity_records_patterns.v1",
+  "patterns": [
+    "Privacy Framework Profile Packet",
+    "PII Data Inventory Classification Packet",
+    "Data Mapping Processing Activity Packet",
+    "Data Protection Impact Assessment Gate",
+    "Data Minimization Purpose Limitation Gate",
+    "Cross Border Transfer Assessment Packet",
+    "Subject Rights Request Intake Packet",
+    "Deletion Erasure Execution Gate",
+    "Consent Receipt Capture Packet",
+    "Global Privacy Control Signal Packet",
+    "HIPAA PHI Disclosure Minimum Necessary Gate",
+    "CCPA Opt Out Delete Request Packet",
+    "Digital Identity Assurance Packet",
+    "OIDC Claims Scope Minimization Gate",
+    "OAuth Client Scope Review Packet",
+    "SCIM Provisioning Deprovisioning Receipt",
+    "SAML Metadata Certificate Rotation Packet",
+    "WebAuthn Passkey Registration Attestation Packet",
+    "ABAC Policy Decision Receipt",
+    "Zero Trust Policy Evaluation Packet",
+    "Privileged Access Review Gate",
+    "Audit Log Accountability Packet",
+    "Records Retention Schedule Packet",
+    "Legal Hold Disposition Gate",
+    "OSCAL Assessment Results Packet"
+  ],
+  "updated_at": "2026-06-10T00:57:00Z"
+}

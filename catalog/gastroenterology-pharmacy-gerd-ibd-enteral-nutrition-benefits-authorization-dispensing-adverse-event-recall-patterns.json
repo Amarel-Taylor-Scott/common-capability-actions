@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.gastroenterology_pharmacy_gerd_ibd_enteral_nutrition_benefits_authorization_dispensing_adverse_event_recall_patterns.v1",
+  "patterns": [
+    "GERD Medication History Packet",
+    "IBD Medication Reconciliation Packet",
+    "PPI Step-Down Review Packet",
+    "GERD Alarm Symptom Escalation Packet",
+    "Mesalamine Adherence Packet",
+    "IBD Biologic Infusion Handoff Packet",
+    "IBD Immunosuppression Safety Screen Packet",
+    "IBD Flare Medication Handoff Packet",
+    "IBD Steroid Taper Monitoring Packet",
+    "Enteral Formula Order Packet",
+    "Tube Feeding Supply Reorder Packet",
+    "Feeding Tube Device Handoff Packet",
+    "Short Bowel Nutrition Handoff Packet",
+    "PPI Dispense Education Packet",
+    "Mesalamine Dispense Monitoring Packet",
+    "Enteral Formula Storage Expiry Packet",
+    "Enteral Nutrition Benefit Packet",
+    "IBD Biologic Benefit Packet",
+    "PPI Prior Authorization Packet",
+    "IBD Biologic Prior Authorization Packet",
+    "Enteral Formula Authorization Packet",
+    "PPI Adverse Event Packet",
+    "IBD Biologic Infection Event Packet",
+    "Enteral Device Event Packet",
+    "GI Drug Enteral Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T12:15:23Z"
+}

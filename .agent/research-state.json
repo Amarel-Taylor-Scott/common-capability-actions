@@ -1,0 +1,1851 @@
+{
+  "schema": "common-capability-actions.research_state.v1",
+  "loop_command": "/loop 1800 /goal follow docs/architecture/common-capability-actions-side-agent-prompt.md for 5 days. Continue building /home/username/code_projects/common-capability-actions. Each cycle: research one slice, add or improve 10-25 source-backed CapabilityAction entries, update schemas/catalogs/reports/sources/quarantine, preserve all existing data, do not install packages, do not use secrets, do not run cloud/container resources, do not call paid APIs, and stop after one completed batch.",
+  "current_slice": "homeless shelter health medication continuity, benefits, housing, transportation, authorization, adverse-event, messaging, and recall workflows",
+  "last_batch_completed_at": "2026-06-10T16:32:13Z",
+  "catalog_entries": 3896,
+  "quarantine_items": 773,
+  "side_agent_batch_1": {
+    "agent_id": "019eacde-33a3-7601-8848-7e89f213fbae",
+    "nickname": "Hilbert",
+    "reported_new_actions": 25,
+    "reported_quarantine_items": 4,
+    "reconciliation": "Kept 31 local canonical entries and mapped Hilbert's reported action IDs through catalog/alias-map.json."
+  },
+  "batch_2": {
+    "slice": "MCP Registry and read-only agent-facing worker wrappers",
+    "new_actions": 21,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/mcp-tool-patterns.md",
+    "source_focus": [
+      "MCP Registry",
+      "MCP tools",
+      "MCP resources",
+      "MCP prompts",
+      "MCP transports",
+      "MCP authorization",
+      "modelcontextprotocol/servers"
+    ]
+  },
+  "batch_3": {
+    "slice": "n8n workflow templates and common business automation patterns",
+    "new_actions": 20,
+    "new_quarantine_items": 0,
+    "primary_report": "reports/workflow-patterns.md",
+    "source_focus": [
+      "n8n workflow templates",
+      "Zapier workflow templates",
+      "lead capture and enrichment",
+      "support ticket intake",
+      "invoice operations",
+      "payment-failure recovery",
+      "document RAG",
+      "sales outreach",
+      "social publishing",
+      "spreadsheet transforms",
+      "API retry/backoff"
+    ]
+  },
+  "batch_4": {
+    "slice": "schema-bound agent and tool ecosystems",
+    "new_actions": 20,
+    "new_quarantine_items": 0,
+    "primary_report": "reports/llm-skill-patterns.md",
+    "source_focus": [
+      "PydanticAI toolsets and output validation",
+      "BAML reference, tests, retry policies",
+      "Instructor structured-output extraction",
+      "LangGraph stateful graph workflows",
+      "Haystack ComponentTool, PipelineTool, Toolset",
+      "Semantic Kernel plugins",
+      "Claude Skills",
+      "Google ADK function tools",
+      "Atomic Agents schema-bound tools"
+    ]
+  },
+  "batch_5": {
+    "slice": "document processing and RAG ingestion repos",
+    "new_actions": 20,
+    "new_quarantine_items": 0,
+    "primary_report": "reports/document-rag-patterns.md",
+    "source_focus": [
+      "Microsoft MarkItDown",
+      "Docling",
+      "Unstructured partitioning",
+      "Apache Tika",
+      "LangChain RAG",
+      "LlamaIndex loading and ingestion pipeline",
+      "Haystack indexing pipeline",
+      "Chroma collections",
+      "Qdrant collections, points, and payloads",
+      "Milvus insert/upsert/delete",
+      "LanceDB search",
+      "Ragas metrics",
+      "DeepEval faithfulness",
+      "OWASP LLM01 prompt injection"
+    ]
+  },
+  "batch_6": {
+    "slice": "official free/limited LLM endpoint due diligence with quarantine",
+    "new_actions": 15,
+    "new_quarantine_items": 4,
+    "primary_report": "reports/llm-endpoint-due-diligence.md",
+    "source_focus": [
+      "GitHub Models billing, responsible use, and model catalog",
+      "GroqCloud rate limits, OpenAI compatibility, and data-use docs",
+      "Gemini API rate limits, terms, and OpenAI compatibility",
+      "Mistral rate-limit tiers and legal terms",
+      "Cerebras rate limits",
+      "Cloudflare Workers AI overview and pricing",
+      "OpenRouter rate limits",
+      "Hugging Face Inference Providers pricing",
+      "NVIDIA Build and NIM LLM APIs",
+      "Together AI billing credits",
+      "Fireworks pricing and adaptive rate limits",
+      "free-LLM curated lists as discovery-only seeds"
+    ]
+  },
+  "next_slice": "street outreach health medication continuity, benefits, housing, transportation, authorization, adverse-event, messaging, and recall workflows",
+  "starting_places_map": "sources/starting-places.json",
+  "recommended_batch_order": [
+    "AWS Lambda and AWS serverless processing patterns",
+    "Google Cloud Functions and Cloud Run Jobs",
+    "Azure Functions triggers and bindings",
+    "Kubernetes Jobs, CronJobs, and KEDA ScaledJobs",
+    "Knative Functions and Dapr Workflow",
+    "DBOS and Trigger.dev durable background jobs",
+    "MCP Registry and top MCP server metadata",
+    "n8n workflow templates",
+    "Schema-bound agent and tool ecosystems",
+    "Document processing and RAG ingestion repos",
+    "Official free/limited LLM endpoint due diligence with quarantine",
+    "DevOps, security, and compliance worker actions",
+    "Data engineering, warehouse, ELT, reverse-ETL, data quality, lineage, and analytics worker actions",
+    "AI operations, model evaluation, prompt/version management, human review, labeling, feedback, and agent-eval worker actions",
+    "Product analytics, experimentation, feature flags, personalization, recommendation, notifications, and growth worker actions"
+  ],
+  "constraints": {
+    "preserve_existing_data": true,
+    "install_packages": false,
+    "use_secrets": false,
+    "run_cloud_resources": false,
+    "run_containers": false,
+    "call_paid_apis": false
+  },
+  "batch_7": {
+    "slice": "domain-specific business worker actions for finance, legal, healthcare admin, logistics, support, and GTM operations",
+    "new_actions": 20,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/domain-business-worker-actions.md",
+    "source_focus": [
+      "Stripe, QuickBooks, Xero, Plaid finance/accounting workflows",
+      "Docusign, Clio, SEC EDGAR, OFAC legal and compliance workflows",
+      "HL7 FHIR, CMS Blue Button, SMART App Launch healthcare admin workflows",
+      "Zendesk and Intercom support workflows",
+      "HubSpot and Salesforce GTM/CRM workflows",
+      "EasyPost, Shippo, USITC HTS, CBP ACE/CATAIR logistics and trade workflows"
+    ]
+  },
+  "batch_8": {
+    "slice": "DevOps, security, and compliance worker actions across CI/CD, incident response, vulnerability management, audit evidence, and cloud posture",
+    "new_actions": 21,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/devops-security-compliance-worker-actions.md",
+    "source_focus": [
+      "GitHub Actions, checks, deployments, security alerts, SBOMs, attestations, and audit logs",
+      "OSV, SLSA, in-toto, CycloneDX, SPDX, SARIF, and Trivy",
+      "AWS CloudTrail, AWS Config, IAM Access Analyzer, and Security Hub",
+      "Google Cloud Audit Logs and Cloud Asset Inventory",
+      "Azure Activity Log and Resource Graph",
+      "Kubernetes admission controllers, Kubernetes audit logs, Gatekeeper, and Kyverno",
+      "Prometheus Alertmanager, PagerDuty incidents, and OpenTelemetry traces/logs"
+    ]
+  },
+  "batch_9": {
+    "slice": "data engineering, warehouse, ELT, reverse-ETL, data quality, lineage, and analytics worker actions",
+    "new_actions": 20,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/data-engineering-analytics-worker-actions.md",
+    "source_focus": [
+      "Airbyte, dlt, Singer/Meltano, Debezium, Delta Lake, and Databricks CDF",
+      "dbt artifacts, data tests, and source freshness",
+      "Great Expectations checkpoints and validation workflows",
+      "OpenLineage, DataHub, and OpenMetadata",
+      "BigQuery, Snowflake, Apache Iceberg, Airflow, and Dagster",
+      "Census, Hightouch, RudderStack, and Segment tracking plans"
+    ]
+  },
+  "batch_10": {
+    "slice": "AI operations, model evaluation, prompt/version management, human review, labeling, feedback, and agent-eval worker actions",
+    "new_actions": 20,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/ai-operations-evaluation-worker-actions.md",
+    "source_focus": [
+      "LangSmith evaluation, prompts, annotation queues, and feedback",
+      "MLflow model evaluation and registry",
+      "Phoenix experiments and prompt testing",
+      "Langfuse prompt traces and OpenTelemetry GenAI semantic conventions",
+      "Ragas, DeepEval, Promptfoo, and Giskard",
+      "Humanloop, Label Studio, NIST AI RMF, OWASP LLM Top 10, and MLCommons benchmarks"
+    ]
+  },
+  "batch_11": {
+    "slice": "browser automation, public-page crawling, rendered extraction, visual QA, and continuous page monitoring",
+    "new_actions": 21,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/browser-automation-web-extraction-worker-actions.md",
+    "source_focus": [
+      "Playwright screenshots, assertions, network, trace viewer, visual comparisons, accessibility, downloads, and PDF rendering",
+      "Puppeteer screenshots and page interactions",
+      "Selenium waits, windows, and tabs",
+      "Crawlee crawler queues, retries, browser crawling, and storage",
+      "Scrapy crawling, requests/responses, politeness, AutoThrottle, and robots support",
+      "Chrome DevTools Protocol",
+      "Lighthouse CI",
+      "axe-core",
+      "Google Search Central robots.txt guidance"
+    ]
+  },
+  "last_updated": "2026-06-10T16:32:13Z",
+  "current_batch": 158,
+  "capability_action_count": 3896,
+  "source_count": 2365,
+  "quarantine_count": 773,
+  "last_batch": {
+    "batch": 158,
+    "completed_at": "2026-06-10T16:32:13Z",
+    "slice": "homeless shelter health medication continuity, benefits, housing, transportation, authorization, adverse-event, messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/homeless-shelter-health-medication-continuity-benefits-housing-transportation-authorization-adverse-event-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "HUD CoC and HCV; HRSA Find a Health Center; SAMHSA homelessness programs, PATH, Find Help, 988 and treatment options; CMS NEMT; HealthCare.gov special enrollment, prior authorization and appeals; HHS HIPAA; FDA medication errors, MedWatch, drug recalls and safety alerts; DailyMed; RxNorm; MedlinePlus; and Twilio messaging sources",
+      "Homeless shelter health workflows covering intake, health-center referral, crisis resources, treatment referral, infectious-disease follow-up, consent release, care-gap escalation, and discharge handoff",
+      "Shelter medication, benefit, housing, transportation, authorization, adverse-event, messaging and recall workflows covering medication reconciliation, storage, refill, Medicaid/marketplace, CoC, voucher, PATH, transport, specialty auth, medication reactions, reminders, recalls and outbreak notices"
+    ]
+  },
+  "batch_14": {
+    "slice": "identity, auth, permissions, RBAC, SCIM, audit trails, tenant isolation, secrets, and access-governance worker actions",
+    "new_actions": 24,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/identity-access-governance-worker-actions.md",
+    "source_focus": [
+      "OAuth 2.0, OpenID Connect Core, OpenID Connect Discovery, and JSON Web Key standards",
+      "SCIM RFCs, Okta SCIM concepts, and WorkOS Directory Sync",
+      "Auth0 RBAC and JWKS guidance",
+      "Kubernetes RBAC and Secrets",
+      "AWS IAM policy evaluation and Access Analyzer policy validation",
+      "Google Cloud IAM audit logs and Microsoft Entra audit logs",
+      "HashiCorp Vault secrets engines and leases",
+      "GitHub secret scanning and personal access tokens",
+      "Open Policy Agent policy testing and Kubernetes admission control"
+    ]
+  },
+  "batch_15": {
+    "slice": "privacy, data governance, retention, DLP, consent enforcement, and cross-border data worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/privacy-data-governance-worker-actions.md",
+    "source_focus": [
+      "GDPR, CCPA, ICO right-of-access guidance, and NIST Privacy Framework",
+      "Global Privacy Control, Google consent mode, and IAB Europe TCF",
+      "Google Sensitive Data Protection, Amazon Macie, Microsoft Purview DLP, and Presidio",
+      "S3 lifecycle, S3 Object Lock, BigQuery table expiration, and Microsoft Purview retention",
+      "OpenMetadata classification, DataHub tags, OpenLineage, AWS Config rules, and Snowflake column-level security"
+    ]
+  },
+  "batch_16": {
+    "slice": "observability, SRE automation, cost controls, capacity planning, reliability scoring, and runtime optimization worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/observability-sre-cost-runtime-worker-actions.md",
+    "source_focus": [
+      "OpenTelemetry signals and semantic conventions",
+      "Prometheus alerting rules, Alertmanager, Grafana Alerting, and Google SRE SLO alerting",
+      "Google SRE incident response and GitHub Actions workflow logs",
+      "Kubernetes HPA, Kubernetes resource management, and KEDA ScaledObjects",
+      "CloudWatch, Google Cloud Monitoring, Azure Monitor, OpenCost, AWS Compute Optimizer, AWS Budgets, Google Cloud Billing budgets, Azure Cost budgets, and GitHub Actions billing"
+    ]
+  },
+  "batch_17": {
+    "slice": "platform reliability harnesses, rollback automation, chaos/resilience checks, disaster recovery, backup validation, and release governance worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/reliability-release-dr-worker-actions.md",
+    "source_focus": [
+      "Kubernetes deployments, probes, PodDisruptionBudgets, volume snapshots, node drains, and multi-zone best practices",
+      "Argo Rollouts, Flagger, Argo CD sync waves, Flux GitOps, Helm rollback, GitHub environments, and SLSA requirements",
+      "Chaos Mesh, LitmusChaos, AWS Reliability Pillar, Google DR planning, Azure reliability, AWS Backup, Google Backup and DR, Azure Backup, Velero, and etcd recovery"
+    ]
+  },
+  "batch_18": {
+    "slice": "data protection, secrets rotation, certificate lifecycle, key management, policy enforcement, and security operations worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/data-protection-security-ops-worker-actions.md",
+    "source_focus": [
+      "Vault PKI/KV/database secrets, AWS Secrets Manager rotation, AWS KMS/ACM, Google Secret Manager/KMS, Azure Key Vault, OWASP Secrets Management, and NIST SP 800-63B",
+      "cert-manager Certificate resources, Let's Encrypt ACME client guidance, SPIFFE/SPIRE workload identity, and Sigstore cosign signing",
+      "Kyverno ClusterPolicy, Gatekeeper ConstraintTemplates, Kubernetes ValidatingAdmissionPolicy, Falco runtime detection, and GitHub secret scanning alert management"
+    ]
+  },
+  "batch_19": {
+    "slice": "networking, service mesh, API gateways, traffic policy, DNS, ingress, egress, firewall, and connectivity worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/networking-connectivity-worker-actions.md",
+    "source_focus": [
+      "Kubernetes Services, Ingress, NetworkPolicy, DNS, Gateway API, ingress-nginx, and ExternalDNS",
+      "Istio, Linkerd traffic split, Cilium network policy, Envoy xDS, and CoreDNS",
+      "AWS API Gateway, Route 53, security groups, NACLs, ELB target health, WAF, Google firewall rules, Azure NSGs, Cloudflare DNS, and Kong Gateway"
+    ]
+  },
+  "batch_20": {
+    "slice": "storage, object lifecycle, database maintenance, cache operations, search indexes, replication, and stateful platform worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/storage-stateful-worker-actions.md",
+    "source_focus": [
+      "S3, Google Cloud Storage, Azure Blob Storage, S3 Inventory, and S3 Batch Operations",
+      "Kubernetes PersistentVolumes, StorageClasses, VolumeSnapshots, and StatefulSets",
+      "PostgreSQL vacuum/analyze/backup/reindex, RDS backups, DynamoDB TTL/PITR/indexes, Redis, ElastiCache, Elastic, OpenSearch, and MongoDB"
+    ]
+  },
+  "batch_21": {
+    "slice": "message queues, streams, event buses, pub/sub, CDC, webhooks, and event-driven worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/event-driven-worker-actions.md",
+    "source_focus": [
+      "SQS, Pub/Sub, Service Bus, RabbitMQ, SNS, EventBridge, Event Grid, Event Hubs, Kinesis, NATS JetStream, Redis Streams",
+      "CloudEvents, Knative Eventing, Debezium CDC, GitHub and Stripe webhooks",
+      "KEDA ScaledObject/ScaledJob and AWS Lambda event source mappings"
+    ]
+  },
+  "batch_22": {
+    "slice": "workflow engines, durable orchestration, sagas, human approvals, scheduled jobs, and long-running process worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/durable-workflow-worker-actions.md",
+    "source_focus": [
+      "Temporal, Step Functions, Azure Durable Functions, Google Workflows, EventBridge Scheduler, Cloud Scheduler, and Azure Logic Apps",
+      "Kubernetes Jobs/CronJobs, Argo Workflows/CronWorkflows, Airflow, Prefect, and Dagster",
+      "Celery, Inngest, Dapr Workflow/Jobs, DBOS, Trigger.dev, and Camunda user/service tasks"
+    ]
+  },
+  "batch_23": {
+    "slice": "AI agent orchestration, tool-use routing, multi-agent handoffs, memory/state workers, eval loops, and agent runtime control-plane actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/agent-runtime-control-worker-actions.md",
+    "source_focus": [
+      "OpenAI Agents SDK, LangGraph, AutoGen, CrewAI, LlamaIndex, Semantic Kernel, Haystack, Pydantic AI, and smolagents",
+      "MCP tools/resources/roots/authorization, LiteLLM gateway policy, OpenTelemetry GenAI spans, OpenAI evals, LangSmith, and MLflow GenAI evals",
+      "Tool routing, handoffs, memory/checkpoints, sandbox boundaries, model gateway budgets, trace receipts, and eval gates"
+    ]
+  },
+  "batch_24": {
+    "slice": "browser automation agents, computer-use workers, UI testing, visual QA, scraping governance, and web interaction runtime actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/browser-computer-use-worker-actions.md",
+    "source_focus": [
+      "Playwright actionability, screenshots, traces, network interception, API testing, authentication, and best practices",
+      "Selenium/WebDriver, WebDriver BiDi, Chrome DevTools Protocol, Puppeteer, Crawlee, and Scrapy",
+      "Stagehand observe/act/extract, Browser Use cloud/browser sessions, OpenAI computer use, and Anthropic computer use"
+    ]
+  },
+  "batch_25": {
+    "slice": "document intelligence, multimodal extraction, OCR, PDF/table/image workers, and evidence-backed document processing actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/document-intelligence-worker-actions.md",
+    "source_focus": [
+      "Docling, MarkItDown, Apache Tika, Tesseract, OCRmyPDF, PyMuPDF, pdfplumber, Camelot, tabula-py, Unstructured, PaddleOCR, and EasyOCR",
+      "Amazon Textract, Google Document AI, and Azure Document Intelligence as managed-service runtime adapters",
+      "Document conversion, OCR, page geometry, table extraction, chunk lineage, quality routing, and human-review gates"
+    ]
+  },
+  "batch_26": {
+    "slice": "knowledge graph, entity resolution, reconciliation, source authority, and context-quality worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/knowledge-graph-reconciliation-worker-actions.md",
+    "source_focus": [
+      "W3C RDF, SPARQL, SHACL, PROV-O, JSON-LD, and Schema.org standards",
+      "RDFLib, Apache Jena, pySHACL, Neo4j GraphRAG, OpenLineage, DataHub, and OpenMetadata",
+      "Splink, Dedupe, recordlinkage, OpenRefine, Great Expectations, and Soda quality checks"
+    ]
+  },
+  "batch_27": {
+    "slice": "search, crawling, retrieval, indexing, and source-monitoring worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/search-crawl-retrieval-worker-actions.md",
+    "source_focus": [
+      "Robots, sitemaps, HTTP caching, Atom, and WebSub source-monitoring standards",
+      "Scrapy, Crawlee, Playwright, Crawl4AI, Trafilatura, Common Crawl, Heritrix, and Nutch",
+      "Elastic, OpenSearch, Lucene, Meilisearch, Typesense, Qdrant, Milvus, Weaviate, pgvector, Haystack, and LlamaIndex"
+    ]
+  },
+  "batch_28": {
+    "slice": "observability, evals, benchmark, incident, telemetry, and runtime-health worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/observability-eval-runtime-health-worker-actions.md",
+    "source_focus": [
+      "OpenTelemetry Collector/OTLP/semantic conventions, Prometheus/OpenMetrics, Loki/Tempo/Jaeger",
+      "Kubernetes probes/events, k6, Locust, GitHub Actions logs",
+      "LangSmith, MLflow, Phoenix, Ragas, DeepEval, Promptfoo, PagerDuty, and Statuspage"
+    ]
+  },
+  "batch_29": {
+    "slice": "identity, access, secrets, policy, compliance, and security-review worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/identity-policy-compliance-security-worker-actions.md",
+    "source_focus": [
+      "OAuth introspection/revocation, WebAuthn, SAML, OIDC logout, Conditional Access, and PIM",
+      "Cedar, Verified Permissions, OPA, Access Analyzer, IAM Recommender, SpiceDB",
+      "Vault, External Secrets, SOPS, OSCAL, NIST, CIS, SLSA, Sigstore, SPDX, and CycloneDX"
+    ]
+  },
+  "batch_30": {
+    "slice": "finance, billing, payments, invoicing, tax, procurement, and accounting worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/finance-procurement-accounting-worker-actions.md",
+    "source_focus": [
+      "Stripe, Plaid, Xero, QuickBooks, Odoo, Lago, OpenMeter",
+      "Peppol, ISO 20022, IRS W-9/1099/TIN, Stripe Tax",
+      "Coupa procurement, AP bills, POs, supplier onboarding, GL, period close, and bank reconciliation"
+    ]
+  },
+  "batch_31": {
+    "slice": "sales, marketing, CRM, growth, customer-success, and revenue-operations worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/sales-marketing-crm-success-worker-actions.md",
+    "source_focus": [
+      "Salesforce and HubSpot CRM objects, associations, owners, duplicate management, and marketing events",
+      "Mailchimp campaigns/list members, Braze messages/user tracking, and Google Ads conversions/Customer Match",
+      "Zendesk tickets/webhooks and Intercom conversations/webhooks for customer-success and support signals"
+    ]
+  },
+  "batch_32": {
+    "slice": "HR, recruiting, payroll, workforce, learning, and people-ops worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/hr-recruiting-payroll-peopleops-worker-actions.md",
+    "source_focus": [
+      "Greenhouse, Lever, Ashby, BambooHR, and Gusto for ATS/HRIS/payroll patterns",
+      "SCIM, Microsoft Graph, Okta, GitHub organization membership, and Google Calendar for identity/access/scheduling workflows",
+      "Canvas, Microsoft Graph Education, IRS W-4, USCIS I-9, DOL FLSA, and DOL FMLA for training, tax, employment, wage/hour, and leave evidence"
+    ]
+  },
+  "batch_33": {
+    "slice": "legal, contracts, procurement-adjacent operations, corporate governance, and board-ops worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/legal-contracts-governance-boardops-worker-actions.md",
+    "source_focus": [
+      "Docusign, Dropbox Sign, Acrobat Sign, Clio, and Google Vault for contract/e-signature/legal-hold patterns",
+      "Companies House, SEC EDGAR, Microsoft Graph events/files, and Open Contracting for governance/procurement evidence",
+      "SPDX specification/license list and GitHub Licenses API for open-source license obligation packets"
+    ]
+  },
+  "batch_34": {
+    "slice": "insurance, risk, claims, underwriting, real estate, facilities, and asset-management worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/insurance-risk-realestate-facilities-asset-worker-actions.md",
+    "source_focus": [
+      "NAIC and ACORD for insurance policy, claim, underwriting, and schema patterns",
+      "FEMA, NWS, NOAA Storm Events, and USGS for hazard, catastrophe, weather, and earthquake evidence",
+      "RESO and MISMO for real estate/listing/mortgage payload patterns",
+      "ENERGY STAR, EPA ECHO, OSHA, Open311, and Snipe-IT for facilities, safety, environmental, and asset operations"
+    ]
+  },
+  "batch_35": {
+    "slice": "manufacturing, supply chain, warehouse, field service, fleet, and IoT worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/manufacturing-supplychain-fleet-iot-worker-actions.md",
+    "source_focus": [
+      "GS1 EPCIS/CBV for supply-chain visibility, lot genealogy, disposition, recall, and warehouse event patterns",
+      "MTConnect, OPC UA, NISTIR 8183, MQTT, Sparkplug, SensorThings, and ThingsBoard for manufacturing and IoT telemetry patterns",
+      "GTFS Realtime, GeoJSON, Open311, and Snipe-IT for fleet, geofence, field-service, and asset/parts readiness patterns"
+    ]
+  },
+  "batch_36": {
+    "slice": "retail, ecommerce, marketplace, merchandising, returns, and omnichannel operations worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/retail-ecommerce-marketplace-omnichannel-worker-actions.md",
+    "source_focus": [
+      "Shopify, BigCommerce, Square, and Amazon SP-API for order, inventory, catalog, fulfillment, return, and POS/omnichannel patterns",
+      "eBay Inventory, Google Merchant, Schema.org Product/Offer, Google product structured data, and GS1 Digital Link for marketplace listing and product-feed validation",
+      "Stripe and Square payment/refund docs for payment capture, refund approval, and dispute/financial evidence patterns"
+    ]
+  },
+  "batch_37": {
+    "slice": "travel, hospitality, reservations, ticketing, events, and guest operations worker actions",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/travel-hospitality-ticketing-guestops-worker-actions.md",
+    "source_focus": [
+      "IATA NDC/ONE Record and Amadeus for flight offer, price, booking, seat, baggage, status, order management, and cargo linkage patterns",
+      "Google Hotel ARI, Mews Connector, Oracle Hospitality, OpenTravel, and Schema.org reservations for lodging, room inventory, guest, check-in, restaurant, and hotel operations patterns",
+      "Ticketmaster Discovery/Partner APIs, Google Calendar Events, Schema.org Event/Ticket/Reservation, and Stripe payment/refund docs for event/ticket/calendar/payment patterns"
+    ]
+  },
+  "batch_38": {
+    "slice": "education, campus operations, student services, grants, research administration, and academic workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/education-campus-grants-research-worker-actions.md",
+    "source_focus": [
+      "1EdTech OneRoster, LTI, and Caliper for roster, tool launch, gradebook, and learning analytics patterns",
+      "Google Classroom/Admin/Calendar, Microsoft Graph Education, Canvas, Moodle, and Ed-Fi for LMS, SIS, account, assignment, course, and campus runtime patterns",
+      "FERPA and WCAG for student privacy, disclosure, record, accessibility, and content-conformance governance",
+      "Grants.gov, NIH RePORTER, ORCID, Crossref, DataCite, ROR, OpenAlex, IPEDS, and College Scorecard for grant and research-administration identifier and public-data patterns"
+    ]
+  },
+  "batch_39": {
+    "slice": "media, publishing, creator ops, content provenance, rights, moderation, and editorial workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/media-publishing-creator-provenance-rights-worker-actions.md",
+    "source_focus": [
+      "WordPress, Ghost, Contentful, and Sanity for CMS publishing, content models, media assets, and editorial state transitions",
+      "YouTube, Vimeo, schema.org, and Google structured data for video metadata, captions, thumbnails, and rich media publication receipts",
+      "C2PA, IPTC, Creative Commons, and Google image license metadata for provenance, rights, attribution, and media identity verification",
+      "ActivityPub, Mastodon reports, Google Vision SafeSearch, and Web Annotation for moderation, safety preflight, federated reports, and editorial review packets"
+    ]
+  },
+  "batch_40": {
+    "slice": "energy, utilities, climate, grid operations, sustainability, and environmental compliance workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/energy-utilities-climate-environment-worker-actions.md",
+    "source_focus": [
+      "EIA, Elexon, NERC, OpenADR, Green Button, and ENERGY STAR for utility usage, demand response, grid data, reliability, and building benchmarking patterns",
+      "NOAA Climate Data Online, NASA POWER, and NREL for climate, meteorology, solar, renewable-resource, and load-forecast feature packets",
+      "GHG Protocol, EPA Scope 1/2 guidance, eGRID, RECs, and green power market guidance for emissions inventories, Scope 2 accounting, and renewable claims",
+      "EPA ECHO, AQS, AirNow, GHGRP, and USGS Water Services for facility compliance, air quality, greenhouse gas, water, and exceedance review packets"
+    ]
+  },
+  "batch_41": {
+    "slice": "agriculture, food systems, land use, forestry, water management, and natural-resource operations workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/agriculture-food-land-forestry-water-worker-actions.md",
+    "source_focus": [
+      "USDA NASS QuickStats, Cropland Data Layer, NRCS Soil Data Access, ERS APIs, and AMS Market News for agriculture statistics, crop cover, soils, farm economics, and market reports",
+      "USDA FoodData Central and openFDA food enforcement for food nutrient profiles, recall evidence, and lot-trace review candidates",
+      "USGS NLCD and Landsat STAC, NASA FIRMS, LANDFIRE, USFS FIA/Data Archive, and GBIF for land cover, fire, forestry, biodiversity, and habitat evidence packets",
+      "USGS Water Services, Water Quality Portal, EPA WATERS, and FAOSTAT for water, watershed, food/agriculture, and natural-resource data workflows"
+    ]
+  },
+  "batch_42": {
+    "slice": "telecommunications, media delivery, edge networks, CDN, streaming operations, and communications compliance workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/telecom-cdn-streaming-compliance-worker-actions.md",
+    "source_focus": [
+      "AWS CloudFront, Cloudflare, Fastly, Google Cloud CDN, Azure CDN, HTTP caching, HTTP semantics, QUIC, and HTTP/3 for edge delivery, cache, route, and protocol patterns",
+      "RFC 8216 HLS, Apple HLS, W3C Media Source Extensions, WebRTC, WebRTC Stats, and OpenTelemetry HTTP semantic conventions for streaming and real-time media telemetry",
+      "Twilio Messaging and compliance documentation for messaging resources, consent, opt-out, delivery status, A2P 10DLC, sender verification, and compliance gates",
+      "FCC call authentication, robocall mitigation, broadband data collection, and GSMA Open Gateway for communications-provider compliance and network API patterns"
+    ]
+  },
+  "batch_43": {
+    "slice": "gaming, interactive entertainment, app stores, digital goods, virtual worlds, and live operations workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/gaming-appstores-digitalgoods-liveops-worker-actions.md",
+    "source_focus": [
+      "Apple App Store Connect, Google Play Developer API, Google Play Billing, and Play Games Services for app-store, release, purchase, review, and game-services workflows",
+      "Steamworks Web API, Microtransactions, Inventory, and SteamPipe for PC store, commerce, item economy, build, depot, and release patterns",
+      "PlayFab, Unity services, Unity Cloud Code, Epic Online Services, and Roblox Open Cloud for LiveOps, economy, multiplayer, server authority, UGC, and game backend patterns",
+      "Discord, Twitch, glTF, OpenXR, WebXR, IARC, and ESRB for community, stream, virtual-world asset, XR capability, and ratings/compliance workflows"
+    ]
+  },
+  "batch_44": {
+    "slice": "public sector, civic services, permitting, elections, emergency management, and grants administration workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/public-sector-civic-grants-emergency-worker-actions.md",
+    "source_focus": [
+      "Grants.gov, SAM.gov, and USAspending for grant, procurement, entity, exclusion, opportunity, award, and reporting workflows",
+      "Regulations.gov and Federal Register for docket, comment, rulemaking, public inspection, and legal-status monitoring workflows",
+      "Login.gov, Vote.gov, EAC, and CISA for identity assurance, election administration, voting system certification, and election incident workflows",
+      "NWS, Open311, Census geocoding, Data.gov, FedRAMP, and FEMA for emergency, civic service, geospatial, open-data, marketplace, and alerting workflows"
+    ]
+  },
+  "batch_45": {
+    "slice": "education, workforce development, credentialing, admissions, student services, and learning operations workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/education-workforce-credentialing-worker-actions.md",
+    "source_focus": [
+      "Ed-Fi, CEDS, OneRoster, LTI, Classroom, Microsoft Graph Education, Canvas, and Moodle for student data, roster, LMS, classroom, and tool-integration workflows",
+      "Student Privacy, Caliper, xAPI, and CASE for FERPA/privacy, analytics, learning record, and competency-alignment workflows",
+      "Open Badges, CLR, and CTDL for digital credential, learner-record, and credential registry workflows",
+      "College Scorecard, IPEDS, O*NET, CareerOneStop, and Federal Student Aid for admissions, workforce, advising, program-fit, and financial-aid context workflows"
+    ]
+  },
+  "batch_46": {
+    "slice": "scientific research, labs, grants, clinical studies, instrumentation, and research data management workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/scientific-research-labs-clinical-worker-actions.md",
+    "source_focus": [
+      "ClinicalTrials.gov, NIH clinical-trial policies, FHIR ResearchStudy, CDISC SDTM, and Define-XML for clinical-study registry, metadata, and conformance workflows",
+      "NCBI E-utilities, BioSample, SRA, GenBank, NIH DMS, and NIH public-access policies for research data, sequence archives, literature, and compliance workflows",
+      "NSF PAPPG and award search for proposal, budget, and award portfolio workflows",
+      "DataCite, Zenodo, RO-Crate, CWL, CFF, FAIR principles, protocols.io, openFDA, and NIST NVLAP for repository, reproducibility, public-data, protocol, and laboratory quality workflows"
+    ]
+  },
+  "batch_47": {
+    "slice": "research compute, HPC, notebooks, bioinformatics, ML experiments, simulation, and artifact provenance workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/research-compute-hpc-ml-artifacts-worker-actions.md",
+    "source_focus": [
+      "Jupyter, Papermill, and notebook formats for notebook automation and notebook-to-batch promotion workflows",
+      "Slurm, Lmod, MPI, Dask, Ray, Kubernetes Jobs, PyTorch, and TensorFlow for HPC and distributed compute workflows",
+      "Nextflow, nf-core, Snakemake, OpenWDL, Kubeflow, and Bioconda for research workflow and bioinformatics runtime workflows",
+      "MLflow, DVC, OpenLineage, W3C PROV, OCI image spec, CycloneDX, and CFF for experiment and artifact provenance workflows"
+    ]
+  },
+  "batch_48": {
+    "slice": "AI governance, model risk, benchmark operations, eval harnesses, red-team review, and deployment approval workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/ai-governance-eval-risk-worker-actions.md",
+    "source_focus": [
+      "NIST AI RMF, NIST GenAI Profile, NIST Dioptra, ISO 42001, EU AI Act, and SR 11-7 for governance, model risk, and deployment approval workflows",
+      "OWASP LLM Top 10 and MITRE ATLAS for red-team, prompt-injection, adversarial-ML, and LLM application threat-model workflows",
+      "OpenAI Evals, Inspect, HELM, MLCommons AILuminate, Fairlearn, AIF360, and ART for eval harness, benchmark, fairness, and robustness workflows",
+      "Hugging Face model/dataset cards, MLflow, OpenLineage, and NIST SSDF for model inventory, system-card, provenance, supplier, and release evidence workflows"
+    ]
+  },
+  "batch_49": {
+    "slice": "privacy engineering, data protection, consent, identity, access governance, and records retention workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/privacy-identity-records-worker-actions.md",
+    "source_focus": [
+      "NIST Privacy Framework, SP 800-122, GDPR, CPPA, HIPAA, ISO 27701, Consent Receipt, and GPC for privacy engineering, consent, rights, and data protection workflows",
+      "NIST SP 800-63, OAuth, OIDC, SCIM, SAML, and WebAuthn for identity, federation, provisioning, and authentication workflows",
+      "NIST SP 800-53, SP 800-162, SP 800-207, OPA, and OSCAL for access governance, ABAC, zero trust, audit, and control-evidence workflows",
+      "NARA records management and general records schedules for retention, disposition, legal hold, and records lifecycle workflows"
+    ]
+  },
+  "batch_50": {
+    "slice": "security operations, vulnerability management, incident response, resilience, backup, and disaster recovery workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/security-ops-resilience-worker-actions.md",
+    "source_focus": [
+      "NIST CSF, SP 800-61, SP 800-40, SP 800-184, SP 800-34, SP 800-92, SP 800-86, and SP 800-53 for security operations, incident response, patch, recovery, log, forensic, and control workflows",
+      "CISA KEV, CISA response playbooks, CISA ransomware guide, NVD, CVE, FIRST CVSS, and FIRST EPSS for vulnerability prioritization and response workflows",
+      "OASIS CSAF/STIX/TAXII, MITRE ATT&CK, Sigma, YARA, OCSF, OSV, OpenVEX, and CycloneDX for advisory, threat-intel, detection, event normalization, package vulnerability, VEX, and SBOM/VEX workflows",
+      "Backup restore tests, DR runbook exercises, business continuity dependency maps, ransomware readiness, and cyber-resiliency objectives for recovery assurance workflows"
+    ]
+  },
+  "batch_51": {
+    "slice": "secure SDLC, software supply chain, artifact signing, release engineering, dependency governance, and provenance workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/secure-sdlc-supply-chain-worker-actions.md",
+    "source_focus": [
+      "NIST SSDF, CISA Secure by Design, OWASP SAMM, and OWASP ASVS for secure SDLC, design, review, and release workflow gates",
+      "GitHub dependency graph, Dependabot alerts, secret scanning, Renovate, OSV Scanner, OSV schema, OpenSSF Scorecard, and package analysis for dependency and repository governance workflows",
+      "CycloneDX, SPDX, OWASP Dependency-Track, CSAF, and OpenVEX for SBOM, license, advisory, vulnerability, and exploitability workflows",
+      "SLSA, in-toto, Sigstore/Cosign/Fulcio/Rekor, GitHub artifact attestations, OCI image spec, npm provenance, and PyPI trusted publishing for artifact provenance, signing, release, and package-publishing workflows"
+    ]
+  },
+  "batch_52": {
+    "slice": "observability, telemetry, SLOs, incident analytics, cost governance, and runtime optimization workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/observability-cost-runtime-worker-actions.md",
+    "source_focus": [
+      "OpenTelemetry, OTLP, semantic conventions, W3C Trace Context, OpenMetrics, Prometheus, Loki, Pyroscope, and CloudEvents for telemetry, query, trace, log, metric, profile, and event workflows",
+      "OpenSLO, Prometheus rules, PromQL, and NIST incident guidance for SLO, SLI, alerting, burn-rate, and post-incident analytics workflows",
+      "OpenCost, OpenCost specification, FinOps Framework, and FOCUS for cost allocation, anomaly, unit economics, showback, and chargeback workflows",
+      "Kubernetes requests/limits, HPA, VPA, ResourceQuota, KEDA ScaledObject/ScaledJob, and OpenLineage for runtime optimization, capacity, autoscaling, and lineage-aware operations workflows"
+    ]
+  },
+  "batch_53": {
+    "slice": "platform engineering, internal developer platforms, golden paths, service catalogs, scorecards, and developer experience workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/platform-engineering-devex-worker-actions.md",
+    "source_focus": [
+      "CNCF platform whitepaper and maturity model for platform product, maturity, adoption, self-service, and measurement workflows",
+      "Backstage catalog, descriptor format, annotations, templates, TechDocs, permissions, and Kubernetes plugin for IDP, service catalog, template, docs, and runtime visibility workflows",
+      "GitHub CODEOWNERS, rulesets, environments, DORA Four Keys, devcontainers, OpenAPI, AsyncAPI, and OpenSSF Scorecard for ownership, guardrails, delivery metrics, developer environments, and API contract workflows",
+      "Kubernetes, OpenTelemetry, OpenSLO, SLSA, NIST SSDF, OpenCost, and FinOps for runtime health, SLOs, provenance, secure SDLC, cost, and platform scorecard workflows"
+    ]
+  },
+  "batch_54": {
+    "slice": "AI agent operations, tool governance, prompt lifecycle, autonomous workflow controls, and human approval workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/agent-ops-tool-governance-worker-actions.md",
+    "source_focus": [
+      "MCP specification, tools, resources, prompts, authorization, elicitation, and sampling for agent tool governance workflows",
+      "Claude Code settings, hooks, subagents, skills, and security docs for local agent permissions and reusable skill governance",
+      "LangGraph and Temporal docs for human approval interrupts, persistent workflow state, streaming observability, signals, updates, retries, timeouts, and cancellations",
+      "OWASP, NIST, Promptfoo, and Langfuse docs for agentic threat controls, prompt lifecycle, red-team triage, eval matrices, tracing, and prompt management"
+    ]
+  },
+  "batch_55": {
+    "slice": "workflow automation templates, integration platforms, no-code agent workflows, and business process automation workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/workflow-automation-integration-worker-actions.md",
+    "source_focus": [
+      "n8n, Zapier, Make, Pipedream, Activepieces, Airtable, Power Automate, Workato, and Apps Script docs for workflow templates, connectors, credentials, triggers, webhooks, actions, executions, and error handling",
+      "Slack workflows, Jira Automation, HubSpot workflows, Salesforce Flow Builder, GitHub Actions, and Camunda BPMN for business process automation, approvals, tickets, CRM, repo workflows, and process conformance",
+      "No-code AI workflow docs for prompt/tool/memory/output-schema gates before LLM outputs drive connector side effects"
+    ]
+  },
+  "batch_56": {
+    "slice": "data integration connectors, ETL and ELT pipelines, reverse ETL, CDC, sync reliability, and data quality workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/data-integration-quality-worker-actions.md",
+    "source_focus": [
+      "Airbyte, dlt, Meltano, Singer, dbt, Dagster, Prefect, and Airflow docs for connector, incremental, backfill, source freshness, data test, and orchestration workflow patterns",
+      "Debezium, Kafka Connect, and NiFi docs for CDC, connector config, offsets, lag, provenance, queues, and replay behavior",
+      "OpenLineage, DataHub, OpenMetadata, Great Expectations, Soda, Hightouch, and Census docs for lineage, metadata ingestion, quality incidents, validation checks, and reverse ETL workflows"
+    ]
+  },
+  "batch_57": {
+    "slice": "knowledge management, document repositories, enterprise search, RAG operations, semantic indexing, and retrieval quality workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/knowledge-rag-retrieval-worker-actions.md",
+    "source_focus": [
+      "Microsoft Graph, Google Drive, Confluence, and Notion docs for repository connectors, ACLs, deltas, tombstones, content metadata, and enterprise search workflows",
+      "Unstructured, LlamaIndex, LangChain, Haystack, and OpenAI docs for document partitioning, nodes/chunks, text splitting, embeddings, retrieval, and RAG ingestion patterns",
+      "Elasticsearch, OpenSearch, Weaviate, Qdrant, Milvus, Pinecone, Chroma, and Ragas docs for vector/hybrid retrieval, relevance judgments, eval metrics, context grounding, and search quality workflows"
+    ]
+  },
+  "batch_58": {
+    "slice": "customer support knowledge bases, help centers, ticket deflection, support QA, escalation, and customer-success workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/support-customer-success-worker-actions.md",
+    "source_focus": [
+      "Zendesk, Intercom, Freshdesk, Help Scout, HubSpot, and Salesforce docs for help-center articles, tickets, conversations, macros, AI content, saved replies, and support KB workflows",
+      "Zendesk/Freshdesk/Jira SLA and automation docs for SLA breach, escalation, triggers, automations, and ticket routing workflows",
+      "Help Scout reports, Zendesk satisfaction ratings, Gainsight scorecards, HubSpot/Salesforce customer records for support QA, CSAT, customer health, renewal, and customer-success workflows"
+    ]
+  },
+  "batch_59": {
+    "slice": "sales operations, revenue operations, account research, prospecting, enrichment, CRM hygiene, and pipeline workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/sales-revops-pipeline-worker-actions.md",
+    "source_focus": [
+      "Salesforce, HubSpot, and Pipedrive docs for CRM lead/contact/account/opportunity/deal/person/company/activity/pipeline objects and sales lifecycle workflows",
+      "People Data Labs, Apollo, ZoomInfo, Outreach, and Salesloft docs for prospecting, enrichment, account search, engagement, cadence/sequence, and contact provenance workflows",
+      "CRM hygiene and RevOps workflows covering dedupe, owner assignment, field mappings, campaign attribution, forecasting, required-field completeness, and pipeline quality receipts"
+    ]
+  },
+  "batch_60": {
+    "slice": "marketing operations, campaigns, attribution, lifecycle messaging, consent, analytics, and growth experimentation workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/marketing-growth-worker-actions.md",
+    "source_focus": [
+      "HubSpot, Mailchimp, Klaviyo, Braze, and Customer.io docs for campaigns, lists, profiles, lifecycle journeys, marketing email, forms, events, and channel automation",
+      "Segment, GA4, Google Ads, Meta, and LinkedIn docs for event tracking, measurement protocol, conversion payloads, dedupe, attribution, and analytics reporting",
+      "Amplitude, Optimizely, and LaunchDarkly docs for experiments, variations, assignments, guardrails, and growth decision workflows"
+    ]
+  },
+  "action_count": 3896,
+  "batch_61": {
+    "slice": "product analytics, onboarding, activation funnels, feature adoption, in-app messaging, retention, and product-led growth workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/product-growth-worker-actions.md",
+    "source_focus": [
+      "PostHog, Mixpanel, Statsig, Firebase, Segment, and GA4 docs for product analytics events, funnels, retention, cohorts, identity, surveys, and in-app messaging",
+      "LaunchDarkly, PostHog, Statsig, Firebase Remote Config, Firebase A/B Testing, and Optimizely docs for feature flags, rollouts, experiments, variants, exposure, and guardrail workflows",
+      "Product-led growth workflows covering activation scorecards, trial health, PQL handoffs, churn-risk signals, self-serve upgrade prompts, and PLG operating reviews"
+    ]
+  },
+  "batch_62": {
+    "slice": "billing, subscription, entitlement, usage metering, pricing, invoicing, and revenue retention workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/billing-subscription-worker-actions.md",
+    "source_focus": [
+      "Stripe, Chargebee, Paddle, RevenueCat, and Metronome docs for subscriptions, products/prices, entitlements, usage metering, invoices, webhooks, customer portals, and revenue recovery",
+      "Billing workflows covering subscription lifecycle, usage event idempotency, invoice state, payment failure, dunning, cancellation/retention, discounts, credits, refunds, and renewal risk",
+      "Access-control workflows covering entitlements, product access, pause/resume, trial conversion, customer portal boundaries, and entitlement drift audits"
+    ]
+  },
+  "batch_63": {
+    "slice": "procurement, vendor management, spend approvals, purchase orders, contracts, and accounts payable workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/procurement-ap-worker-actions.md",
+    "source_focus": [
+      "QuickBooks, Xero, NetSuite, Coupa, SAP Ariba, Bill.com, Ramp, DocuSign, and AWS Textract official docs for procurement, vendor, PO, AP, contract, and invoice extraction workflows",
+      "Procurement workflows covering vendor onboarding, spend requests, approval routing, budgets, requisitions, purchase orders, and contract signature/renewal evidence",
+      "AP workflows covering invoice capture, coding, three-way match, approval, payment runs, payment exceptions, expenses, card coding, accruals, ERP sync, and AP close"
+    ]
+  },
+  "batch_64": {
+    "slice": "inventory, warehouse operations, order fulfillment, returns, logistics, and supply-chain exception workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/inventory-logistics-worker-actions.md",
+    "source_focus": [
+      "Shopify, Square, BigCommerce, EasyPost, Shippo, AfterShip, NetSuite, and Odoo official docs for inventory, orders, fulfillment, returns, tracking, shipments, transfers, and warehouse workflows",
+      "Inventory workflows covering SKU master data, location/bin mapping, reconciliation, cycle counts, replenishment, receiving, holds, adjustments, channel sync, and traceability",
+      "Fulfillment and logistics workflows covering allocation, pick/pack, labels, tracking, delivery exceptions, returns, refunds/exchanges, stockouts, transfers, and supply-chain exception review"
+    ]
+  },
+  "batch_65": {
+    "slice": "manufacturing, work orders, maintenance, quality control, field service, and asset operations workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/manufacturing-assets-worker-actions.md",
+    "source_focus": [
+      "Odoo, NetSuite, Microsoft Dynamics, Salesforce, ServiceNow, IBM Maximo, Fiix, MaintainX, UpKeep, and ISO official docs for manufacturing, quality, maintenance, field service, and asset operations",
+      "Manufacturing workflows covering BOMs, routings, work order release, material availability, capacity, component issue, operations, scrap/rework, finished goods, and lot genealogy",
+      "Quality, maintenance, and field-service workflows covering inspections, CAPA, calibration, asset master data, PM schedules, triage, safety lockout, dispatch, route scheduling, service completion, and lifecycle cost"
+    ]
+  },
+  "batch_66": {
+    "slice": "facilities, workplace operations, physical security, visitor management, access control, and environmental health and safety workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/facilities-security-ehs-worker-actions.md",
+    "source_focus": [
+      "Microsoft Graph Places/Rooms, Google Admin resources, Envoy, Kisi, Brivo, Openpath, Verkada, Meraki, SafetyCulture, OSHA, ISO, ServiceNow, and NIST docs for workplace, physical security, access control, visitor, and EHS workflows",
+      "Facilities workflows covering space master data, room check-ins, desk assignment, workplace requests, occupancy, environmental sensors, and cleaning turnover",
+      "Physical security and EHS workflows covering visitors, badges, access requests, access reviews, door events, camera evidence, incidents, inspections, hazards, corrective actions, training, PPE, drills, and regulatory records"
+    ]
+  },
+  "batch_67": {
+    "slice": "education, learning operations, admissions, student support, credentialing, and academic administration workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/education-learning-worker-actions.md",
+    "source_focus": [
+      "Canvas, Moodle, Google Classroom, Microsoft Graph Education, 1EdTech, W3C, Ed-Fi, Clever, FERPA, and ServiceNow docs for education, student support, admissions, and credential workflows",
+      "Learning operations workflows covering course catalog, sections, roster sync, enrollment, LMS shells, assignments, gradebook, passback, outcomes, LTI, and Caliper learning events",
+      "Student lifecycle workflows covering support cases, advising alerts, accommodations, academic integrity, degree audits, admissions, transcript evaluation, decisions, offer acceptance, badges, verifiable credentials, and FERPA privacy consent"
+    ]
+  },
+  "batch_68": {
+    "slice": "public sector, benefits administration, permitting, grants, inspections, civic services, and government casework workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/public-sector-benefits-permitting-grants-civic-worker-actions.md",
+    "source_focus": [
+      "Grants.gov, SAM.gov, USAspending, Federal Register, FOIA.gov, Login.gov, NIST, USWDS, 508, Open311, Census, CKAN, Data.gov, ArcGIS, CMS, HL7, Regulations.gov, FedRAMP, PlainLanguage.gov, and Performance.gov official sources",
+      "Public-sector workflows covering identity proofing, benefits eligibility and claims, grants, procurement, permitting, inspections, civic requests, public comments, FOIA, casework, referrals, and open-data release",
+      "Governance constraints covering source authority, jurisdiction, privacy, consent, authorized recipients, accessibility, plain language, appeal paths, record retention, and publication receipts"
+    ]
+  },
+  "batch_69": {
+    "slice": "nonprofit, philanthropy, fundraising, donor operations, program delivery, impact reporting, and volunteer coordination workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/nonprofit-philanthropy-fundraising-program-impact-volunteer-worker-actions.md",
+    "source_focus": [
+      "IRS, Candid, Blackbaud, Salesforce, Stripe, PayPal, Classy, Givebutter, GlobalGiving, Open Referral, IATI, VolunteerMatch, Mailchimp, Twilio, Google Ad Grants, OFAC, Creative Commons, IFRS, GRI, and 360Giving official sources",
+      "Nonprofit workflows covering tax-exempt status, Form 990s, donor CRM, gifts, recurring donations, pledges, restrictions, campaigns, events, communication consent, matching gifts, grants, service delivery, impact evidence, volunteer coordination, governance, and ad grants",
+      "Governance constraints covering donor consent, payment/receipt evidence, accounting/tax caveats, beneficiary privacy, volunteer safety, source evidence, media rights, sanctions, and impact-report approval"
+    ]
+  },
+  "batch_70": {
+    "slice": "media, entertainment, creator economy, publishing operations, rights management, audience analytics, and community moderation workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/media-creator-publishing-rights-analytics-moderation-worker-actions.md",
+    "source_focus": [
+      "YouTube, Google Analytics, TikTok, Twitch, Patreon, Stripe, RSS, WebSub, Schema.org, C2PA, IPTC, ISRC, DDEX, U.S. Copyright Office, Discord, Reddit, Mastodon, ActivityPub, Ticketmaster, Meta, Instagram, IAB, and FTC official sources",
+      "Media workflows covering creator payouts, member entitlements, benefits, sponsorships, publishing, syndication, paywalls, provenance, rights, analytics, podcast measurement, moderation, and event listings",
+      "Governance constraints covering creator payments, disclosure, platform policy, rights metadata, DMCA process, analytics caveats, privacy thresholds, community policy, and appeal paths"
+    ]
+  },
+  "batch_71": {
+    "slice": "real estate, property management, construction operations, facilities maintenance, tenant services, and asset lifecycle workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/realestate-property-construction-facilities-tenant-asset-worker-actions.md",
+    "source_focus": [
+      "RESO, OSCRE, HUD, FTC, CFPB, Procore, Autodesk, buildingSMART, COBie, ENERGY STAR, Project Haystack, Brick, OpenADR, OSHA, EPA, ISO, IFMA, CISA, ICC, and GS1 official sources",
+      "Property workflows covering listings, offers/disclosures, rent rolls, leases, tenant screening, move-in/out, maintenance, accommodations, renewal, and delinquency",
+      "Construction/facilities workflows covering RFIs, submittals, changes, logs, punch lists, BCF/IFC/COBie handover, BMS semantic point mapping, HVAC/IAQ/demand response, warranty, and capex renewal"
+    ]
+  },
+  "batch_72": {
+    "slice": "transportation, mobility, transit operations, fleet services, parking, tolling, route planning, and micromobility workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/transportation-mobility-transit-fleet-parking-tolling-micromobility-worker-actions.md",
+    "source_focus": [
+      "GTFS, GTFS Realtime, GTFS Flex, GBFS, MDS, CDS, WZDx, DATEX II, Google Routes, OSRM, Overpass, NTD, NHTSA, FMCSA, NREL, OCPP, OCPI, ADA, FHWA, SmartWay, OpenLR, APDS, GeoJSON, and TOMP official sources",
+      "Transit workflows covering feed validation, realtime freshness, service alerts, fares, accessibility, paratransit/flex booking, and NTD reporting",
+      "Mobility workflows covering micromobility availability, MDS policy/geofence/privacy, curb inventory, parking sessions, toll estimates, roadwork/traffic incidents, routing restrictions, fleet safety/compliance, EV charging, roaming, and emissions"
+    ]
+  },
+  "batch_73": {
+    "slice": "banking, lending, credit, treasury, payments risk, consumer finance, and financial operations workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/banking-lending-credit-treasury-payments-risk-consumer-finance-worker-actions.md",
+    "source_focus": [
+      "FFIEC, OFAC, FinCEN, FDIC, Nacha, Federal Reserve, ISO 20022, OpenID FAPI, PCI, Stripe, CFPB, FTC, and BAI official sources",
+      "Banking workflows covering KYC/CIP, sanctions, BSA/AML, customer due diligence, deposit disclosure, account sync, open banking, statement reconciliation, and fraud velocity",
+      "Financial operations workflows covering ACH, same-day ACH, FedNow, Fedwire, wire dual control, disputes, PCI scope, cash liquidity, counterparty exposure, FX, loan completeness, adverse action, HMDA, ATR/QM, and credit exceptions"
+    ]
+  },
+  "batch_74": {
+    "slice": "tax, payroll compliance, statutory reporting, equity compensation, close management, and audit workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/tax-payroll-statutory-equity-close-audit-worker-actions.md",
+    "source_focus": [
+      "IRS, EFTPS, SSA, DOL, USCIS, E-Verify, HMRC, SST, SEC, IFRS, ESMA, eCFR, PCAOB, and GAO official sources",
+      "Tax and payroll workflows covering deadlines, deposits, 941, W-2/W-3, 1099, TIN/backup withholding, VAT/exemptions, FLSA, I-9/E-Verify, garnishments, and work-location tax mapping",
+      "Statutory, equity, close, and audit workflows covering EDGAR, XBRL, ESEF, IFRS taxonomy, 3921/3922, Rule 701, Section 16, close tasks, intercompany, accruals, SOX controls, and audit evidence"
+    ]
+  },
+  "batch_75": {
+    "slice": "insurance claims, underwriting, actuarial, benefits administration, reinsurance, risk pooling, and broker operations workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/insurance-claims-underwriting-actuarial-benefits-reinsurance-broker-worker-actions.md",
+    "source_focus": [
+      "ACORD, NAIC, NIPR, SERFF, State Based Systems, HL7 FHIR, CMS, DOL, HealthCare.gov, FEMA, USGS, NOAA, IFRS 17, IAIS, and X12 official sources",
+      "Insurance workflows covering policy endorsements, renewals, premium audits, certificates, producer licensing, claims, health claims/remittance, prior authorization, appeals, and catastrophe exposure",
+      "Risk workflows covering underwriting, commercial loss runs, cat-model inputs, actuarial triangles, rate indications, reserves, ERISA/COBRA benefits, reinsurance bordereaux, recoverables, and producer licensing"
+    ]
+  },
+  "batch_76": {
+    "slice": "environmental, climate risk, carbon accounting, sustainability reporting, water, waste, and ESG operations workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/environmental-climate-carbon-water-waste-esg-worker-actions.md",
+    "source_focus": [
+      "GHG Protocol, EPA GHGRP/FLIGHT/eGRID/WARM/TRI/RCRAInfo/ECHO/Envirofacts/EJScreen, USGS, Water Quality Portal, SDWIS, ENERGY STAR, IFRS S1/S2, GRI, EFRAG ESRS, TCFD, SBTi, PCAF, FEMA NRI, and NOAA official sources",
+      "Carbon workflows covering corporate inventory boundaries, scope 2 market/location reconciliation, scope 3 supplier evidence, financed emissions, offsets/RECs, eGRID factors, and GHGRP/FLIGHT facility emissions",
+      "Environmental, water, waste, climate, and ESG workflows covering EPA compliance, TRI/RCRA, WARM diversion, USGS/WQP/SDWIS water evidence, Portfolio Manager benchmarking, climate risk, ISSB/GRI/ESRS disclosures, SBTi progress, ESG lineage, and materiality"
+    ]
+  },
+  "batch_77": {
+    "slice": "food safety, agriculture compliance, farm operations, traceability, animal health, nutrition, and supply-chain quality workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/food-agriculture-traceability-animal-nutrition-quality-worker-actions.md",
+    "source_focus": [
+      "FDA FSMA preventive controls, traceability, produce safety, RFR, recalls, prior notice, facility registration, labeling/allergens; USDA FoodData Central, FSIS HACCP/recalls/labeling, AMS Organic/GAP/GHP/Market News/PACA, APHIS traceability/veterinary/export, FNS school nutrition, EPA WPS, CDC foodborne outbreaks, GS1 EPCIS, and Codex food hygiene sources",
+      "Food safety workflows covering preventive controls, traceability CTE/KDE, produce water, RFR triage, recalls, prior notice, labeling, allergens, HACCP, FSIS alerts, cold chain, COAs, and CAPA",
+      "Agriculture, animal health, nutrition, and quality workflows covering organic/GAP/GHP, PACA, market news, pesticide WPS, scouting, disease traceability, export health certificates, biosecurity, school meals, nutrient claims, EPCIS, and supplier quality"
+    ]
+  },
+  "batch_78": {
+    "slice": "restaurant, grocery retail, foodservice, kitchen production, menu allergen, and cold-chain fulfillment workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/restaurant-grocery-foodservice-menu-coldchain-worker-actions.md",
+    "source_focus": [
+      "FDA Food Code, retail food protection, employee health/personal hygiene, Food Code sesame/allergen facts, food labeling, recalls, FSMA traceability/preventive controls, FSIS danger zone/refrigeration/safe handling/HACCP/recalls, FoodSafety.gov temperature/storage/power outage/FoodKeeper, CDC food safety/restaurant safety/outbreaks, GS1 EPCIS, and USDA FoodData Central official sources",
+      "Restaurant and kitchen workflows covering inspection readiness, PIC coverage, employee health, hygiene, TCS time-temperature, cooling/reheating, consumer advisories, date marking, sanitation, pest/facility controls, equipment maintenance, and power-outage disposition",
+      "Grocery, menu, foodservice, and fulfillment workflows covering receiving temperature, recall shelf pull, perishable markdown, deli sanitation, bulk cross-contact, allergen matrices, nutrition claims, substitutions, catering, buffet monitoring, last-mile delivery, frozen/thaw/refreeze, and click-collect cold-chain controls"
+    ]
+  },
+  "batch_79": {
+    "slice": "hospitality operations, hotel facilities, guest experience, event venues, spa/wellness, and travel service workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/hospitality-hotel-event-spa-travel-worker-actions.md",
+    "source_focus": [
+      "ADA/DOJ accessible design and service-animal sources, FEMA/USFA fire-safe lodging, Ready.gov preparedness, FTC fee disclosure, PCI DSS, OSHA slips/recordkeeping, EPA bed bugs/IAQ, CDC Legionella/MAHC/hot tub/travel/VSP, State Department advisories, DOT refunds/dashboard, TSA travel, OpenTravel, NIST privacy, ENERGY STAR, NFPA 101, and CPSC public playground safety sources",
+      "Hotel workflows covering accessible room assignment, service animals, fire-safe lodging, price/fee disclosure, card authorization, housekeeping, bed bugs, water management, pool/spa logs, benchmarking, IAQ, and lost-and-found",
+      "Guest, event, spa, wellness, and travel workflows covering guest privacy, service recovery, incident reporting, capacity/egress, accessible seating, ticket fees, emergency action, consent, hot tub logs, amenity safety, advisories, disruption vouchers, and identity preflight"
+    ]
+  },
+  "batch_80": {
+    "slice": "consumer services, field service, repair dispatch, appointments, subscriptions, warranties, and returns workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/consumer-fieldservice-repair-subscription-warranty-returns-worker-actions.md",
+    "source_focus": [
+      "FTC negative option, mail-order, warranty, Magnuson-Moss, repair restriction, ROSCA, cooling-off, advertising, and refund sources; CPSC recalls/SaferProducts/business education; NHTSA recalls; EPA Section 608; OSHA LOTO/electrical/HazCom/PPE/recordkeeping; FCC unwanted calls/texts; CFPB complaints; USPS returns; NIST Privacy Framework; and PCI DSS sources",
+      "Consumer and field-service workflows covering appointments, privacy intake, contact consent, complaint escalation, remote support, dispatch, ETA exceptions, LOTO, electrical safety, HazCom/PPE, refrigerant service, and work completion",
+      "Repair, subscription, warranty, and returns workflows covering repair estimates, device privacy, repair restrictions, recall screening, negative option/ROSCA/trials/cancel-save/billing disputes, Magnuson-Moss coverage, RMA, delay/refund, and recall remedies"
+    ]
+  },
+  "batch_81": {
+    "slice": "home services, utilities customer operations, telecom and cable support, broadband installs, smart home, and residential safety workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/home-utilities-telecom-smarthome-residential-safety-worker-actions.md",
+    "source_focus": [
+      "FCC broadband labels, consumer complaints, CPNI, cable television, number porting, and 911/E911 sources; FTC cooling-off, online advertising, negative option, and mail-order sources; EPA lead RRP, mold, IAQ, and radon; DOE home energy assessments; ENERGY STAR smart thermostats; Ready.gov power outages; USFA smoke alarms and escape plans; CPSC carbon monoxide and recalls; OSHA electrical/LOTO; NIST IoT/privacy; PCI DSS; and CFPB complaints",
+      "Home and residential safety workflows covering service estimates, lead-safe renovation, mold/moisture, radon, smoke alarms, carbon monoxide/generators, energy assessments, thermostats, outage safety, appliance recalls, and fire escape plans",
+      "Utility, telecom, cable, broadband, and smart-home workflows covering outage/credits, high bills, payment arrangements, meter access, broadband labels, installs, speed complaints, equipment returns, cable package changes, CPNI auth, number porting, 911 outages, IoT setup, and camera/audio privacy"
+    ]
+  },
+  "batch_82": {
+    "slice": "local commerce, marketplace services, classifieds, bookings, memberships, loyalty, and merchant operations workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/local-commerce-marketplace-bookings-memberships-loyalty-merchant-worker-actions.md",
+    "source_focus": [
+      "Google Business Profile, Google Merchant, Google Maps Places, Yelp Fusion/review response, Schema.org LocalBusiness/Offer/Review/Event/Reservation/MemberProgram/MerchantReturnPolicy, Square Bookings/Customers/Loyalty/Gift Cards/Merchants/Disputes/Catalog/Orders/Refunds, Stripe Connect/Disputes/Terminal/Subscriptions, Calendly, Eventbrite, Mailchimp, Twilio, Meta Graph, FTC advertising/endorsement/junk-fee/negative-option/mail-order, PCI DSS, and NIST Privacy Framework sources",
+      "Local commerce workflows covering business profile sync, hours/holiday exceptions, review responses, duplicate listing claims, local offers, menus, services, fees, and disclosures",
+      "Marketplace, classified, booking, event, membership, loyalty, gift-card, POS, refund, dispute, chargeback, payout, and merchant support workflows"
+    ]
+  },
+  "batch_83": {
+    "slice": "small business licensing, local permits, inspections, tax registration, storefront compliance, and economic-development workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/small-business-licensing-permits-tax-storefront-economic-development-worker-actions.md",
+    "source_focus": [
+      "SBA registration, licenses/permits, tax IDs, legal compliance, insurance, local assistance, federal contracting, and emergency preparation; IRS EIN/business taxes; FinCEN BOI; USPTO trademarks; DOL workplace posters/FLSA; OSHA recordkeeping and slips/trips/falls; ADA Title III and Access Board standards; ICC/NFPA code-family contexts; FDA Food Code and retail food protection; TTB regulated business startup; Ready Business; Census Business Builder/geocoding; EDA funding; Grants.gov; and SAM.gov sources",
+      "Small-business formation and tax workflows covering entity/DBA, EIN, licenses, BOI, trademark/name clearance, state/local tax registrations, and payroll employer setup",
+      "Permit, inspection, storefront, and economic-development workflows covering zoning/use, tenant improvements, signage, outdoor dining, fire/life safety, food permits, corrective actions, ADA barriers, posters, occupancy/egress, insurance, emergency continuity, regulated products, professional licenses, SBDC, grants/incentives, market areas, and SAM registration"
+    ]
+  },
+  "batch_84": {
+    "slice": "professional services, agencies, consultants, client intake, proposals, scopes, retainers, and practice operations workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/professional-services-agency-consulting-practice-worker-actions.md",
+    "source_focus": [
+      "HubSpot forms/deals, Salesforce leads/opportunities/tasks, Clio, Docusign templates/envelopes, QuickBooks/Xero/Stripe/Harvest invoices, Google Calendar/Drive, Microsoft Graph, Slack workflows, Asana, monday.com, Harvest and Toggl time entries, PMI PMBOK, ABA model rules, Google Ads, Meta Marketing API, Google Analytics Data API, NIST Privacy Framework, PCI DSS, FTC advertising/endorsements, and ISO quality management sources",
+      "Professional-services workflows covering intake, conflicts, NDA/confidentiality, proposal assumptions, SOWs, change orders, retainers, data-room access, time tracking, invoicing, deliverables, meetings, feedback, project status, and vendor scopes",
+      "Agency, consulting, and practice workflows covering campaign briefs, creative rights, media budget pacing, reports, discovery, recommendations, roadmaps, quality peer review, knowledge reuse redaction, and client offboarding"
+    ]
+  },
+  "batch_85": {
+    "slice": "personal services, wellness providers, salons, fitness, coaching, classes, and appointment-based local service workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/personal-services-wellness-salon-fitness-coaching-classes-worker-actions.md",
+    "source_focus": [
+      "Square Bookings/Customers/Loyalty/Gift Cards/Orders/Catalog, Calendly, Stripe subscriptions/invoicing/Terminal, Google Calendar/Drive, Twilio, Mailchimp, Schema.org Event/MemberProgram/Reservation, FTC advertising/endorsements/negative option/health-products guidance, FDA cosmetics and tattoo/permanent makeup guidance, CDC physical activity guidance, OSHA HazCom/PPE/recordkeeping/slips-trips-falls, ADA Title III, Access Board ADA standards, SBA licenses and permits, CPSC recalls, NIST Privacy Framework, and PCI DSS sources",
+      "Personal-service workflows covering intake, booking, deposits/no-shows, packages, gift cards, waitlists, minor/guardian consent, media releases, incidents, and client-note retention",
+      "Salon, fitness, wellness, coaching, and class workflows covering product labels, sanitation, contraindications, licenses, tattoo consent, capacity, waivers, training progress, equipment safety, cancellations, health claims, treatment consent, aquatic logs, coaching progress, and instructor attendance"
+    ]
+  },
+  "batch_86": {
+    "slice": "childcare, camps, youth programs, tutoring centers, after-school programs, and family-service workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/childcare-camps-youth-tutoring-afterschool-family-services-worker-actions.md",
+    "source_focus": [
+      "ChildCare.gov health/safety, licensing, ratios, and background-check contexts; ACF Office of Child Care and CCDF; Head Start active supervision; CDC early care, immunization, food safety, and aquatic safety; CPSC playground safety and recalls; NHTSA child passenger safety; USDA FNS CACFP; FTC COPPA; StopBullying.gov; Child Welfare mandatory reporting; FERPA/student privacy; Square, Stripe, Google Calendar, Twilio, NIST, FEMA/Ready.gov, ADA, and Access Board sources",
+      "Childcare workflows covering licensing, ratios, staff screening, enrollment, emergency contacts, health packets, attendance/release, incidents, meals/allergies, safe sleep, playground inspections, and emergency reunification",
+      "Camp, youth, tutoring, after-school, and family-service workflows covering registrations, waivers, transportation, activity permission, water safety, medication/allergy care, volunteer screening, COPPA/media, bullying incidents, field trips, student intake/progress/accommodations, pickup/snack, referrals, and subsidy eligibility"
+    ]
+  },
+  "batch_87": {
+    "slice": "pet services, veterinary-adjacent care, grooming, boarding, training, and animal welfare workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/pet-services-veterinary-grooming-boarding-training-animal-welfare-worker-actions.md",
+    "source_focus": [
+      "CDC healthy pets, rabies, and pet-food safety; USDA APHIS pet travel, animal welfare, and attending-veterinarian contexts; FDA animal/veterinary, animal drugs, animal food, and pet food; AVMA pet vaccination, microchipping, travel, and welfare contexts; ADA and DOT service-animal contexts; EPA pet flea/tick pesticide safety; and Square, Stripe, Google Calendar, Twilio, NIST, OSHA, FEMA, and Ready.gov operational sources",
+      "Pet-service workflows covering profiles, vaccinations, bookings, care instructions, waivers, medications, feeding, incidents, lost-pet contacts, and package billing",
+      "Grooming, boarding, training, veterinary-adjacent, and animal-welfare workflows covering product safety, handling stress, injuries, kennel assignment, observation logs, emergency veterinary authorization, pickup/release, behavior risk, service-animal boundaries, travel certificates, shelter intake, and adoption/foster matching"
+    ]
+  },
+  "batch_88": {
+    "slice": "automotive services, repair shops, dealerships, fleet maintenance, inspection, and roadside workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/automotive-repair-dealership-fleet-inspection-roadside-worker-actions.md",
+    "source_focus": [
+      "NHTSA VIN/datasets/recalls/tires/odometer/EV safety, FMCSA/eCFR inspection and maintenance, EPA used oil/refrigerant/SmartWay, OSHA LOTO/electrical/HazCom/PPE/recordkeeping, FTC used-car/warranty/repair-restriction/advertising/fee, CFPB auto-loan/ECOA/TILA/complaint, Square, Stripe, Twilio, Google Calendar, NIST, NREL, and Ready.gov sources",
+      "Automotive and repair workflows covering VIN intake, recalls, estimates, odometer/title, warranty, privacy, diagnostics, LOTO/lift safety, hazmat fluids, tires, refrigerant, EV high-voltage, quality checks, and road tests",
+      "Dealership, fleet, inspection, and roadside workflows covering Buyers Guide, advertising price/fees, finance/adverse-action, trade-ins, test drives, PM schedules, DVIR closeout, tire/brake inspections, EV charging, SmartWay emissions, inspections, and roadside dispatch"
+    ]
+  },
+  "batch_89": {
+    "slice": "parking, mobility hubs, car wash, fueling, EV charging, tolling, and curbside service workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/parking-mobility-carwash-fueling-evcharging-tolling-curbside-worker-actions.md",
+    "source_focus": [
+      "APDS parking, OMF CDS/MDS, GBFS, TOMP, OCPP, OCPI, Access Board EV charging accessibility, FHWA tolling/pricing, NREL alternative fuel stations, EPA UST/SPCC/NPDES/used-oil contexts, OSHA HazCom/PPE/electrical/slips/recordkeeping, FTC fee/negative-option/advertising, PCI, Stripe, Square, Google Maps, Twilio, ADA, Access Board, and NIST sources",
+      "Parking and mobility workflows covering permits, sessions, rates, fees, accessibility inventory, citations, appeals, garage incidents, monthly subscriptions, station assets, shared mobility availability, wayfinding, lost-and-found, safety incidents, and loading zones",
+      "Car wash, fueling, EV charging, and tolling workflows covering subscriptions, damage claims, SDS/PPE, wastewater, stormwater, UST releases, fuel delivery, pump disputes, fleet cards, charging accessibility, charging tariffs, payment disputes, tolling invoices, transponders, and appeals"
+    ]
+  },
+  "batch_90": {
+    "slice": "laundry, dry cleaning, textile services, uniforms, lockers, and local pickup-delivery workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/laundry-drycleaning-textile-uniform-locker-pickupdelivery-worker-actions.md",
+    "source_focus": [
+      "FTC care labeling and negative-option/fee contexts; CPSC flammable fabrics; CDC laundry/bedding infection control; OSHA bloodborne pathogens, HazCom, PPE, slips/trips/falls, and recordkeeping; EPA Safer Choice and NPDES industrial stormwater; eCFR dry-cleaning perchloroethylene standards; Square, Stripe, PCI, Google Routes, Twilio, NIST, ADA, Access Board, GS1, and USPS operational sources",
+      "Laundry and dry-cleaning workflows covering care labels, intake, wash/fold, stain treatment, subscriptions, claims, payment disputes, discharge housekeeping, solvent controls, spotting chemicals, condition capture, and flammability review",
+      "Textile, uniform, locker, and pickup-delivery workflows covering healthcare linen, biohazard transport, alterations, EPCIS inventory, uniform issue/return, PPE care, fit/role assignment, smart lockers, failed pickups, accessibility, route proof, and driver handoffs"
+    ]
+  },
+  "batch_91": {
+    "slice": "personal storage, self-storage, moving services, packing, relocation, and local logistics workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/selfstorage-moving-packing-relocation-local-logistics-worker-actions.md",
+    "source_focus": [
+      "Self Storage Association context, FMCSA Protect Your Move, registered mover search, household-goods complaints, cargo securement, USPS change-of-address/returns, OSHA materials handling, powered industrial trucks, slips/trips/falls, HazCom, PPE, EPA used-oil/mold/bed bugs, FEMA/Ready, NFPA life safety, ADA/Access Board, FTC fee/negative-option/cooling-off, CFPB complaints, Stripe, PCI, Square, Google Routes, Twilio, NIST, and GS1 sources",
+      "Self-storage workflows covering rental agreements, gate codes, prohibited items, climate moisture, delinquency/lien review, move-in inventory, lock cuts, insurance, facility safety, and pest/mold/bedbug claims",
+      "Moving, packing, relocation, and local logistics workflows covering mover registration, estimates, bill of lading, household inventory, fragile/high-value packing, claims, address changes, dispatch, heavy-item risk, storage-in-transit, box labels, photo manifests, mail forwarding, accessibility, proof, and custody exceptions"
+    ]
+  },
+  "batch_92": {
+    "slice": "home organization, junk removal, donation pickup, recycling, resale, and circular-commerce workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/home-organization-junk-removal-donation-recycling-resale-circular-commerce-worker-actions.md",
+    "source_focus": [
+      "EPA SMM, reduce/reuse/recycle, household hazardous waste, electronics donation/recycling, used household batteries, composting, WARM, RCRAInfo, used oil, Section 608, bed bugs, IRS Publication 526/Form 8283/TEOS, CPSC recalls/business education, FTC advertising/repair/fee guidance, OSHA materials handling/HazCom/PPE/slip-trip-fall, Square, Stripe, Twilio, Google Routes, NIST, GS1, CDC food safety, and PCI sources",
+      "Home organization and junk removal workflows covering room inventory, declutter disposition, sensitive-data disposal, household hazardous items, accessibility/safety paths, volume/weight quotes, heavy-item labor safety, appliance/refrigerant recycling, mattresses/bedbugs, construction debris, and e-waste data wipe",
+      "Donation, recycling, resale, and circular-commerce workflows covering charity eligibility, item condition acceptance, noncash donation tax acknowledgement, route handoff proof, material stream sorting, battery lithium hazards, scrap/appliance recycling, compost, listing disclosures, recalled-product blocks, payment/refund disputes, meetup pickup safety, repair/reuse/refurbish, and impact diversion"
+    ]
+  },
+  "batch_93": {
+    "slice": "micro-retail, kiosks, vending, pop-ups, farmers markets, and temporary commerce workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/microretail-kiosks-vending-popups-farmersmarkets-temporary-commerce-worker-actions.md",
+    "source_focus": [
+      "USDA SNAP retailer/farmers-market authorization, USDA AMS farmers market promotion/market news/organic, eCFR SNAP retailer rules, IRS Publication 583 and 1099-K, FDA Food Code/retail protection/food allergens/vending labeling/produce safety/recalls, CDC food safety, FTC advertising and fee guidance, ADA/Access Board, NFPA, OSHA heat/emergency preparedness, SBA permits, Stripe, Square, Google Routes, Twilio, NIST, GS1, and PCI sources",
+      "Micro-retail and kiosk workflows covering permit/license/location, POS closeout, inventory restock, price/fee disclosure, cash variance, accessibility/privacy, device health, and offline-order reconciliation",
+      "Vending, pop-up, farmers market, and temporary commerce workflows covering labels, allergens, temperature, refunds, restock/spoilage, recall lockouts, site plans, sanitation, power/fire/weather, SNAP/EBT, produce labels, organic claims, event settlement, disputes, and cleanup"
+    ]
+  },
+  "batch_94": {
+    "slice": "creator merch, print-on-demand, drops, limited editions, digital collectibles, and fan commerce workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/creator-merch-print-on-demand-drops-limited-editions-digital-collectibles-fan-commerce-worker-actions.md",
+    "source_focus": [
+      "Copyright Office, USPTO, FTC advertising/endorsement/mail-order/negative-option/review/dark-pattern, IRS digital assets, SEC digital-asset framework, W3C WCAG, Shopify product/order/fulfillment, Stripe, Square, Twilio, NIST, GS1, USPS, CPSC, and PCI sources",
+      "Creator merch and POD workflows covering IP clearance, endorsements, fan consent, product accessibility, reviews, artwork preflight, variant catalogs, production routing, quality defects, refunds, and shipping delay notices",
+      "Drop, limited edition, digital collectible, and fan-commerce workflows covering queues, limited inventory, presale delivery, anti-bot/fraud, waitlists, edition provenance, authenticity, resale policy, metadata rights, wallet checkout, royalties, token-gating, reveal claims, memberships, returns, and disputes"
+    ]
+  },
+  "batch_95": {
+    "slice": "live events, ticketing, venues, fan meetups, concessions, and event operations workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/live-events-ticketing-venues-fan-meetups-concessions-event-operations-worker-actions.md",
+    "source_focus": [
+      "ADA ticket sales/service animals/Title III, Access Board, FEMA special events, Ready.gov severe weather/power outages, OSHA emergency preparedness/heat/workplace violence/materials handling, NFPA, SBA permits, FTC fee/mail-order/negative-option/advertising/endorsement, IRS records/1099-K, FDA Food Code/retail food/allergens, CDC food safety, Stripe, Square, Google Routes, Twilio, NIST, GS1, and PCI sources",
+      "Live event and ticketing workflows covering permits, site plans, capacity, egress, weather, power, emergency, staffing, accessibility, accommodations, ticket prices/fees, seat holds, refunds, cancellations, presales, waitlists, fraud, and disputes",
+      "Venue, fan meetup, concessions, and event operations workflows covering seating maps, entry policies, incidents, lost-found, credentials, VIP check-in, photo releases, guardian consent, harassment escalation, allergen labels, temperature control, POS refunds, vendor routes, settlement, and reconciliation"
+    ]
+  },
+  "batch_96": {
+    "slice": "fitness studios, gyms, memberships, classes, personal training, and wellness events workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/fitness-studios-gyms-memberships-classes-personal-training-wellness-events-worker-actions.md",
+    "source_focus": [
+      "ODPHP physical activity guidelines, CDC physical activity, hygiene, and healthy swimming, FDA dietary supplements, ADA/Access Board, NFPA, OSHA safety, Ready.gov severe weather, FTC recurring billing/fees/health claims/endorsements/reviews/COPPA, IRS records/1099-K, Stripe, Square, Twilio, NIST, PCI, and CPSC sources",
+      "Fitness studio and gym workflows covering accessibility, equipment maintenance, cleaning/disinfection, emergency incidents, heat/weather, access entitlements, locker-room privacy, aquatics, child-watch, and capacity",
+      "Membership, class, personal training, and wellness event workflows covering recurring billing, cancellations/refunds, trial disclosures, waivers, disputes, waitlists, no-shows, substitutes, readiness, media releases, intake/progress, injury referral, messaging consent, and health-claim supplement review"
+    ]
+  },
+  "batch_97": {
+    "slice": "beauty salons, spas, medspas, aesthetics, booking, retail, and treatment workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/beauty-salons-spas-medspas-aesthetics-booking-retail-treatment-worker-actions.md",
+    "source_focus": [
+      "FDA cosmetics, cosmetics law, tattoos/permanent makeup, dermal fillers, laser products, microneedling devices, dietary supplements, FTC health-product/endorsement/review/negative-option/fee guidance, OSHA bloodborne/HazCom/PPE/slips, CDC hygiene/hand hygiene/healthy swimming, ADA/Access Board, Square, Stripe, Twilio, NIST, PCI, and CPSC sources",
+      "Beauty and salon workflows covering consent, labels, patch tests, testimonials, memberships, bookings, no-shows, provider scope, sanitation, SDS/PPE, and minor guardian review",
+      "Spa, medspa, and aesthetics workflows covering intake, contraindications, hot tub sanitation, massage boundaries, packages/refunds, retail commissions, provider scope, injectables, lasers, microneedling, adverse events, claims, treatment plans, aftercare, deposits, and follow-up messaging"
+    ]
+  },
+  "batch_98": {
+    "slice": "home health, elder care, caregiving, care coordination, and patient-family support workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/home-health-elder-care-caregiving-care-coordination-patient-family-support-worker-actions.md",
+    "source_focus": [
+      "Medicare home health coverage, HHS HIPAA privacy/security/right-of-access, ACL caregiver support and elder justice, CDC STEADI/falls/medication safety/food safety/hygiene, MedlinePlus home care services, OSHA home healthcare/bloodborne/workplace violence, AHRQ care coordination and patient/family engagement, CMS advance care planning, SAMHSA/FCC 988, Twilio, Google Routes, NIST, Stripe, and Square sources",
+      "Home health and elder care workflows covering eligibility, care plans, visits, skilled nursing, wound monitoring, medication reconciliation, DME/supplies, worker safety, falls, safeguarding, advance care planning, and wandering risk",
+      "Caregiving, care coordination, and patient-family workflows covering support referrals, respite, handoffs, training, meal hygiene, appointments, transport, discharge, record requests, medication pickup, monitoring alerts, family updates, portal access, crisis escalation, goals-of-care, and billing coverage"
+    ]
+  },
+  "batch_99": {
+    "slice": "mental health, therapy, coaching, peer support, crisis routing, and behavioral-care workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/mental-health-therapy-coaching-peer-support-crisis-routing-behavioral-care-worker-actions.md",
+    "source_focus": [
+      "SAMHSA 988, National Helpline, FindTreatment.gov, co-occurring disorders, confidentiality regulations, crisis-care guidelines, HHS HIPAA behavioral-health/privacy/security/right-of-access, Medicare outpatient mental health and telehealth, NIMH psychotherapies and suicide prevention, CDC mental health, FTC health claims/endorsements/negative-option, Twilio, NIST, Stripe, and Square sources",
+      "Mental health and therapy workflows covering intake, screening, notes, teletherapy, treatment plans, record access, medication follow-up, group confidentiality, outcome measures, referrals, scheduling, coverage, minors, payments, and releases",
+      "Coaching, peer support, crisis routing, and substance-use workflows covering scope, claims, subscriptions, testimonials, peer matching, recovery referrals, boundary escalation, 988 routing, safety plans, and Part 2 consent"
+    ]
+  },
+  "batch_100": {
+    "slice": "community social services, shelters, benefits navigation, case management, and resource referral workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/community-social-services-shelters-benefits-case-management-resource-referral-worker-actions.md",
+    "source_focus": [
+      "USA.gov benefits/food/housing/utility pages, Benefits.gov Benefit Finder, HUD CoC/HMIS/ESG, USDA SNAP/WIC/TEFAP, Medicaid, SSA SSI/disability, VA homeless veteran, FEMA individual assistance, IRS VITA/TCE, ACF TANF/FVPSA, SAMHSA 988, 211, HHS HIPAA privacy, NIST privacy, and Twilio messaging sources",
+      "Community social services and shelter workflows covering intake, release-of-information, case planning, benefits screening, transportation vouchers, emergency bed intake, coordinated entry, HMIS, shelter diversion, domestic-violence safe referral, and veteran homelessness referral",
+      "Benefits navigation, case management, and resource referral workflows covering SNAP, WIC, TANF, Medicaid, SSI/disability, LIHEAP, FEMA, food pantry/TEFAP, VITA/TCE, document vaults, warm handoffs, 211 matching, and closed-loop referral status"
+    ]
+  },
+  "batch_101": {
+    "slice": "public health outreach, immunization, screening, community clinics, and prevention workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/public-health-immunization-screening-community-clinics-prevention-worker-actions.md",
+    "source_focus": [
+      "CDC vaccines, immunization schedules, vaccine information statements, vaccine storage/handling, Vaccines.gov, CDC cancer screening, blood pressure, diabetes prevention, HIV/STI testing, tobacco cessation, lead prevention, falls, overdose prevention, health literacy, community health workers, HRSA health centers/sliding-fee/340B, HHS civil rights and HIPAA privacy, NIST privacy, and Twilio messaging sources",
+      "Public health and immunization workflows covering outreach consent, language access, community events, CHW follow-up, equity outreach, schedules, vaccine finder referrals, VIS consent, storage excursions, school rosters, and reminder-recall",
+      "Screening, clinic, and prevention workflows covering cancer, blood pressure, diabetes prevention, HIV/STI testing, result boundaries, FQHC referral, sliding fee, uninsured intake, mobile clinic events, 340B boundaries, tobacco cessation, lead screening, falls prevention, and overdose education"
+    ]
+  },
+  "batch_102": {
+    "slice": "pharmacy, medication access, prescriptions, prior authorization, and adherence workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/pharmacy-medication-access-prescriptions-prior-authorization-adherence-worker-actions.md",
+    "source_focus": [
+      "FDA drugs, Drugs@FDA, NDC, Medication Guides, shortages, disposal, MedWatch, compounding, DailyMed labels, RxNorm, MedlinePlus drug information, DEA take-back and scheduling, CDC medication safety and overdose prevention, Medicare Part D and Extra Help, Medicaid prescription drugs, HealthCare.gov prior authorization and appeals, HRSA 340B, HHS HIPAA privacy/security, NIST privacy, and Twilio messaging sources",
+      "Pharmacy and prescription workflows covering prescription intake, e-prescription matching, NDC lookup, DUR, allergy/contraindication review, compounding, shortage substitution, delivery chain, refill, transfer, controlled-substance, and generic substitution",
+      "Medication access, prior authorization, and adherence workflows covering medication guides, reconciliation, therapy management, safe disposal, MedWatch, Part D, Medicaid, 340B, Extra Help, prior-auth requirements, submission, appeals, step therapy, refill reminders, and missed-dose follow-up"
+    ]
+  },
+  "batch_103": {
+    "slice": "laboratory diagnostics, imaging, clinical orders, results, referrals, and care operations workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/laboratory-diagnostics-imaging-clinical-orders-results-referrals-care-ops-worker-actions.md",
+    "source_focus": [
+      "CMS CLIA, Medicare clinical laboratory and diagnostic non-laboratory coverage, MedlinePlus lab tests, CDC lab quality, LOINC, HL7 FHIR, ONC information blocking and USCDI, FDA medical imaging and MRI safety, ACR appropriateness criteria, RadiologyInfo contrast/radiation safety, HealthCare.gov referral/prior authorization, HHS HIPAA privacy/security/right-of-access, OSHA bloodborne pathogens, NIST privacy, and Twilio messaging sources",
+      "Laboratory and imaging workflows covering order medical necessity, specimen collection, accession custody, CLIA QC, reference ranges, critical values, sendouts, result release, imaging appropriateness, prior auth, contrast, radiation, MRI safety, incidental findings, and image records",
+      "Clinical order, result, referral, and care operations workflows covering provider validation, standing orders, order change/cancellation, prep instructions, abnormal follow-up, corrections, FHIR exchange, specialist referrals, closed-loop status, and diagnostic recall"
+    ]
+  },
+  "batch_104": {
+    "slice": "dental, oral health, orthodontics, benefits, treatment plans, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/dental-oral-health-orthodontics-benefits-treatment-plans-recall-worker-actions.md",
+    "source_focus": [
+      "CDC oral health, sealants, community water fluoridation, oral cancer, dental infection control, tobacco cessation, and health literacy; NIDCR tooth decay, gum disease, and finding dental care; FDA dental amalgam and dental devices; MedlinePlus orthodontia and dental health; Medicaid, Medicare, and HealthCare.gov dental coverage; OSHA dentistry and bloodborne pathogens; HHS HIPAA privacy/security, NIST privacy, and Twilio messaging sources",
+      "Dental practice workflows covering intake, medical history, radiograph consent, infection control, caries treatment plans, amalgam material risk, oral-surgery referrals, emergency pain triage, and claim preestimates",
+      "Oral-health, orthodontic, benefits, treatment-plan, recall, and messaging workflows covering prevention, fluoride/sealant eligibility, periodontal follow-up, oral-cancer screening referrals, pregnancy oral health, tobacco cessation, consult records, appliance tracking, photo privacy, payer coverage, estimates, hygiene recall, and failed-appointment follow-up"
+    ]
+  },
+  "batch_105": {
+    "slice": "vision, optometry, ophthalmology, eye exams, eyewear, benefits, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/vision-optometry-ophthalmology-eye-exams-eyewear-benefits-recall-worker-actions.md",
+    "source_focus": [
+      "CDC vision health; NEI dilated eye exams, diabetic retinopathy, glaucoma, cataracts, AMD, low vision, and children's vision; FDA contact lenses; FTC eyeglass/contact lens rules; MedlinePlus eye care, eye diseases, and eye injuries; Medicaid EPSDT; Medicare eye exams and glaucoma tests; HealthCare.gov/CMS essential health benefits; OSHA eye/face protection; HHS HIPAA, NIST privacy, Twilio messaging, and HL7 FHIR sources",
+      "Vision and optometry workflows covering intake, acuity screening, refraction prescription release, eyeglass order/fitting, contact-lens fit/safety, dilated exams, and annual recall",
+      "Ophthalmology, eye-condition, benefits, imaging, and recall workflows covering diabetic eye exams, glaucoma, cataracts, AMD, dry eye, pediatric screening, low vision, eye injury, teleophthalmology images, surgery priorauth, postop follow-up, retinal release, referrals, lens/contact orders, and coverage packets"
+    ]
+  },
+  "batch_106": {
+    "slice": "audiology, hearing aids, ENT referrals, hearing benefits, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/audiology-hearing-aids-ent-referrals-hearing-benefits-recall-worker-actions.md",
+    "source_focus": [
+      "NIDCD hearing aids, assistive devices, age-related hearing loss, noise-induced hearing loss, tinnitus, ear infections, sudden deafness, cochlear implants, and balance disorders; FDA hearing aids, OTC hearing aids, and cochlear implants; CDC hearing loss in children and NIOSH noise; OSHA noise; MedlinePlus hearing disorders, hearing aids, dizziness/vertigo; Medicare hearing aids and hearing/balance exams; Medicaid EPSDT; HealthCare.gov essential health benefits; HHS HIPAA; and Twilio messaging sources",
+      "Audiology workflows covering intake, screening, audiograms, speech recognition, tympanometry, tinnitus, noise exposure, pediatric screening, ear-infection referrals, and sudden hearing-loss triage",
+      "Hearing-aid, cochlear, ENT, benefits, and recall workflows covering OTC eligibility, prescription fitting, orientation, adjustment, supplies, repair, assistive devices, cochlear candidacy/mapping, balance/dizziness referrals, medical clearance, coverage packets, and annual recall"
+    ]
+  },
+  "batch_107": {
+    "slice": "durable medical equipment, prosthetics, orthotics, mobility aids, benefits, repair, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/durable-medical-equipment-prosthetics-orthotics-mobility-aids-benefits-repair-recall-worker-actions.md",
+    "source_focus": [
+      "Medicare DME, wheelchairs/scooters, walkers, canes, hospital beds, CPAP, prosthetic devices, therapeutic shoes/inserts; Medicaid EPSDT; HealthCare.gov essential health benefits; FDA medical device recalls and medical devices; MedlinePlus mobility aids, assistive devices, artificial limbs, and sleep apnea; HHS HIPAA privacy/security; NIST privacy; and Twilio messaging sources",
+      "DME workflows covering intake, prior authorization, wheelchair assessment, walker/cane fit, hospital bed orders, oxygen equipment, CPAP, enteral supplies, home delivery/setup, repair, rental, recall, and supply reorder",
+      "Prosthetics, orthotics, mobility, benefits, and repair workflows covering limb prosthesis evaluation, prosthetic fitting, prosthetic repair, orthotic brace, spinal orthosis, therapeutic shoes, power mobility, seating/positioning, scooter benefits, and coverage packets"
+    ]
+  },
+  "batch_108": {
+    "slice": "home infusion, oxygen, respiratory therapy, sleep therapy, supplies, benefits, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/home-infusion-oxygen-respiratory-therapy-sleep-therapy-supplies-benefits-recall-worker-actions.md",
+    "source_focus": [
+      "CMS/Medicare home infusion, Medicare oxygen, CPAP, nebulizers, ventilators, DME, Medicaid EPSDT, HealthCare.gov essential health benefits, FDA home-use devices and medical-device recalls, CDC COPD/asthma, MedlinePlus oxygen therapy, sleep apnea, tracheostomy, COPD, asthma, HHS HIPAA privacy/security, NIST privacy, and Twilio messaging sources",
+      "Home infusion workflows covering intake, medication delivery, line-care training, adverse-event escalation, nursing visits, and supplies reorder",
+      "Oxygen, respiratory therapy, sleep therapy, benefits, and recall workflows covering medical necessity, concentrator setup, portable oxygen, safety/fire risk, nebulizers, ventilators, tracheostomy, pulse ox, CPAP setup, PAP adherence, mask resupply, sleep study referrals, recall notices, coverage packets, and supply messages"
+    ]
+  },
+  "batch_109": {
+    "slice": "wound care, ostomy, incontinence, skin integrity, supplies, benefits, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/wound-care-ostomy-incontinence-skin-integrity-supplies-benefits-recall-worker-actions.md",
+    "source_focus": [
+      "Medicare surgical dressing services, ostomy supplies, home health, commode chairs, DME, Medicaid EPSDT, HealthCare.gov essential health benefits, FDA medical device recalls/devices, MedlinePlus pressure sores, wounds, diabetic foot, ostomy, urinary incontinence, skin conditions, CDC diabetes, HHS HIPAA privacy/security, NIST privacy, and Twilio messaging sources",
+      "Wound-care workflows covering intake, pressure injury risk, dressing orders, negative-pressure wound therapy, infection escalation, debridement referrals, diabetic foot ulcers, home-health visits, wound photos, and supplies",
+      "Ostomy, incontinence, skin-integrity, benefits, and recall workflows covering education, pouch fit, peristomal skin, supply reorder, leakage escalation, incontinence intake, absorbent supplies, catheter supplies, skin breakdown, moisture damage, repositioning, barrier protocols, coverage packets, and recall notices"
+    ]
+  },
+  "batch_110": {
+    "slice": "rehabilitation therapy, physical therapy, occupational therapy, speech therapy, benefits, authorization, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/rehabilitation-therapy-physical-occupational-speech-benefits-authorization-recall-worker-actions.md",
+    "source_focus": [
+      "Medicare physical therapy, occupational therapy, speech-language pathology, home health, DME; Medicaid EPSDT; HealthCare.gov EHB and prior authorization; CDC STEADI; MedlinePlus falls, rehabilitation, physical therapy, speech/communication, swallowing, aphasia, voice disorders, stroke; FDA medical devices/recalls; HHS HIPAA; NIST privacy; and Twilio messaging sources",
+      "Rehabilitation and PT workflows covering intake, plan of care, functional status, home exercise, progress notes, discharge, initial PT evaluation, gait/balance, postop protocols, fall-risk, and DME referrals",
+      "OT, SLP, benefits, authorization, and recall workflows covering ADL/IADL, home safety, splint/orthosis, cognition, work hardening, dysphagia, communication, cognitive-linguistic therapy, voice, AAC, coverage packets, prior authorization, and missed-visit follow-up"
+    ]
+  },
+  "batch_111": {
+    "slice": "behavioral health medication management, psychiatry, therapy, crisis follow-up, benefits, authorization, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/behavioral-health-medication-management-psychiatry-therapy-crisis-benefits-authorization-recall-worker-actions.md",
+    "source_focus": [
+      "SAMHSA/988, NIMH, MedlinePlus, Medicare, Medicaid EPSDT, HHS parity help, HealthCare.gov prior authorization, HHS HIPAA, NIST, Twilio, FDA, and DEA sources",
+      "Behavioral-health and psychiatry workflows covering intake, safety planning, crisis follow-up, teletherapy consent, care coordination, evaluation, medication reconciliation, side effects, lab monitoring, and controlled-substance boundaries",
+      "Therapy, substance-use, crisis, benefits, authorization, and recall workflows covering treatment plans, progress notes, missed sessions, group privacy, discharge, screening, MAT, relapse prevention, suicide-risk escalation, warm handoffs, coverage, prior authorization, and recall notices"
+    ]
+  },
+  "batch_112": {
+    "slice": "pharmacy clinical services, immunizations, medication synchronization, adherence, benefits, prior authorization, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/pharmacy-clinical-services-immunizations-medication-synchronization-adherence-benefits-authorization-recall-worker-actions.md",
+    "source_focus": [
+      "CDC immunization schedules, VIS, storage/handling, VFC, VAERS, FDA REMS/recalls/shortages/Medication Guides/MedWatch, DailyMed, RxNorm, MedlinePlus drug information, CDC medication safety, Medicare Part D/Extra Help, Medicaid prescription drugs, HealthCare.gov prior authorization/appeals, HHS HIPAA, NIST, and Twilio sources",
+      "Pharmacy clinical workflows covering comprehensive medication review, MTM, chronic medication follow-up, point-of-care testing referral, immunization assessment, and REMS verification",
+      "Immunization, medication synchronization, adherence, benefits, authorization, and recall workflows covering schedule gaps, VIS, VFC, storage, VAERS, refill alignment, short fills, pickup/delivery, PDC, adherence barriers, Part D, LIS, Medicaid formulary, step therapy, prior authorization renewal, and drug recall notices"
+    ]
+  },
+  "batch_113": {
+    "slice": "specialty pharmacy, infusion pharmacy, pharmacogenomics, home delivery, cold chain, benefits, authorization, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/specialty-pharmacy-infusion-pharmacogenomics-home-delivery-cold-chain-benefits-authorization-recall-worker-actions.md",
+    "source_focus": [
+      "CMS home infusion therapy, FDA precision medicine, pharmacogenomic biomarkers, DSCSA, biologics, compounding, REMS, shortages, MedWatch, recalls, DailyMed, RxNorm, Medicare Part D/Extra Help, Medicaid prescription drugs, HealthCare.gov prior authorization/appeals, CDC vaccine storage, HHS HIPAA, NIST, and Twilio sources",
+      "Specialty and infusion workflows covering onboarding, therapy starts, REMS, limited distribution, adverse events, shortages, biosimilar switches, home infusion, plans of care, compounding, hazardous handling, supplies, and infusion reactions",
+      "Pharmacogenomics, home delivery, cold chain, benefits, authorization, and recall workflows covering PGx consent, biomarker matching, genetic privacy, delivery scheduling, signature/copay consent, address changes, temperature lanes, excursions, returns, benefit investigations, clinical prior authorization, and recall notices"
+    ]
+  },
+  "batch_114": {
+    "slice": "long-term care pharmacy, hospice pharmacy, correctional pharmacy, medication administration, dispensing, benefits, authorization, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/long-term-care-hospice-correctional-medication-administration-dispensing-benefits-authorization-recall-worker-actions.md",
+    "source_focus": [
+      "CMS nursing homes, Medicare SNF/hospice, CMS hospice, Medicaid LTSS, BOP health care, DEA controlled substances, FDA DSCSA/recalls/MedWatch, DailyMed, RxNorm, CDC medication safety, Medicare Part D/Extra Help, Medicaid prescription drugs, HealthCare.gov prior authorization/appeals, HHS HIPAA, NIST, and Twilio sources",
+      "LTC, hospice, and correctional workflows covering regimen review, consultant review, psychotropic review, controlled-substance shift counts, emergency kits, comfort kits, opioid/bowel monitoring, deprescribing, after-hours delivery, correctional intake, keep-on-person medication, directly observed therapy, and release bridge medications",
+      "Medication administration, dispensing, benefits, authorization, and recall workflows covering MAR transcription, missed doses, high-alert double checks, insulin administration, unit dose, controlled-substance inventory, expiration/lot sweeps, DSCSA traceability, SNF/hospice coverage, nonformulary appeals, and facility resident recall notices"
+    ]
+  },
+  "batch_115": {
+    "slice": "hospital pharmacy, emergency department pharmacy, perioperative pharmacy, medication reconciliation, dispensing, benefits, authorization, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/hospital-emergency-perioperative-medication-reconciliation-dispensing-benefits-authorization-recall-worker-actions.md",
+    "source_focus": [
+      "AHRQ medication reconciliation, CDC stewardship/sepsis/overdose/medication safety, CMS EMTALA, Medicare inpatient/outpatient/surgery/ASC/Part D, Medicaid prescription drugs, HealthCare.gov prior authorization/appeals, FDA shortages/recalls/MedWatch/Medication Guides, DailyMed, RxNorm, DEA controlled substances, HHS HIPAA, NIST, and Twilio sources",
+      "Hospital and ED workflows covering admission histories, stewardship, renal dosing, therapeutic monitoring, high-alert verification, shortage substitution, emergency orders, sepsis antibiotics, overdose reversal, and transfer medication handoffs",
+      "Perioperative, med-rec, dispensing, benefits, authorization, and recall workflows covering anticoagulant holds, antibiotic prophylaxis, anesthesia med-rec, pain transitions, admission/transfer/discharge med-rec, BPMH, unit-dose, ADC override, IV batch, coverage, exceptions, and recall sweeps"
+    ]
+  },
+  "batch_116": {
+    "slice": "ambulatory clinic pharmacy, primary care medication management, transitions of care, remote monitoring, benefits, authorization, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/ambulatory-primarycare-transitions-remote-monitoring-benefits-authorization-recall-worker-actions.md",
+    "source_focus": [
+      "AHRQ medication reconciliation and RED toolkit, CDC outpatient antibiotic stewardship, medication safety and immunization schedules, FDA digital health/recalls/MedWatch/Medication Guides, DailyMed, RxNorm, Medicare chronic care management, telehealth, Part D/Extra Help, Medicaid prescription drugs, HealthCare.gov prior authorization/appeals, DEA controlled substances, HHS HIPAA, NIST, and Twilio sources",
+      "Ambulatory and primary-care workflows covering medication review, collaborative protocols, outpatient stewardship, lab follow-up, immunization screening, chronic care medication management, diabetes/hypertension follow-up, deprescribing, and adherence care planning",
+      "Transitions, remote monitoring, clinic dispensing, benefits, authorization, and recall workflows covering post-discharge med-rec, follow-up calls, ED-to-primary-care handoffs, referral prescription handoffs, BP/glucose alerts, device-data review, telehealth check-ins, sample logs, clinic-administered medications, site-of-care review, CCM consent, prior authorization, quantity-limit exceptions, and recall notices"
+    ]
+  },
+  "batch_117": {
+    "slice": "community pharmacy, retail pharmacy, mail-order pharmacy, medication access, adherence, benefits, authorization, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/community-retail-mailorder-medication-access-adherence-benefits-authorization-recall-worker-actions.md",
+    "source_focus": [
+      "FDA NDC, DSCSA, shortages, recalls, MedWatch, Medication Guides, disposal, DailyMed, RxNorm, MedlinePlus drug information, DEA controlled substances and take-back, CDC outpatient stewardship, medication safety, immunization schedules and VIS, Medicare Part D/Extra Help, Medicaid prescription drugs, HealthCare.gov prior authorization/appeals, HHS HIPAA, NIST, and Twilio sources",
+      "Community and retail workflows covering prescription intake, counseling, refill resolution, interaction/allergy review, controlled-substance due diligence, antibiotic counseling, vaccine screening, POS rejects, shortages, disposal, adverse events, and OTC screening",
+      "Mail-order, medication access, adherence, benefits, authorization, and recall workflows covering enrollment/address verification, temperature exceptions, delayed packages, 90-day supply, assistance, copay savings, fill bridges, refill outreach, med-sync, pickup reminders, formulary/cost review, prior authorization, and lot-recall notices"
+    ]
+  },
+  "batch_118": {
+    "slice": "dental pharmacy, oral surgery medications, orthodontic medication support, benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/dental-pharmacy-oral-surgery-orthodontic-medication-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "CDC oral health, dental infection control and outpatient antibiotic stewardship, FDA dental devices, dental amalgam, MedWatch, recalls, Medication Guides, DailyMed, RxNorm, MedlinePlus drug/dental/orthodontia, DEA controlled substances, Medicaid dental care, Medicare dental services, HealthCare.gov dental/prior authorization, HHS HIPAA, NIST, and Twilio sources",
+      "Dental pharmacy and oral-surgery workflows covering medication history, local anesthetic, antibiotics, analgesics, fluoride, sedation, extraction pain medication, postoperative antibiotics, controlled substances, dry socket, and implants",
+      "Orthodontic, dispensing, adverse-event, benefits, authorization, and recall workflows covering appliance irritation, aligner counseling, emergency medication support, in-office medication logs, emergency kits, prescription handoffs, drug reactions, anesthetic reactions, device-medication events, payer packets, prior authorization, and recall notices"
+    ]
+  },
+  "batch_119": {
+    "slice": "vision pharmacy, ophthalmic medications, optometry medication support, optical benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/vision-pharmacy-ophthalmic-optometry-optical-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "CDC vision health, NEI eye condition, FDA contact lenses, FTC eyeglass/contact lens rules, MedlinePlus eye/drug context, Medicaid EPSDT, Medicare eye exams/glaucoma tests, HealthCare.gov/CMS essential health benefits, DailyMed, RxNorm, FDA MedWatch, recalls, Medication Guides, HHS HIPAA, NIST, and Twilio sources",
+      "Vision pharmacy and ophthalmic medication workflows covering ophthalmic medication history, eye-drop counseling, glaucoma adherence, dry-eye therapy, contact-lens solution safety, ocular allergy, post-cataract drops, anti-infectives, steroids, retinal injection premedication, and pediatric eye medications",
+      "Optometry, optical dispensing, adverse-event, benefits, authorization, and recall workflows covering red-eye triage, myopia-control medication, diabetic-eye handoff, low-vision medication review, solution dispensing, sample logs, storage/expiry, adverse events, payer packets, prior authorization, and recall notices"
+    ]
+  },
+  "batch_120": {
+    "slice": "audiology pharmacy, otic medications, ENT medication support, hearing benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/audiology-pharmacy-otic-ent-hearing-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "NIDCD hearing/tinnitus/ear infection/sudden deafness/cochlear implant/balance, FDA hearing aid/OTC/device recall/MedWatch/drug recall, MedlinePlus hearing/drug/vertigo, DailyMed, RxNorm, CDC outpatient antibiotic stewardship, Medicare hearing, Medicaid EPSDT, HealthCare.gov/CMS essential health benefits, HHS HIPAA, and Twilio sources",
+      "Audiology pharmacy and otic medication workflows covering ototoxic medication history, medication reconciliation, tinnitus medication, vertigo medication, hearing-change escalation, antibiotic drops, steroid drops, cerumenolytics, analgesics, pediatric otitis media, and otitis externa",
+      "ENT, dispensing, adverse-event, benefits, authorization, and recall workflows covering sinusitis handoffs, allergic rhinitis hearing symptoms, eustachian tube support, post-tympanostomy drops, cochlear implant medication safety, hearing aid supplies, battery storage, product expiry, adverse events, payer packets, prior authorization, and recall notices"
+    ]
+  },
+  "batch_121": {
+    "slice": "sleep medicine pharmacy, PAP equipment medication support, respiratory sleep benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/sleep-pharmacy-pap-respiratory-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "MedlinePlus sleep apnea, oxygen therapy and drug information; DailyMed; RxNorm; FDA Medication Guides, home-use devices, medical devices, device recalls, recall instructions, MedWatch, drug recalls and safety alerts; Medicare CPAP, DME, oxygen and ventilator coverage; Medicaid EPSDT; HealthCare.gov/CMS essential health benefits; HHS HIPAA; and Twilio sources",
+      "Sleep pharmacy and PAP support workflows covering sleep-apnea medication history, sedative risk, opioid respiratory-depression risk, insomnia medication/PAP interaction, nocturnal hypoxemia, PAP order context, humidification, congestion, mask irritation, cleaning supplies, and device setup",
+      "PAP dispensing, monitoring, benefits, authorization, adverse-event, and recall workflows covering CPAP/BiPAP dispense, mask/tubing/filter resupply, remote monitoring, CPAP trials, supplies benefits, sleep-study coverage, prior authorization, adherence documentation, pressure intolerance, skin breakdown, safety events, recall notices, and nocturnal oxygen"
+    ]
+  },
+  "batch_122": {
+    "slice": "renal pharmacy, dialysis medications, ESRD benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/renal-pharmacy-dialysis-esrd-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "NIDDK kidney failure, hemodialysis, peritoneal dialysis, kidney transplant, CKD anemia, and CKD mineral-bone; MedlinePlus dialysis, kidney failure and drug information; DailyMed; RxNorm; FDA MedWatch, drug recalls, medical-device recalls, recall instructions, Medication Guides; Medicare dialysis services, ESRD, and kidney transplant coverage; Medicaid EPSDT; HealthCare.gov/CMS essential health benefits; HHS HIPAA; and Twilio sources",
+      "Renal pharmacy and dialysis medication workflows covering kidney-failure medication history, dialysis medication reconciliation, renal dose adjustment, hyperkalemia, CKD anemia, mineral-bone medication, hemodialysis timing, anticoagulation, hypotension, access infection antibiotics, PD solution orders, peritonitis antibiotics, and catheter exit-site support",
+      "ESRD, transplant, dispensing, adverse-event, benefits, authorization, and recall workflows covering phosphate binders, ESA monitoring, transplant immunosuppression, transplant drug interactions, dialysate storage/expiry, home dialysis supply dispensing, renal adverse events, Medicare dialysis services, ESRD prior authorization, and dialysis drug/device recall notices"
+    ]
+  },
+  "batch_123": {
+    "slice": "oncology pharmacy, chemotherapy support medications, infusion benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/oncology-pharmacy-chemotherapy-infusion-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "NCI chemotherapy, side effects, immunotherapy, hormone therapy and cancer-drug sources; NIOSH hazardous-drug source; CMS/Medicare home infusion and Medicare chemotherapy coverage; FDA REMS, Medication Guides, MedWatch, drug/device recalls and recall instructions; DailyMed, RxNorm, MedlinePlus drug information, HealthCare.gov/CMS essential health benefits, HHS HIPAA, and Twilio sources",
+      "Oncology pharmacy and chemotherapy workflows covering cancer medication history, oral anticancer adherence, antiemetics, infection risk, cytopenias, neuropathy, regimen verification, cycle timing, premedication, hazardous-drug handling, extravasation, infusion intake, port/catheter safety, and infusion reactions",
+      "Cancer support, dispensing, benefits, authorization, adverse-event, and recall workflows covering immunotherapy events, targeted therapy interactions, hormone therapy adherence, oral oncology dispensing, cold-chain checks, Medicare chemotherapy coverage, prior authorization, chemotherapy adverse events, immune-related events, and drug/device recall notices"
+    ]
+  },
+  "batch_124": {
+    "slice": "cardiology pharmacy, anticoagulation medications, cardiac device benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/cardiology-pharmacy-anticoagulation-cardiac-device-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "NHLBI atrial fibrillation, heart failure, coronary heart disease and high blood pressure; MedlinePlus stroke, warfarin and drug information; DailyMed; RxNorm; FDA Medication Guides, MedWatch, drug recalls, medical devices, home-use devices, device recalls and recall instructions; Medicare cardiac rehabilitation, cardiovascular screenings and DME; HealthCare.gov/CMS essential health benefits; HHS HIPAA; and Twilio sources",
+      "Cardiology pharmacy and anticoagulation workflows covering cardiac medication history, heart-failure reconciliation, diuretic monitoring, antiarrhythmic review, AF stroke prevention, hypertension therapy, warfarin INR monitoring, DOAC adherence, dual antiplatelet therapy, periprocedural handoffs, bleeding escalation, and thromboembolism escalation",
+      "Cardiac device, dispensing, benefits, authorization, adverse-event, and recall workflows covering pacemaker/ICD medication handoffs, stent antiplatelets, heart-valve anticoagulation, anticoagulant dispense education, medication storage/expiry, home BP monitor receipts, adverse events, cardiac rehab benefits, prior authorization, and drug/device recall notices"
+    ]
+  },
+  "batch_125": {
+    "slice": "endocrinology pharmacy, diabetes medications, CGM and pump benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/endocrinology-pharmacy-diabetes-medications-cgm-pump-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "NIDDK diabetes overview, insulin medicines, continuous glucose monitoring and artificial pancreas; CDC living-with-diabetes; MedlinePlus insulin and metformin; DailyMed; RxNorm; FDA Medication Guides, MedWatch, drug recalls, medical devices, home-use devices, device recalls, recall instructions and unauthorized glucose wearable safety communication; Medicare CGM and DSMES; HealthCare.gov/CMS benefit context; HHS HIPAA; and Twilio sources",
+      "Endocrinology pharmacy and diabetes medication workflows covering medication history, insulin reconciliation, noninsulin review, hypoglycemia and hyperglycemia escalation, insulin titration, missed-dose follow-up, metformin tolerability, GLP-1 adherence, sulfonylurea hypoglycemia, and sick-day handoffs",
+      "CGM, pump, dispensing, benefit, authorization, adverse-event, and recall workflows covering sensor training, alerts, uploads, reorders, infusion sets, automated insulin delivery, insulin cold chain, monitoring supplies, glucagon education, CGM DME, DSMES, GLP-1 authorization, drug/device events, and recall notices"
+    ]
+  },
+  "batch_126": {
+    "slice": "respiratory pharmacy, asthma and COPD medications, nebulizer and oxygen benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/respiratory-pharmacy-asthma-copd-nebulizer-oxygen-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "NHLBI asthma and COPD; CDC asthma and COPD; MedlinePlus asthma, COPD, albuterol, budesonide, oxygen therapy and drug information; DailyMed; RxNorm; FDA Medication Guides, MedWatch, drug recalls, medical devices, home-use devices, medical-device recalls and recall instructions; Medicare nebulizer and oxygen coverage; HealthCare.gov/CMS benefit context; HHS HIPAA; and Twilio sources",
+      "Respiratory pharmacy workflows covering asthma medication history, COPD medication reconciliation, rescue-inhaler overuse, controller adherence, inhaled corticosteroid counseling, action-plan handoffs, LAMA/LABA adherence, exacerbation handoffs, acute medication follow-up, and cessation medication handoffs",
+      "Inhaler, nebulizer, oxygen, dispensing, benefit, authorization, adverse-event, and recall workflows covering technique checks, spacer training, nebulizer setup/cleaning, oxygen recertification, ambulatory oxygen, no-smoking safety, inhaler dispense education, nebulizer storage, benefits, authorizations, adverse events, and recall notices"
+    ]
+  },
+  "batch_127": {
+    "slice": "gastroenterology pharmacy, GERD and IBD medications, enteral nutrition benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/gastroenterology-pharmacy-gerd-ibd-enteral-nutrition-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "NIDDK GERD, Crohn's disease, ulcerative colitis and short bowel syndrome; MedlinePlus GERD, Crohn's, ulcerative colitis, omeprazole, mesalamine, infliximab and drug information; DailyMed; RxNorm; FDA Medication Guides, MedWatch, drug recalls, medical devices, home-use devices, medical-device recalls, recall instructions and food labeling/nutrition; CMS enteral nutrition coverage context; HealthCare.gov/CMS benefit context; HHS HIPAA; and Twilio sources",
+      "Gastroenterology pharmacy workflows covering GERD medication history, IBD medication reconciliation, PPI step-down, H2 transition, alarm symptoms, mesalamine adherence, biologic infusion handoffs, immunosuppression safety, flare handoffs, and steroid taper monitoring",
+      "Enteral nutrition, dispensing, benefit, authorization, adverse-event, and recall workflows covering formula orders, tube supply reorders, feeding-tube device handoffs, short-bowel nutrition, PPI/mesalamine dispensing, formula storage, nutrition benefits, biologic benefits, authorizations, adverse events, and recall notices"
+    ]
+  },
+  "batch_128": {
+    "slice": "neurology pharmacy, seizure and migraine medications, infusion and device benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/neurology-pharmacy-seizure-migraine-infusion-device-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "NINDS epilepsy/seizures and migraine; CDC epilepsy; MedlinePlus epilepsy, migraine, levetiracetam, valproic acid, topiramate, sumatriptan, erenumab and drug information; DailyMed; RxNorm; FDA Medication Guides, MedWatch, drug recalls, medical devices, home-use devices, medical-device recalls and recall instructions; Medicare infusion pump coverage; HealthCare.gov/CMS benefit context; HHS HIPAA; and Twilio sources",
+      "Neurology pharmacy workflows covering seizure and migraine medication history, anti-seizure reconciliation, levetiracetam adherence, valproate monitoring, topiramate side effects, breakthrough seizure escalation, rescue medication handoffs, pregnancy risk, triptan review, CGRP adherence, medication-overuse headache, and preventive therapy",
+      "Neurology device, infusion, dispensing, benefit, authorization, adverse-event, and recall workflows covering VNS handoffs, neuromodulation benefits, infusion pump medication, anti-seizure dispensing, injectable cold chain, rescue storage, infusion pump benefits, biologic benefits, prior authorizations, drug events, and recall notices"
+    ]
+  },
+  "batch_129": {
+    "slice": "rheumatology pharmacy, autoimmune medications, infusion and injection benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/rheumatology-pharmacy-autoimmune-infusion-injection-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "NIAMS rheumatoid arthritis, lupus, psoriatic arthritis and ankylosing spondylitis; MedlinePlus rheumatoid arthritis, lupus, psoriatic arthritis, ankylosing spondylitis, methotrexate, hydroxychloroquine, adalimumab, etanercept, infliximab and drug information; DailyMed; RxNorm; FDA Medication Guides, MedWatch, drug recalls, medical devices and device recalls; Medicare infusion pump coverage; HealthCare.gov/CMS benefit context; HHS HIPAA; and Twilio sources",
+      "Rheumatology pharmacy workflows covering medication history, autoimmune reconciliation, DMARD monitoring, methotrexate weekly dosing, hydroxychloroquine eye monitoring, lupus flares, biologic infection risk, vaccine handoffs, RA follow-up, psoriatic arthritis adherence, and ankylosing spondylitis biologic handoffs",
+      "Rheumatology infusion, injection, dispensing, benefit, authorization, adverse-event, and recall workflows covering infliximab handoffs, infusion reactions, injection training, etanercept storage, DMARD education, biologic cold chain, benefits, prior authorization, site-of-care authorization, adverse events, and recall notices"
+    ]
+  },
+  "batch_130": {
+    "slice": "dermatology pharmacy, psoriasis and acne medications, biologic and light-therapy benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/dermatology-pharmacy-psoriasis-acne-biologic-light-therapy-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "NIAMS psoriasis and acne; MedlinePlus psoriasis, acne, isotretinoin, topical tretinoin, clindamycin/benzoyl peroxide, calcipotriene, adalimumab, secukinumab, ustekinumab and drug information; DailyMed; RxNorm; FDA REMS, Medication Guides, MedWatch, drug recalls, medical devices, home-use devices and medical-device recalls; HealthCare.gov/CMS benefit context; HHS HIPAA; and Twilio sources",
+      "Dermatology pharmacy workflows covering psoriasis/acne medication histories, topical steroid counseling, calcipotriene monitoring, psoriasis biologic adherence, flare handoffs, topical retinoids, topical antibiotic/benzoyl peroxide, isotretinoin REMS readiness and lab monitoring, and acne antibiotic stewardship",
+      "Dermatology biologic, light-therapy, dispensing, benefit, authorization, adverse-event, and recall workflows covering biologic handoffs, infection risk, phototherapy referral, home UVB training, topical dispensing, biologic cold chain, benefits, authorizations, pregnancy-risk events, and recall notices"
+    ]
+  },
+  "batch_131": {
+    "slice": "ophthalmology pharmacy, glaucoma and retinal medications, injection and device benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/ophthalmology-pharmacy-glaucoma-retinal-injection-device-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "NEI glaucoma, age-related macular degeneration, diabetic retinopathy and dilated eye exams; CDC vision health; MedlinePlus glaucoma, macular degeneration, diabetic eye problems, latanoprost, timolol, ranibizumab, aflibercept and drug information; DailyMed; RxNorm; FDA Medication Guides, MedWatch, drug recalls, medical devices, home-use devices and medical-device recalls; Medicare glaucoma tests and eye exams; HealthCare.gov/CMS benefit context; HHS HIPAA; and Twilio sources",
+      "Ophthalmology pharmacy workflows covering glaucoma medication history, retinal medication history, latanoprost adherence, timolol safety, eye-drop technique, glaucoma testing, anti-VEGF histories, AMD/diabetic-retinopathy handoffs, post-injection escalation, and dilated exam follow-up",
+      "Ophthalmology injection, device, dispensing, benefit, authorization, adverse-event, and recall workflows covering ranibizumab/aflibercept intervals, OCT handoffs, home tonometry, eye-drop dispensing/storage, intravitreal cold chain, benefits, authorizations, adverse events, and recall notices"
+    ]
+  },
+  "batch_132": {
+    "slice": "urology pharmacy, BPH and overactive bladder medications, catheter and device benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/urology-pharmacy-bph-oab-catheter-device-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "NIDDK BPH, bladder-control problems and urinary retention; MedlinePlus urinary incontinence, urinary catheters, tamsulosin, finasteride, oxybutynin, mirabegron and drug information; DailyMed; RxNorm; FDA Medication Guides, MedWatch, recalls and medical devices; Medicare DME; HealthCare.gov/CMS; HHS HIPAA; and Twilio sources",
+      "Urology pharmacy workflows covering BPH/OAB medication histories, tamsulosin adherence, finasteride monitoring, alpha-blocker fall risk, urinary-retention escalation, oxybutynin safety, mirabegron blood-pressure review, urge incontinence, and UTI rule-out",
+      "Catheter, urology device, benefit, authorization, dispensing, adverse-event, and recall workflows covering supplies, care, infection escalation, DME, bladder scan, storage, payer evidence, product/device events, and recall notices"
+    ]
+  },
+  "batch_133": {
+    "slice": "menopause and reproductive endocrinology pharmacy, hormone medications, fertility and device benefits, authorization, dispensing, adverse-event, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/menopause-reproductive-endocrinology-pharmacy-hormone-fertility-device-benefits-authorization-dispensing-adverse-event-recall-worker-actions.md",
+    "source_focus": [
+      "OWH menopause treatment; MedlinePlus menopause, infertility, estrogens, progesterone, clomiphene, letrozole and drug information; NICHD infertility and ART; CDC ART; FDA menopause medicines, fezolinetant liver warning, birth control, Medication Guides, MedWatch, recalls and devices; DailyMed; RxNorm; HealthCare.gov/CMS; HHS HIPAA; and Twilio sources",
+      "Menopause and hormone workflows covering symptom medication histories, systemic hormone therapy eligibility, vaginal estrogen, progestin protection, fezolinetant monitoring, nonhormonal hot-flash therapy, estrogen risk, progesterone adherence, compounded hormones, and bleeding escalation",
+      "Reproductive endocrinology, fertility, ART, device, benefit, authorization, dispensing, adverse-event, and recall workflows covering infertility histories, clomiphene, letrozole, ovulation timing, injections, OHSS, ovulation tests, embryo custody, ART handoffs, benefits, authorizations, events, and recall notices"
+    ]
+  },
+  "batch_134": {
+    "slice": "transplant pharmacy, immunosuppressants, specialty benefits, authorization, dispensing, adverse-event, infection-risk, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/transplant-pharmacy-immunosuppressants-specialty-benefits-authorization-dispensing-adverse-event-infection-risk-recall-worker-actions.md",
+    "source_focus": [
+      "NIDDK and MedlinePlus kidney transplant context; Medicare kidney transplant coverage; HRSA/OrganDonor.gov and OPTN transplant context; MedlinePlus tacrolimus, cyclosporine, mycophenolate, sirolimus, everolimus, prednisone and drug information; DailyMed; RxNorm; FDA Medication Guides, MedWatch, recalls, shortages and devices; HealthCare.gov/CMS; HHS HIPAA; and Twilio sources",
+      "Transplant immunosuppressant workflows covering histories, transplant-team handoffs, tacrolimus troughs, formulation-switch guardrails, interactions, nephrotoxicity, cyclosporine monitoring, mycophenolate risk/CBC/infection, sirolimus, everolimus, infection escalation, live-vaccine review, and sun-safety counseling",
+      "Specialty dispensing, benefit, authorization, adverse-event, infection-risk, and recall workflows covering refill continuity, delivery, education, coverage, transplant services, tacrolimus/mycophenolate authorizations, adverse events, infection handoffs, and recall notices"
+    ]
+  },
+  "batch_135": {
+    "slice": "rare disease specialty pharmacy, orphan drugs, genetic testing benefits, authorization, dispensing, adverse-event, access support, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/rare-disease-specialty-pharmacy-orphan-drugs-genetic-testing-benefits-authorization-dispensing-adverse-event-access-support-recall-worker-actions.md",
+    "source_focus": [
+      "NIH/GARD rare disease context; FDA rare disease medical products, orphan products, orphan designations/approvals and expanded access; MedlinePlus genetic testing and drug information; NCBI GTR; ClinicalTrials.gov; FDA pharmacogenomic biomarkers, Medication Guides, MedWatch, recalls, shortages and devices; DailyMed; RxNorm; HealthCare.gov/CMS; HHS HIPAA; and Twilio sources",
+      "Rare disease specialty pharmacy workflows covering diagnosis context, orphan drug histories, support resources, clinical trials, designation checks, label alignment, safety programs, shortages, cold-chain delivery, onboarding, assistance, and copay/grant support",
+      "Genetic testing, benefit, authorization, access, adverse-event and recall workflows covering GTR listings, prior authorization, sample custody, result counseling, variant notices, orphan benefits, genetic testing benefits, step therapy, expanded access, adverse events, and recalls"
+    ]
+  },
+  "batch_136": {
+    "slice": "pediatric specialty pharmacy, weight-based dosing, specialty benefits, authorization, dispensing, adverse-event, caregiver messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/pediatric-specialty-pharmacy-weight-based-dosing-specialty-benefits-authorization-dispensing-adverse-event-caregiver-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "MedlinePlus medicines and children, asthma, cystic fibrosis, growth disorders and drug information; FDA pediatric/maternal development, Medication Guides, MedWatch, recalls, shortages and devices; CDC child/adolescent immunization schedules, VIS, vaccine storage/handling, VFC, diabetes and type 1 diabetes; NHLBI asthma and cystic fibrosis; NCI childhood cancers; DailyMed; RxNorm; HealthCare.gov/CMS; HHS HIPAA; and Twilio sources",
+      "Pediatric dosing, dispensing, and messaging workflows covering current weight, BSA, renal/hepatic adjustments, liquid concentrations, compounded suspensions, measuring devices, caregiver consent, school handoffs, VIS, asthma education, and rescue plans",
+      "Pediatric specialty workflows covering cystic fibrosis, diabetes devices, growth hormone, pediatric oncology, specialty benefits, authorizations, adverse events, recalls, and vaccine cold-chain release"
+    ]
+  },
+  "batch_137": {
+    "slice": "geriatric pharmacy, polypharmacy, deprescribing, fall-risk, benefits, authorization, dispensing, adverse-event, caregiver messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/geriatric-pharmacy-polypharmacy-deprescribing-fall-risk-benefits-authorization-dispensing-adverse-event-caregiver-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "NIA safe medicines while aging; MedlinePlus older adult health, falls and drug information; CDC STEADI and older adult falls; ACL family caregiver support; Medicare Part D, Extra Help, chronic care, home health and DME; DailyMed; RxNorm; FDA Medication Guides, MedWatch, recalls, shortages and devices; HealthCare.gov/CMS; HHS HIPAA; and Twilio sources",
+      "Geriatric medication, polypharmacy, deprescribing, and fall-risk workflows covering medication reviews, high-risk drugs, duplicate therapy, prescribing cascades, benzodiazepines, anticholinergic burden, PPI review, hypoglycemia, orthostasis, post-fall handoffs, renal dosing, and packaging",
+      "Caregiver messaging, benefits, authorization, adverse-event, and recall workflows covering caregiver authority, dementia adherence, Part D MTM, home health support, home infusion/DME, adverse events, and drug/device recall notices"
+    ]
+  },
+  "batch_138": {
+    "slice": "palliative care pharmacy, hospice medications, symptom control, benefits, authorization, dispensing, adverse-event, caregiver messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/palliative-care-pharmacy-hospice-medications-symptom-control-benefits-authorization-dispensing-adverse-event-caregiver-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "MedlinePlus palliative care, hospice care, pain, constipation, nausea/vomiting, delirium and drug information; NCI palliative care; NIA end-of-life care; Medicare and CMS hospice coverage; FDA opioid medications, naloxone, Medication Guides, MedWatch, recalls, shortages and devices; DailyMed; RxNorm; HealthCare.gov/CMS; HHS HIPAA; and Twilio sources",
+      "Palliative medication review and symptom-control workflows covering serious illness histories, goals alignment, comfort kits, pain, breakthrough pain, dyspnea, nausea, constipation, delirium, terminal secretions, opioid rotation, sedation/respiratory risk, and naloxone education",
+      "Palliative dispensing, caregiver messaging, benefit, authorization, adverse-event, and recall workflows covering after-hours delivery, compounded liquids, caregiver contact, symptom escalation, hospice coverage, non-hospice authorizations, home infusion, adverse events, recalls, and discontinuation reconciliation"
+    ]
+  },
+  "batch_139": {
+    "slice": "behavioral health pharmacy, psychiatric medications, substance-use treatment medications, benefits, authorization, dispensing, adverse-event, crisis messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/behavioral-health-pharmacy-psychiatric-substance-use-medications-benefits-authorization-dispensing-adverse-event-crisis-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "NIMH mental-health medications, depression and suicide prevention; MedlinePlus mental health, substance-use disorder, clozapine, lithium, buprenorphine, methadone, naltrexone and drug information; SAMHSA treatment options, 988 and crisis care; FDA opioid medications, naloxone, Medication Guides, MedWatch, recalls and devices; DEA controlled substances; HHS behavioral-health HIPAA and insurance help; Medicare mental-health and Part D; DailyMed; RxNorm; HealthCare.gov/CMS; HHS HIPAA; and Twilio sources",
+      "Psychiatric medication workflows covering medication histories, treatment goals, antidepressants, suicidality watch periods, serotonin interactions, antipsychotics, clozapine, lithium, valproate, stimulants, and benzodiazepine taper boundaries",
+      "Substance-use medication, crisis messaging, benefit, authorization, adverse-event, and recall workflows covering OUD/AUD medications, buprenorphine, methadone, naloxone, naltrexone, crisis-resource handoff, parity/coverage, payer evidence, product/device recalls, and authorized recipient messaging"
+    ]
+  },
+  "batch_140": {
+    "slice": "emergency department pharmacy, urgent medications, transitions of care, benefits, authorization, dispensing, adverse-event, follow-up messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/emergency-department-pharmacy-urgent-medications-transitions-benefits-authorization-dispensing-adverse-event-follow-up-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "CMS EMTALA; Medicare emergency department services and Part D; AHRQ medication reconciliation and RED discharge toolkit; CDC sepsis, hospital antibiotic stewardship and overdose prevention; HRSA Poison Help; FDA opioid medications, naloxone, disposal, Medication Guides, MedWatch, recalls and medical devices; MedlinePlus warfarin, apixaban, pain, asthma, albuterol, COPD and drug information; DailyMed; RxNorm; HealthCare.gov prior authorization; HHS HIPAA; and Twilio sources",
+      "Emergency department medication intake and time-critical workflows covering urgent medication histories, best-possible medication histories, critical allergies, high-alert verification, EMTALA transfer medications, sepsis antibiotics, antibiotic stewardship, overdose/naloxone, toxic exposures, anticoagulation reversal, acute pain, asthma and COPD rescue medications",
+      "Emergency department transition, benefit, authorization, dispensing, adverse-event, messaging and recall workflows covering discharge reconciliation, antibiotic follow-up, prescription pickup barriers, take-home medications, starter packs, drug coverage, urgent authorization exceptions, safety events and drug/device recalls"
+    ]
+  },
+  "batch_141": {
+    "slice": "hospital inpatient pharmacy, medication administration records, sterile compounding, formulary, transitions, benefits, authorization, adverse-event, patient messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/hospital-inpatient-pharmacy-medication-administration-sterile-compounding-formulary-transitions-benefits-authorization-adverse-event-patient-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "Medicare inpatient hospital care and Part D; AHRQ medication reconciliation, care coordination and RED discharge toolkit; Joint Commission National Patient Safety Goals; ISMP/ECRI acute-care high-alert medications; USP chapters 797 and 800; FDA compounding, drug shortages, DSCSA, NDC Directory, Medication Guides, MedWatch, recalls and devices; current NIOSH hazardous-drug list; CDC hospital antibiotic stewardship; DailyMed; RxNorm; MedlinePlus drug information; HealthCare.gov prior authorization; HHS HIPAA; and Twilio sources",
+      "Hospital inpatient pharmacy workflows covering admission, transfer, discharge, renal-dose review, therapeutic drug monitoring, MAR/eMAR barcode exceptions, high-alert checks, missed-dose variances, PRN effectiveness and smart-pump exceptions",
+      "Hospital sterile compounding, formulary, transition, benefit, authorization, adverse-event, message, recall and traceability workflows covering USP 797/800, beyond-use dates, environmental excursions, hazardous-drug handling, nonformulary requests, therapeutic interchange, shortages, DSCSA, recalls and patient messaging"
+    ]
+  },
+  "batch_142": {
+    "slice": "ambulatory surgery center pharmacy, perioperative medications, sterile supplies, anesthesia handoffs, benefits, authorization, adverse-event, patient messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/ambulatory-surgery-center-pharmacy-perioperative-medications-sterile-supplies-anesthesia-handoffs-benefits-authorization-adverse-event-patient-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "Medicare ambulatory surgical center and surgery coverage, CMS ASC payment, AHRQ medication reconciliation and RED discharge toolkit, Joint Commission National Patient Safety Goals, CDC injection safety and hand hygiene, USP chapters 797 and 800, FDA compounding, current NIOSH hazardous-drug list, MedlinePlus anesthesia/pain/drug information, FDA opioid/naloxone/disposal/Medication Guides/MedWatch/recalls/devices, DailyMed, RxNorm, Medicare Part D, HealthCare.gov prior authorization, HHS HIPAA, and Twilio sources",
+      "ASC pharmacy and perioperative medication workflows covering pre-op reconciliation, same-day holds/resumes, anticoagulant holds, diabetes instructions, antibiotic prophylaxis, procedure time-outs, discharge analgesia, local anesthetic max dose, neuromuscular reversal, sedation monitoring, recovery readiness, anesthesia handoffs and controlled-substance waste",
+      "ASC sterile supply, transition, benefit, authorization, adverse-event, messaging and recall workflows covering vial safety, sterile syringes, USP 797/800 point-of-care prep, hazardous-drug procedures, post-op prescription access, follow-up messaging, ASC coverage, implant/specialty authorizations, adverse events and drug/device/supply recalls"
+    ]
+  },
+  "batch_143": {
+    "slice": "radiology and interventional imaging pharmacy, contrast medications, sedation handoffs, device supplies, benefits, authorization, adverse-event, patient messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/radiology-interventional-imaging-pharmacy-contrast-medications-sedation-handoffs-device-supplies-benefits-authorization-adverse-event-patient-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "ACR contrast guidance, RadiologyInfo contrast/radiation safety, FDA medical imaging/MRI/device/recall/MedWatch contexts, Medicare diagnostic and outpatient coverage, HealthCare.gov prior authorization, NIDDK/MedlinePlus kidney failure context, MedlinePlus anesthesia/drug reactions/drug information, DailyMed, RxNorm, HHS HIPAA, and Twilio sources",
+      "Radiology contrast workflows covering allergy history, renal-function screens, metformin hold/resume, iodinated dose validation, gadolinium risk, premedication, acute and delayed contrast reactions, MRI implant/device safety, gadolinium instructions, and CT contrast substitutions",
+      "Interventional imaging, nuclear medicine, benefit, authorization, adverse-event, message and recall workflows covering sedation handoffs, anticoagulant holds, post-procedure symptoms, reversal readiness, injector supplies, catheter/wire traceability, radiopharmaceuticals, extravasation, coverage, authorization, adverse events and recalls"
+    ]
+  },
+  "batch_144": {
+    "slice": "dialysis center pharmacy, renal medications, vascular access supplies, benefits, authorization, adverse-event, patient messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/dialysis-center-pharmacy-renal-medications-vascular-access-supplies-benefits-authorization-adverse-event-patient-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "Medicare dialysis services/supplies, ESRD and Part D; CMS ESRD conditions-for-coverage; CDC dialysis safety; NIDDK hemodialysis, peritoneal dialysis, anemia in CKD, mineral/bone disorder and kidney failure; MedlinePlus dialysis, kidney failure, lab tests and drug information; DailyMed; RxNorm; FDA Medication Guides, MedWatch, recalls and medical devices; HealthCare.gov prior authorization; HHS HIPAA; and Twilio sources",
+      "Dialysis treatment workflows covering medication reconciliation, medication timing, missed treatment risk, intradialytic heparin, hypotension medication reviews, dialysate potassium/calcium orders, dialyzer handling, vascular access infection, catheter locks and central-line care",
+      "Renal medication, benefit, authorization, messaging, adverse-event and recall workflows covering PD solution orders, peritonitis antibiotics, exit-site medication, ESA, iron, phosphate binders, cinacalcet, hyperkalemia, renal dosing, ESRD coverage, home dialysis supplies, outreach, safety events and recalls"
+    ]
+  },
+  "batch_145": {
+    "slice": "infusion center pharmacy, biologics, chemotherapy support medications, infusion pumps, benefits, authorization, adverse-event, patient messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/infusion-center-pharmacy-biologics-chemotherapy-support-medications-infusion-pumps-benefits-authorization-adverse-event-patient-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "NCI chemotherapy, immunotherapy, cancer drugs and treatment side effects; FDA biosimilars, Drugs@FDA, REMS, device, MedWatch and recall contexts; Medicare chemotherapy, infusion pump, home infusion and Part D coverage; CMS home infusion; USP 797/800; current NIOSH hazardous-drug list; DailyMed; RxNorm; MedlinePlus drug information; HealthCare.gov prior authorization; HHS HIPAA; and Twilio sources",
+      "Infusion center regimen and chemotherapy-support workflows covering regimen intake, premedication, treatment-day lab gates, chemotherapy dose checks, cycle delays, antiemetics, growth factors, extravasation kit readiness and REMS verification",
+      "Biologic, infusion reaction, access, pump, sterile-prep, benefit, authorization, messaging, adverse-event and recall workflows covering first-dose observation, immune adverse events, biosimilars, line patency, line infection, pump programming, USP 797/800, coverage, authorizations, events and recalls"
+    ]
+  },
+  "batch_146": {
+    "slice": "home infusion pharmacy, parenteral nutrition, line care supplies, benefits, authorization, adverse-event, patient messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/home-infusion-pharmacy-parenteral-nutrition-line-care-supplies-benefits-authorization-adverse-event-patient-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "Medicare home infusion, infusion pumps, durable medical equipment and home health services; CMS home infusion and Medicare Coverage Database; USP 797/800; FDA compounding, medication errors, MedWatch, devices and recalls; DailyMed; RxNorm; MedlinePlus; CDC injection safety; NIOSH hazardous-drug list; AHRQ medication reconciliation; HealthCare.gov prior authorization; HHS HIPAA; and Twilio messaging sources",
+      "Home infusion operations covering start-of-care, safety/storage, teach-back, after-hours triage, delivery chain of custody and missed-visit rescheduling",
+      "Parenteral nutrition, line-care, pump, benefit, authorization, messaging, medication-error and recall workflows covering TPN order review, lab monitoring, compounding BUD, pump-rate programming, catheter supplies, DME supplier assignment and FDA recall notices"
+    ]
+  },
+  "batch_147": {
+    "slice": "long-term care pharmacy, skilled nursing medication management, transitions of care, benefits, authorization, adverse-event, patient messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/long-term-care-pharmacy-skilled-nursing-medication-management-transitions-benefits-authorization-adverse-event-patient-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "CMS nursing homes, SNF PPS and MDS technical information; Medicare skilled nursing facility care, Care Compare and Part D; AHRQ medication reconciliation; CDC medication safety; FDA drug safety, medication errors, MedWatch and recalls; DailyMed; RxNorm; MedlinePlus; HealthCare.gov prior authorization and appeals; HHS HIPAA; and Twilio messaging sources",
+      "Skilled nursing medication management covering admission reconciliation, Part A/Part D boundaries, discharge handoffs, MDS medication assessment and PDPM/NTA evidence",
+      "Consultant pharmacist, LTC medication operations, benefit, authorization, adverse-event, messaging and recall workflows covering MRR, irregularity follow-up, GDR, high-risk medication reviews, controlled substances, transition fills, medication errors and unit-dose recalls"
+    ]
+  },
+  "batch_148": {
+    "slice": "hospice pharmacy, palliative medication management, comfort-kit operations, benefits, authorization, adverse-event, patient messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/hospice-pharmacy-palliative-medication-management-comfort-kit-benefits-authorization-adverse-event-patient-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "Medicare hospice care and Part D; CMS hospice oversight and quality reporting; NCI palliative and end-of-life care; AHRQ medication reconciliation; CDC medication safety; FDA drug safety, medication errors, MedWatch and recalls; DailyMed; RxNorm; MedlinePlus; HealthCare.gov prior authorization and appeals; HHS HIPAA; and Twilio messaging sources",
+      "Hospice pharmacy workflows covering episode medication scope, initial reconciliation, related/unrelated drug determinations, coverage, revocation transition and nonformulary authorization",
+      "Palliative medication, comfort-kit, adverse-event, messaging and recall workflows covering symptom goals, opioids, dyspnea, agitation, nausea, secretions, seizures, route conversions, controlled-substance disposal, medication errors and comfort-medication recalls"
+    ]
+  },
+  "batch_149": {
+    "slice": "home health medication management, nursing visits, durable medical equipment, benefits, authorization, adverse-event, patient messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/home-health-medication-management-nursing-visits-durable-medical-equipment-benefits-authorization-adverse-event-patient-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "Medicare home health services, DME, home infusion and infusion pumps; CMS home health agencies, quality reporting, home health PPS and Medicare Coverage Database; AHRQ medication reconciliation; CDC medication and injection safety; FDA medication errors, MedWatch, medical devices and recalls; DailyMed; RxNorm; MedlinePlus; HealthCare.gov prior authorization; HHS HIPAA; and Twilio messaging sources",
+      "Home health medication workflows covering start-of-care reconciliation, plan-of-care medication orders, teach-back, PRN monitoring, high-risk medication fall review, insulin, anticoagulants, wound supplies, injection training and adherence barriers",
+      "Nursing visit, DME, benefit, authorization, adverse-event, messaging and recall workflows covering visit observations, missed visits, vital-sign escalations, oxygen, nebulizers, mobility devices, DME coverage, medication errors and drug/device/supply recalls"
+    ]
+  },
+  "batch_150": {
+    "slice": "remote patient monitoring medication management, connected devices, benefits, authorization, adverse-event, patient messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/remote-patient-monitoring-medication-management-connected-devices-benefits-authorization-adverse-event-patient-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "Medicare telehealth, chronic care management and DME; CMS Medicare Coverage Database; FDA digital health, devices, MAUDE, device advice, recalls, MedWatch, medication errors and safety alerts; HealthIT.gov privacy/security/HIPAA; HHS HIPAA; NIST Privacy Framework; DailyMed; RxNorm; MedlinePlus; CDC medication safety; HealthCare.gov prior authorization; and Twilio messaging sources",
+      "RPM setup and data integrity covering onboarding, device identity, data-quality gaps, threshold protocols, observation mapping, software updates and privacy access review",
+      "Connected-device medication, benefit, authorization, adverse-event, messaging and recall workflows covering blood pressure, weight, pulse ox, glucose, wearables, coverage, chronic-care linkage, device safety, cybersecurity, messages and recalls"
+    ]
+  },
+  "batch_151": {
+    "slice": "telehealth medication management, virtual visits, e-prescribing, benefits, authorization, adverse-event, patient messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/telehealth-medication-management-virtual-visits-e-prescribing-benefits-authorization-adverse-event-patient-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "Medicare telehealth and chronic care; HHS telehealth and policy; HealthIT.gov interoperability, certification, and privacy/security; HHS HIPAA; Federal Register/DEA EPCS; FDA medication errors, MedWatch, drug recalls and safety alerts; DailyMed; RxNorm; MedLinePlus; CDC medication safety; HealthCare.gov authorization and appeals; Twilio messaging; and NIST privacy sources",
+      "Telehealth setup covering medication intake, patient identity/location, platform privacy, virtual medication reconciliation, symptom triage, chronic medication follow-up, controlled-substance review, counseling, and MTM",
+      "E-prescribing, benefit, authorization, adverse-event, messaging, and recall workflows covering payload validation, allergy review, identity proofing, routing, refill, change/cancel, errors, coverage, prior authorization, formulary exceptions, aftercare, pickup/delivery, and recalls"
+    ]
+  },
+  "batch_152": {
+    "slice": "retail clinic medication management, urgent care pharmacy workflows, benefits, authorization, adverse-event, patient messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/retail-clinic-urgent-care-medication-management-benefits-authorization-adverse-event-patient-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "Medicare urgently needed care and FQHC coverage; CMS place-of-service codes; CDC outpatient antibiotic prescribing, sepsis, respiratory viruses, VIS and medication safety; VAERS; FDA medication errors, MedWatch, recalls and safety alerts; DailyMed; RxNorm; MedLinePlus; HealthCare.gov authorization and appeals; HHS HIPAA; and Twilio messaging sources",
+      "Retail clinic workflows covering intake, point-of-care tests, medication history, vaccine screening, antibiotic stewardship, respiratory protocols, minor-injury medication review, and pharmacist/prescriber collaboration",
+      "Urgent-care workflows covering red-flag triage, sepsis warnings, allergy/interaction review, short-course prescriptions, discharge instructions, referral handoffs, benefits, authorization, adverse events, messages, and recalls"
+    ]
+  },
+  "batch_153": {
+    "slice": "occupational health clinic medication management, workplace injury, testing, benefits, authorization, adverse-event, patient messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/occupational-health-clinic-workplace-injury-testing-benefits-authorization-adverse-event-patient-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "OSHA recordkeeping, bloodborne pathogens, hazard communication, respiratory protection, occupational noise and heat; CDC/NIOSH and hierarchy of controls; DOT drug and alcohol testing; SAMHSA drug-free workplace; EEOC medical examinations; DOL OWCP; CDC respiratory viruses and VIS; VAERS; FDA medication errors, MedWatch, recalls and safety alerts; DailyMed; RxNorm; MedlinePlus; HHS HIPAA; and Twilio messaging sources",
+      "Occupational clinic workflows covering injury intake, first-aid boundary, return-to-work restrictions, hazard communication, respirator clearance, hearing conservation, heat-stress medication risk, and workplace exposures",
+      "Occupational testing, employee health, workers compensation, authorization, adverse-event, messaging, and recall workflows covering chain-of-custody, fitness-for-duty, immunization clearance, work restrictions, evidence packets, treatment authorization, messages, and recalls"
+    ]
+  },
+  "batch_154": {
+    "slice": "school health clinic medication management, student injury, immunization, testing, benefits, authorization, adverse-event, family messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/school-health-clinic-student-injury-immunization-testing-benefits-authorization-adverse-event-family-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "CDC Healthy Schools and HEADS UP; CMS Medicaid school-based services guidance; Department of Education FERPA; HHS HIPAA; CDC immunization schedules, VIS, VFC, respiratory viruses and medication safety; VAERS; FDA medication errors, MedWatch, drug recalls and safety alerts; DailyMed; RxNorm; MedlinePlus; and Twilio messaging sources",
+      "School health workflows covering nurse intake, health-record release, chronic action plans, emergency contacts, medication administration, rescue medication, field trips, diabetes supplies, and FERPA/HIPAA privacy boundaries",
+      "Student injury, immunization, testing, Medicaid school-based service, authorization, adverse-event, family messaging, and recall workflows covering concussion, first aid, immunization gaps, VFC, VIS, testing, service documentation, reactions, family messages, and recalls"
+    ]
+  },
+  "batch_155": {
+    "slice": "college campus health clinic medication management, student injury, immunization, testing, benefits, authorization, adverse-event, messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/college-campus-health-clinic-student-injury-immunization-testing-benefits-authorization-adverse-event-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "CDC STI clinical guidance, contraception, meningococcal vaccines/risk, HEADS UP, immunization schedules, VIS and respiratory viruses; Department of Education campus security and FERPA; HHS HIPAA; SAMHSA 988 and Find Help; VAERS; FDA medication errors, MedWatch, recalls and safety alerts; DailyMed; RxNorm; MedlinePlus; HealthCare.gov authorization and appeals; and Twilio messaging sources",
+      "Campus health workflows covering intake, record release, mental-health crisis referral, campus safety handoff, confidential sexual-health visits, chronic action plans, concussion follow-up, sports injuries, medication administration, rescue medication, and immunization requirements",
+      "Campus testing, benefit, authorization, adverse-event, messaging, and recall workflows covering STI/respiratory testing, contraception counseling, student-plan referrals, prior authorization, adverse events, aftercare, test messages, and recalls"
+    ]
+  },
+  "batch_156": {
+    "slice": "correctional health medication management, intake, injury, testing, benefits, authorization, adverse-event, messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/correctional-health-medication-intake-injury-testing-benefits-authorization-adverse-event-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "BOP medical care, mental health, substance abuse treatment and reentry; CDC correctional health and respiratory viruses; PREA Resource Center; HealthCare.gov incarcerated people, special enrollment, prior authorization and appeals; SAMHSA treatment, 988 and Find Help; HHS HIPAA; FDA medication errors, MedWatch, drug recalls and safety alerts; DailyMed; RxNorm; MedlinePlus; and Twilio messaging sources",
+      "Correctional clinical workflows covering intake, medication continuity, chronic care, mental health, substance use, infectious disease, booking transfer, segregation rounds, referrals, emergency handoffs, record release, and observed administration",
+      "Correctional benefits, authorization, adverse-event, messaging, recall and reentry workflows covering release medication, respiratory/STI testing, coverage navigation, nonformulary authorization, offsite transport, reactions, injury review, recalls, and warm handoffs"
+    ]
+  },
+  "batch_157": {
+    "slice": "community reentry health medication continuity, benefits, housing, transportation, authorization, adverse-event, messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/community-reentry-health-medication-continuity-benefits-housing-transportation-authorization-adverse-event-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "BOP reentry; HealthCare.gov incarcerated people, special enrollment, prior authorization and appeals; CMS Medicaid reentry guidance PDFs; HUD Housing Choice Voucher and Continuum of Care; SAMHSA treatment, 988 and Find Help; HHS HIPAA; FDA medication errors, MedWatch, drug recalls and safety alerts; DailyMed; RxNorm; MedlinePlus; and Twilio messaging sources",
+      "Community reentry health workflows covering medication continuity, coverage SEP, MOUD handoff, mental-health crisis handoff, infectious-disease follow-up, primary care, pharmacy transfer, consent release, and identity/benefit documents",
+      "Reentry benefits, housing, transportation, authorization, adverse-event, messaging and recall workflows covering Medicaid, marketplace SEP, coverage appeals, voucher/CoC referrals, transport, nonformulary/specialty auth, care gaps, reminders, and recalls"
+    ]
+  },
+  "batch_158": {
+    "slice": "homeless shelter health medication continuity, benefits, housing, transportation, authorization, adverse-event, messaging, and recall workflows",
+    "new_actions": 25,
+    "new_quarantine_items": 5,
+    "primary_report": "reports/homeless-shelter-health-medication-continuity-benefits-housing-transportation-authorization-adverse-event-messaging-recall-worker-actions.md",
+    "source_focus": [
+      "HUD CoC and HCV; HRSA Find a Health Center; SAMHSA homelessness programs, PATH, Find Help, 988 and treatment options; CMS NEMT; HealthCare.gov special enrollment, prior authorization and appeals; HHS HIPAA; FDA medication errors, MedWatch, drug recalls and safety alerts; DailyMed; RxNorm; MedlinePlus; and Twilio messaging sources",
+      "Homeless shelter health workflows covering intake, health-center referral, crisis resources, treatment referral, infectious-disease follow-up, consent release, care-gap escalation, and discharge handoff",
+      "Shelter medication, benefit, housing, transportation, authorization, adverse-event, messaging and recall workflows covering medication reconciliation, storage, refill, Medicaid/marketplace, CoC, voucher, PATH, transport, specialty auth, medication reactions, reminders, recalls and outbreak notices"
+    ]
+  }
+}

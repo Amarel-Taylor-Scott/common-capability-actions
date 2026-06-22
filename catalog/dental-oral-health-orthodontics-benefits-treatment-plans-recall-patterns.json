@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.dental_oral_health_orthodontics_benefits_treatment_plans_recall_patterns.v1",
+  "patterns": [
+    "Dental Patient Intake Medical History Packet",
+    "Dental Radiograph Consent Record Packet",
+    "Dental Infection Control Operatory Packet",
+    "Restorative Caries Treatment Plan Packet",
+    "Dental Amalgam Material Risk Packet",
+    "Extraction Oral Surgery Referral Packet",
+    "Dental Emergency Pain Triage Packet",
+    "Dental Claim Preestimate Packet",
+    "Caries Risk Prevention Packet",
+    "Fluoride Sealant Packet",
+    "Periodontal Screening Follow-Up Packet",
+    "Oral Cancer Screening Referral Packet",
+    "Pregnancy Oral Health Packet",
+    "Tobacco Cessation Dental Packet",
+    "Orthodontic Consult Records Packet",
+    "Orthodontic Treatment Plan Consent Packet",
+    "Aligner Appliance Tracking Packet",
+    "Retainer Recall Packet",
+    "Orthodontic Progress Photo Boundary Packet",
+    "Dental Medicaid Coverage Packet",
+    "Marketplace Dental Coverage Packet",
+    "Medicare Dental Exception Packet",
+    "Treatment Plan Cost Estimate Financing Packet",
+    "Dental Hygiene Recall Packet",
+    "Failed Appointment Follow-Up Packet"
+  ],
+  "updated_at": "2026-06-10T09:14:31Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.long_term_care_hospice_correctional_medication_administration_dispensing_benefits_authorization_recall_patterns.v1",
+  "patterns": [
+    "LTC Medication Regimen Review Packet",
+    "Consultant Pharmacist Monthly Review Packet",
+    "Antipsychotic Psychotropic Review Packet",
+    "Controlled Substance Shift Count Packet",
+    "LTC Emergency Kit Restock Packet",
+    "Hospice Comfort Kit Order Packet",
+    "Hospice Opioid Bowel Regimen Monitor Packet",
+    "Hospice Deprescribing Reconciliation Packet",
+    "Hospice After-Hours STAT Delivery Packet",
+    "Correctional Intake Medication Continuity Packet",
+    "Keep-On-Person Medication Packet",
+    "Correctional Directly Observed Therapy Packet",
+    "Release Bridge Medication Packet",
+    "MAR Transcription Verification Packet",
+    "Missed Dose Exception Packet",
+    "High-Alert Medication Double-Check Packet",
+    "Insulin Sliding Scale Administration Packet",
+    "Unit Dose Cart Fill Packet",
+    "Controlled Substance Perpetual Inventory Packet",
+    "Expiration Lot Recall Sweep Packet",
+    "DSCSA Traceability Packet",
+    "SNF Part A Pharmacy Coverage Packet",
+    "Hospice Medication Coverage Packet",
+    "LTC Nonformulary Exception Appeal Packet",
+    "Facility Resident Drug Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T10:32:58Z"
+}

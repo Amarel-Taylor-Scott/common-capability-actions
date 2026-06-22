@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.public_health_immunization_screening_community_clinics_prevention_patterns.v1",
+  "patterns": [
+    "Public Health Outreach Campaign Consent Packet",
+    "Public Health Language Access Material Packet",
+    "Public Health Community Event Registration Packet",
+    "Community Health Worker Follow-Up Packet",
+    "Public Health Equity Outreach Packet",
+    "Immunization Schedule Review Packet",
+    "Vaccine Finder Referral Packet",
+    "Vaccine Information Statement Consent Packet",
+    "Immunization Storage Temperature Excursion Packet",
+    "School Immunization Clinic Roster Packet",
+    "Immunization Reminder Recall Packet",
+    "Cancer Screening Referral Packet",
+    "Blood Pressure Screening Follow-Up Packet",
+    "Diabetes Prevention Referral Packet",
+    "HIV STI Testing Referral Packet",
+    "Screening Results Follow-Up Boundary Packet",
+    "FQHC Locator Referral Packet",
+    "Community Clinic Sliding Fee Screening Packet",
+    "Uninsured Community Clinic New Patient Packet",
+    "Mobile Community Clinic Event Packet",
+    "Community Clinic Coverage 340B Boundary Packet",
+    "Tobacco Cessation Referral Packet",
+    "Lead Screening Referral Packet",
+    "Falls Prevention Referral Packet",
+    "Naloxone Overdose Education Packet"
+  ],
+  "updated_at": "2026-06-10T08:48:29Z"
+}

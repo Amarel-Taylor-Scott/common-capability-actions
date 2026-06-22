@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.rare_disease_specialty_pharmacy_orphan_drugs_genetic_testing_benefits_authorization_dispensing_adverse_event_access_support_recall_patterns.v1",
+  "patterns": [
+    "Rare Disease Diagnosis Context Packet",
+    "Orphan Drug Medication History Packet",
+    "Rare Disease Patient Support Resource Packet",
+    "Rare Disease Clinical Trial Referral Context Packet",
+    "Orphan Drug Designation Status Check Packet",
+    "Orphan Drug Approval Label Alignment Packet",
+    "Orphan Drug REMS Safety Program Packet",
+    "Orphan Drug Shortage Access Packet",
+    "Orphan Drug Cold Chain Delivery Packet",
+    "Rare Disease Specialty Pharmacy Onboarding Packet",
+    "Manufacturer Patient Assistance Packet",
+    "Rare Disease Copay Foundation Grant Packet",
+    "Rare Disease Genetic Test Order Context Packet",
+    "GTR Test Listing Review Packet",
+    "Rare Disease Genetic Testing Prior Authorization Packet",
+    "Genetic Testing Sample Collection Kit Tracking Packet",
+    "Genetic Test Result Handoff Counseling Packet",
+    "Variant Reclassification Notice Packet",
+    "Orphan Drug Benefit Packet",
+    "Genetic Testing Benefit Packet",
+    "Orphan Drug Prior Authorization Packet",
+    "Rare Disease Step Therapy Exception Packet",
+    "Orphan Drug Adverse Event Packet",
+    "Orphan Drug Device Recall Notice Packet",
+    "Rare Disease Expanded Access Context Packet"
+  ],
+  "updated_at": "2026-06-10T13:19:09Z"
+}

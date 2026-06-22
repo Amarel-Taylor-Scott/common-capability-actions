@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.retail_clinic_urgent_care_medication_management_benefits_authorization_adverse_event_patient_messaging_recall_patterns.v1",
+  "patterns": [
+    "Retail Clinic Visit Intake Scope Packet",
+    "Retail Clinic Point Of Care Test Order Result Packet",
+    "Retail Clinic Medication History Reconciliation Packet",
+    "Retail Clinic Vaccine Screening VIS Consent Packet",
+    "Retail Clinic Antibiotic Stewardship Packet",
+    "Retail Clinic Strep Flu Covid Respiratory Protocol Packet",
+    "Retail Clinic Minor Injury Medication Packet",
+    "Urgent Care Triage Acuity Red Flag Packet",
+    "Urgent Care Sepsis Warning Escalation Packet",
+    "Urgent Care Medication Allergy Interaction Packet",
+    "Urgent Care Short Course Prescription Review Packet",
+    "Urgent Care Discharge Medication Instruction Packet",
+    "Urgent Care Follow-Up Referral Handoff Packet",
+    "Walk-In Clinic Pediatric Medication Dosing Packet",
+    "Walk-In Clinic Pregnancy Lactation Medication Caution Packet",
+    "Retail Pharmacy Clinic Pharmacist Prescriber Collaboration Packet",
+    "Urgent Care Coverage Packet",
+    "FQHC Retail Clinic Coverage Packet",
+    "Point Of Care Medication Prior Authorization Packet",
+    "Urgent Care Referral Imaging Lab Authorization Packet",
+    "Urgent Care Medication Reaction Report Packet",
+    "Urgent Care Vaccine Adverse Event Packet",
+    "Urgent Care After Visit Summary Message Packet",
+    "Urgent Care Test Result Follow-Up Message Packet",
+    "Clinic Dispensed Medication Recall Packet"
+  ],
+  "updated_at": "2026-06-10T15:43:08Z"
+}

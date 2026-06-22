@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.data_integration_quality_patterns.v1",
+  "patterns": [
+    "Connector Catalog Manifest Packet",
+    "Source Stream Schema Selection Packet",
+    "Incremental Cursor State Packet",
+    "Full Refresh Backfill Plan Packet",
+    "Sync Mode Policy Packet",
+    "Tap Target Contract Packet",
+    "Pipeline Secret Config Packet",
+    "Schema Drift Detection Packet",
+    "CDC Snapshot Log Position Packet",
+    "Kafka Connect Connector Config Packet",
+    "CDC Topic Offset Lag Packet",
+    "Reverse ETL Audience Sync Packet",
+    "Destination Upsert Merge Key Packet",
+    "SCD2 Snapshot History Packet",
+    "dbt Source Freshness SLA Packet",
+    "dbt Data Test Result Packet",
+    "Great Expectations Validation Packet",
+    "OpenMetadata Quality Incident Packet",
+    "Lineage Event Emission Packet",
+    "Metadata Ingestion Recipe Packet",
+    "Asset Materialization Freshness Packet",
+    "Orchestrated Pipeline Retry Backfill Packet",
+    "NiFi FlowFile Provenance Packet",
+    "Sync Failure Replay DLQ Packet",
+    "PII Field Mapping Policy Packet"
+  ],
+  "updated_at": "2026-06-10T01:57:51Z"
+}

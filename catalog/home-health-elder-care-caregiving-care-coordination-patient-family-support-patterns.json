@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.home_health_elder_care_caregiving_care_coordination_patient_family_support_patterns.v1",
+  "patterns": [
+    "Home Health Eligibility Referral Intake Packet",
+    "Home Health Care Plan Visit Schedule Packet",
+    "Home Health Skilled Nursing Wound Monitor Packet",
+    "Home Health Medication Reconciliation Reminder Packet",
+    "Home Health DME Supply Delivery Packet",
+    "Home Health Worker Safety Home Visit Packet",
+    "Elder Care Fall Risk Home Safety Packet",
+    "Elder Care Abuse Safeguarding Packet",
+    "Elder Care Advance Care Planning Packet",
+    "Elder Care Cognitive Impairment Wandering Packet",
+    "Family Caregiver Support Referral Packet",
+    "Caregiving Respite Schedule Authorization Packet",
+    "Caregiving Task Handoff Shift Packet",
+    "Caregiving Training Safety Packet",
+    "Caregiving Meal Hygiene Nutrition Prompt Packet",
+    "Care Coordination Provider Appointment Transport Packet",
+    "Care Coordination Discharge Follow-Up Transition Packet",
+    "Care Coordination Patient Record Request Release Packet",
+    "Care Coordination Medication Pickup Adherence Packet",
+    "Care Coordination Remote Monitoring Alert Triage Packet",
+    "Patient Family Update Consent Packet",
+    "Patient Family Caregiver Portal Access Packet",
+    "Patient Family Crisis Escalation 988 Packet",
+    "Patient Family Goals Of Care Meeting Packet",
+    "Patient Family Billing Coverage ABN Packet"
+  ],
+  "updated_at": "2026-06-10T08:25:32Z"
+}

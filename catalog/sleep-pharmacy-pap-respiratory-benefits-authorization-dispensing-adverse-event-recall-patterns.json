@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.sleep_pharmacy_pap_respiratory_benefits_authorization_dispensing_adverse_event_recall_patterns.v1",
+  "patterns": [
+    "Sleep Apnea Medication History Packet",
+    "Sedative Risk Review Packet",
+    "Opioid Respiratory Depression Review Packet",
+    "Insomnia Medication PAP Interaction Packet",
+    "Nocturnal Hypoxemia Medication Handoff Packet",
+    "PAP Order Medication Context Packet",
+    "PAP Humidification Dryness Support Packet",
+    "PAP Congestion Mouth Dryness Packet",
+    "PAP Mask Skin Irritation Support Packet",
+    "PAP Cleaning Supply Safety Packet",
+    "CPAP Device Dispense Packet",
+    "BiPAP Device Dispense Packet",
+    "PAP Mask Resupply Packet",
+    "PAP Tubing Filter Resupply Packet",
+    "PAP Remote Monitoring Receipt Packet",
+    "Medicare CPAP Trial Packet",
+    "PAP Supplies Benefit Packet",
+    "Sleep Study Coverage Packet",
+    "PAP Prior Authorization Packet",
+    "PAP Adherence Documentation Packet",
+    "PAP Pressure Intolerance Event Packet",
+    "PAP Skin Breakdown Event Packet",
+    "PAP Device Safety Event Packet",
+    "PAP Device Recall Notice Packet",
+    "Nocturnal Oxygen Safety Packet"
+  ],
+  "updated_at": "2026-06-10T11:28:19Z"
+}

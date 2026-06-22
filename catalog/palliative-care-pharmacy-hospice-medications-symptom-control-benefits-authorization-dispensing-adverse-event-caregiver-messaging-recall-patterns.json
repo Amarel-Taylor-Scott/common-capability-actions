@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.palliative_care_pharmacy_hospice_medications_symptom_control_benefits_authorization_dispensing_adverse_event_caregiver_messaging_recall_patterns.v1",
+  "patterns": [
+    "Serious Illness Medication History Packet",
+    "Goals-Aligned Medication Review Packet",
+    "Advance Care Plan Medication Handoff Packet",
+    "Palliative Comfort Kit Medication Reconciliation Packet",
+    "Pain Score Medication Review Packet",
+    "Breakthrough Pain Rescue Dose Review Packet",
+    "Dyspnea Medication Handoff Packet",
+    "Nausea Vomiting Antiemetic Review Packet",
+    "Constipation Bowel Regimen Packet",
+    "Delirium Agitation Medication Review Packet",
+    "Terminal Secretions Medication Review Packet",
+    "Renal Hepatic Opioid Rotation Review Packet",
+    "Sedation Respiratory Depression Escalation Packet",
+    "Naloxone Caregiver Education Packet",
+    "Palliative After-Hours Stat Delivery Packet",
+    "Palliative Compounded Liquid Beyond-Use Packet",
+    "Palliative Authorized Caregiver Contact Packet",
+    "Palliative Symptom Escalation Message Packet",
+    "Hospice Medication Coverage Packet",
+    "Palliative Care Service Benefit Packet",
+    "Non-Hospice Palliative Medication Authorization Packet",
+    "Home Infusion Symptom Medication Authorization Packet",
+    "Palliative Drug Event Packet",
+    "Palliative Drug Device Recall Notice Packet",
+    "End-Of-Life Medication Discontinuation Reconciliation Packet"
+  ],
+  "updated_at": "2026-06-10T13:40:16Z"
+}

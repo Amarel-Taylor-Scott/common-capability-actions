@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.oncology_pharmacy_chemotherapy_infusion_benefits_authorization_dispensing_adverse_event_recall_patterns.v1",
+  "patterns": [
+    "Cancer Medication History Packet",
+    "Oral Anticancer Adherence Packet",
+    "Antiemetic Support Packet",
+    "Neutropenia Infection Risk Medication Packet",
+    "Anemia Thrombocytopenia Support Packet",
+    "Peripheral Neuropathy Medication Review Packet",
+    "Chemotherapy Regimen Verification Packet",
+    "Chemotherapy Cycle Timing Packet",
+    "Chemotherapy Premedication Packet",
+    "Hazardous Drug Handling Receipt Packet",
+    "Vesicant Extravasation Escalation Packet",
+    "Oncology Infusion Order Intake Packet",
+    "Port Catheter Access Safety Packet",
+    "Infusion Reaction Management Packet",
+    "Home Infusion Chemo Coordination Packet",
+    "Immunotherapy Adverse Event Packet",
+    "Targeted Therapy Drug Interaction Packet",
+    "Hormone Therapy Adherence Packet",
+    "Oral Oncology Dispense Packet",
+    "Cold Chain Oncology Drug Packet",
+    "Chemotherapy Adverse Event Packet",
+    "Immunotherapy Immune Related Event Packet",
+    "Medicare Chemotherapy Coverage Packet",
+    "Chemotherapy Prior Authorization Packet",
+    "Oncology Drug Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T11:42:26Z"
+}

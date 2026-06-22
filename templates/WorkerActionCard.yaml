@@ -1,0 +1,11 @@
+kind: WorkerActionCard
+name: example-worker-action
+capability_action_id: example.action
+runtime_class: queue_worker
+idempotency_strategy: work_id + input_hash
+retry_strategy: bounded exponential backoff
+dlq_strategy: dead letter after retry budget
+receipt_fields:
+  - work_id
+  - status
+  - attempt

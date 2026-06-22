@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.emergency_department_pharmacy_urgent_medications_transitions_benefits_authorization_dispensing_adverse_event_follow_up_messaging_recall_patterns.v1",
+  "patterns": [
+    "Urgent Medication History Packet",
+    "Best Possible Medication History Packet",
+    "Critical Allergy Reconciliation Packet",
+    "High-Alert Medication Verification Packet",
+    "EMTALA Medication Transfer Packet",
+    "Initial Sepsis Antibiotic Bundle Packet",
+    "Sepsis Antibiotic De-Escalation Follow-Up Packet",
+    "ED Antibiotic Time-Out Packet",
+    "Naloxone Administration Follow-Up Packet",
+    "Opioid Discharge Harm Reduction Packet",
+    "Toxic Exposure Handoff Packet",
+    "Warfarin Bleed Reversal Packet",
+    "DOAC Bleed Reversal Packet",
+    "Acute Pain Opioid Nonopioid Review Packet",
+    "Asthma Rescue Medication Packet",
+    "COPD Rescue Medication Packet",
+    "ED Discharge Medication Reconciliation Packet",
+    "Short-Course Antibiotic Follow-Up Packet",
+    "Prescription Pickup Barrier Packet",
+    "ED Take-Home Medication Packet",
+    "After-Hours Starter Pack Packet",
+    "Emergency Department Drug Coverage Packet",
+    "Urgent Medication Prior Authorization Exception Packet",
+    "Emergency Drug Event Packet",
+    "Emergency Drug Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T14:02:24Z"
+}

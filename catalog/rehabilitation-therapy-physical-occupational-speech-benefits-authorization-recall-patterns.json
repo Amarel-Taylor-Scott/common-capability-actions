@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.rehabilitation_therapy_physical_occupational_speech_benefits_authorization_recall_patterns.v1",
+  "patterns": [
+    "Rehabilitation Intake Plan Of Care Packet",
+    "Functional Status Assessment Packet",
+    "Home Exercise Program Packet",
+    "Rehabilitation Progress Note Packet",
+    "Rehabilitation Discharge Transition Packet",
+    "Physical Therapy Initial Evaluation Packet",
+    "Gait Balance Training Packet",
+    "Postoperative PT Protocol Packet",
+    "Fall Risk Follow-Up Packet",
+    "PT Durable Equipment Referral Packet",
+    "OT ADL IADL Assessment Packet",
+    "OT Home Safety Assessment Packet",
+    "OT Splint Orthosis Training Packet",
+    "OT Cognitive Function Packet",
+    "OT Work Hardening Packet",
+    "SLP Swallowing Dysphagia Packet",
+    "SLP Communication Evaluation Packet",
+    "SLP Cognitive Linguistic Packet",
+    "SLP Voice Therapy Packet",
+    "AAC Augmentative Communication Packet",
+    "Medicare Therapy Services Packet",
+    "Medicaid EPSDT Therapy Packet",
+    "Marketplace Rehab Therapy Packet",
+    "Therapy Prior Authorization Packet",
+    "Therapy Missed Visit Follow-Up Packet"
+  ],
+  "updated_at": "2026-06-10T09:58:15Z"
+}

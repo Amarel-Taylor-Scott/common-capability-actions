@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.nonprofit_philanthropy_fundraising_program_impact_volunteer_patterns.v1",
+  "patterns": [
+    "Tax Exempt Status Packet",
+    "Form 990 Financials Packet",
+    "Donor Constituent Profile Reconciliation Packet",
+    "Household Relationship Packet",
+    "Gift Intake Receipting Packet",
+    "Recurring Donation Lifecycle Packet",
+    "Pledge Commitment Packet",
+    "Campaign Appeal Attribution Packet",
+    "Fundraising Event Registration Attendance Packet",
+    "Donor Restriction Designation Packet",
+    "Donor Communication Consent Preference Packet",
+    "Matching Gift Eligibility Packet",
+    "Grantmaker Due Diligence Packet",
+    "Grant Award Compliance Packet",
+    "Service Directory Publication Packet",
+    "Client Intake Referral Packet",
+    "Service Delivery Attendance Packet",
+    "Outcome Indicator Evidence Packet",
+    "Donor Report Publication Packet",
+    "Volunteer Profile Onboarding Packet",
+    "Volunteer Opportunity Match Packet",
+    "Volunteer Shift Schedule Attendance Packet",
+    "Volunteer Training Background Gate Packet",
+    "Board Governance Conflict Packet",
+    "Ad Grant Campaign Compliance Packet"
+  ],
+  "updated_at": "2026-06-10T03:48:49Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.insurance_risk_realestate_facilities_asset_patterns.v1",
+  "patterns": [
+    "Policy Intake Coverage Snapshot",
+    "ACORD Policy Schema Validate",
+    "Underwriting Submission Completeness Gate",
+    "Exposure Geocode Hazard Overlay",
+    "Catastrophe Event Alert Packet",
+    "First Notice Of Loss Intake Packet",
+    "Coverage Deductible Preflight",
+    "Damage Photo Document Evidence Pack",
+    "Adjuster Assignment SLA Receipt",
+    "Reserve Change Approval Gate",
+    "Subrogation Recovery Opportunity Packet",
+    "Fraud Indicator Review Packet",
+    "Property Hazard Risk Score Snapshot",
+    "Weather Event Source Diff Monitor",
+    "Earthquake Event Source Diff Monitor",
+    "RESO Listing Ingest Validate",
+    "Property Valuation Comparable Packet",
+    "MISMO Mortgage Payload Validate",
+    "Facilities Work Order Triage Route",
+    "Preventive Maintenance Schedule Receipt",
+    "Facilities Energy Benchmark Snapshot",
+    "Facilities Safety Incident OSHA Packet",
+    "Environmental Compliance ECHO Snapshot",
+    "Hardware Asset Lifecycle Receipt",
+    "Asset Maintenance Depreciation Packet"
+  ],
+  "updated_at": "2026-06-10T04:18:00Z"
+}

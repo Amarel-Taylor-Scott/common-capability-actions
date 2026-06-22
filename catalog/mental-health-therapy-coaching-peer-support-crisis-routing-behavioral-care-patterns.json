@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.mental_health_therapy_coaching_peer_support_crisis_routing_behavioral_care_patterns.v1",
+  "patterns": [
+    "Mental Health Intake Triage Consent Packet",
+    "Mental Health Symptom Screener Result Packet",
+    "Mental Health Therapy Session Note Boundary Packet",
+    "Mental Health Teletherapy Privacy Readiness Packet",
+    "Mental Health Treatment Plan Review Packet",
+    "Mental Health Psychotherapy Notes Access Boundary Packet",
+    "Mental Health Medication Prescriber Follow-Up Packet",
+    "Mental Health Group Session Confidentiality Packet",
+    "Mental Health Outcome Measure Progress Packet",
+    "Mental Health Step-Up Step-Down Referral Packet",
+    "Therapy Appointment No-Show Reschedule Packet",
+    "Therapy Insurance Benefit Coverage Packet",
+    "Therapy Sliding Scale Payment Packet",
+    "Therapy Minor Guardian Consent Packet",
+    "Therapy Release Of Information Packet",
+    "Coaching Scope Claims Boundary Packet",
+    "Coaching Package Subscription Cancellation Packet",
+    "Coaching Client Goal Progress Packet",
+    "Coaching Testimonial Results Claim Packet",
+    "Peer Support Match Support Plan Packet",
+    "Peer Support Recovery Resource Referral Packet",
+    "Peer Support Boundary Escalation Packet",
+    "Crisis Routing Suicide Risk 988 Escalation Packet",
+    "Crisis Routing Safety Plan Handoff Packet",
+    "Behavioral Health Substance Use Part 2 Consent Packet"
+  ],
+  "updated_at": "2026-06-10T08:34:04Z"
+}

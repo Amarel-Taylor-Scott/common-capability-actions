@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.home_infusion_pharmacy_parenteral_nutrition_line_care_supplies_benefits_authorization_adverse_event_patient_messaging_recall_patterns.v1",
+  "patterns": [
+    "Home Infusion Start Of Care Plan Packet",
+    "Home Infusion Safety Storage Assessment Packet",
+    "Home Infusion Teach-Back Competency Packet",
+    "Home Infusion After-Hours Triage Packet",
+    "Home Infusion Delivery Chain Of Custody Packet",
+    "Home Infusion Missed Visit Reschedule Packet",
+    "TPN Order Review Packet",
+    "Parenteral Nutrition Electrolyte Lab Monitor Packet",
+    "Parenteral Nutrition Central-Line Lipid Filter Packet",
+    "TPN Compounding BUD Packet",
+    "Parenteral Nutrition Pump Rate Programming Packet",
+    "Parenteral Nutrition Formula Change Authorization Packet",
+    "Catheter Dressing Change Schedule Packet",
+    "Flush Lock Supply Packet",
+    "Central Line Complication Escalation Packet",
+    "Home Line Infection Triage Packet",
+    "Home Infusion Pump Alarm Triage Packet",
+    "Home Infusion Pump Cleaning Maintenance Packet",
+    "Home Infusion Pump Failure Replacement Packet",
+    "Home Infusion Benefit Verification Packet",
+    "DME Supplier Assignment Packet",
+    "Home Infusion Prior Authorization Packet",
+    "Home Infusion Delivery Visit Reminder Packet",
+    "Home Infusion Medication Error Reporting Packet",
+    "Home Infusion Drug Device Supply Patient Notice Packet"
+  ],
+  "updated_at": "2026-06-10T14:54:03Z"
+}

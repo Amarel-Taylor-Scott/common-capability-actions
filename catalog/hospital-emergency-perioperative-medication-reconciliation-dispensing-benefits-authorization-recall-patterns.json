@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.hospital_emergency_perioperative_medication_reconciliation_dispensing_benefits_authorization_recall_patterns.v1",
+  "patterns": [
+    "Hospital Admission Medication History Packet",
+    "Hospital Antimicrobial Stewardship Review Packet",
+    "Renal Dose Adjustment Packet",
+    "Therapeutic Drug Monitoring Packet",
+    "Hospital High-Alert Order Verification Packet",
+    "Inpatient Drug Shortage Substitution Packet",
+    "Emergency Medication Order Packet",
+    "Sepsis Antibiotic Time-Critical Packet",
+    "Overdose Reversal Medication Packet",
+    "EMTALA Transfer Medication Packet",
+    "Preoperative Anticoagulant Hold Packet",
+    "Surgical Antibiotic Prophylaxis Packet",
+    "Anesthesia Medication Reconciliation Packet",
+    "Postoperative Pain Transition Packet",
+    "Admission Medication Reconciliation Packet",
+    "Transfer Medication Reconciliation Packet",
+    "Discharge Medication Reconciliation Packet",
+    "Best Possible Medication History Packet",
+    "Inpatient Unit Dose Profile Dispense Packet",
+    "Automated Dispensing Cabinet Override Review Packet",
+    "Inpatient IV Batch Preparation Packet",
+    "Inpatient Part A Drug Coverage Packet",
+    "Outpatient Part B Drug Coverage Packet",
+    "Inpatient Nonformulary Exception Packet",
+    "Inpatient Medication Recall Sweep Packet"
+  ],
+  "updated_at": "2026-06-10T10:39:49Z"
+}

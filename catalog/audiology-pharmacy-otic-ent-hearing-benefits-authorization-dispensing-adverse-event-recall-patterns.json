@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.audiology_pharmacy_otic_ent_hearing_benefits_authorization_dispensing_adverse_event_recall_patterns.v1",
+  "patterns": [
+    "Ototoxic Medication History Packet",
+    "Ear Medication Reconciliation Packet",
+    "Tinnitus Medication Review Packet",
+    "Vertigo Medication Review Packet",
+    "Hearing Change Medication Escalation Packet",
+    "Otic Antibiotic Drop Counseling Packet",
+    "Otic Steroid Drop Monitoring Packet",
+    "Cerumenolytic Use Packet",
+    "Ear Pain Analgesic Packet",
+    "Pediatric Otitis Media Medication Packet",
+    "Otitis Externa Medication Packet",
+    "Sinusitis Medication Handoff Packet",
+    "Allergic Rhinitis Hearing Symptom Packet",
+    "Eustachian Tube Medication Packet",
+    "Post Tympanostomy Drop Schedule Packet",
+    "Cochlear Implant Medication Safety Packet",
+    "Hearing Aid Cleaning Supply Dispense Packet",
+    "Battery Safe Storage Packet",
+    "Otic Product Storage Expiry Packet",
+    "Otic Drop Adverse Event Packet",
+    "Hearing Aid Skin Reaction Packet",
+    "Cochlear Implant Device Medication Event Packet",
+    "Otic Medication Coverage Packet",
+    "Otic Medication Prior Authorization Packet",
+    "Hearing Device Otic Drug Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T11:20:58Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.event_driven_worker_patterns.v1",
+  "patterns": [
+    "SQS visibility timeout ack review",
+    "SQS DLQ redrive policy review",
+    "SQS FIFO dedup group ordering review",
+    "Pub/Sub subscription ack deadline review",
+    "Pub/Sub dead letter retry policy review",
+    "Azure Service Bus session lock review",
+    "Azure Service Bus DLQ reprocess plan",
+    "RabbitMQ queue DLX policy review",
+    "Kafka topic retention compaction review",
+    "Kafka consumer group lag receipt",
+    "Kinesis shard capacity iterator lag snapshot",
+    "Azure Event Hubs partition checkpoint review",
+    "NATS JetStream retention ack review",
+    "Redis Stream consumer group pending review",
+    "EventBridge rule pattern target review",
+    "EventBridge loop risk guard",
+    "SNS subscription delivery policy review",
+    "Azure Event Grid subscription filter review",
+    "CloudEvents envelope conformance check",
+    "webhook signature replay window validation",
+    "webhook delivery retry DLQ receipt",
+    "Debezium connector LSN lag snapshot",
+    "outbox event router contract review",
+    "KEDA event source scaling policy check",
+    "Lambda event source mapping batch review"
+  ],
+  "updated_at": "2026-06-09T20:58:44Z"
+}

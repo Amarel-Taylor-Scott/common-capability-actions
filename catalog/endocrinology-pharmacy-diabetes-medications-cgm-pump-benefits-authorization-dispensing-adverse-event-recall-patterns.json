@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.endocrinology_pharmacy_diabetes_medications_cgm_pump_benefits_authorization_dispensing_adverse_event_recall_patterns.v1",
+  "patterns": [
+    "Diabetes Medication History Packet",
+    "Insulin Regimen Reconciliation Packet",
+    "Noninsulin Diabetes Medication Review Packet",
+    "Hypoglycemia Risk Escalation Packet",
+    "Hyperglycemia Ketone Escalation Packet",
+    "Insulin Titration Handoff Packet",
+    "Missed Insulin Dose Follow-Up Packet",
+    "Metformin Tolerability Packet",
+    "GLP-1 Adherence Packet",
+    "Sulfonylurea Hypoglycemia Packet",
+    "Sick-Day Diabetes Medication Handoff Packet",
+    "CGM Sensor Start Training Packet",
+    "CGM Alert Setting Review Packet",
+    "CGM Data Upload Review Packet",
+    "CGM Sensor Supply Reorder Packet",
+    "Insulin Pump Infusion Set Change Packet",
+    "Automated Insulin Delivery Handoff Packet",
+    "Insulin Cold Chain Storage Packet",
+    "Test Strip Lancet Supply Packet",
+    "Glucagon Dispense Education Packet",
+    "CGM DME Benefit Packet",
+    "DSMES Referral Benefit Packet",
+    "GLP-1 Prior Authorization Packet",
+    "Diabetes Drug Device Event Packet",
+    "Diabetes Drug Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T12:00:11Z"
+}

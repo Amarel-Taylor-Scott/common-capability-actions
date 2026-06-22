@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.transportation_mobility_transit_fleet_parking_tolling_micromobility_patterns.v1",
+  "patterns": [
+    "GTFS Feed Validation Packet",
+    "GTFS Realtime Trip Update Freshness Packet",
+    "Service Alert Impact Publish Packet",
+    "Fare Product Capping Packet",
+    "Accessibility Pathways Paratransit Packet",
+    "NTD Service Reporting Packet",
+    "GBFS Station Status Packet",
+    "Vehicle Availability Rebalance Packet",
+    "MDS Policy Geofence Packet",
+    "Trip Event Privacy Packet",
+    "Curb Zone Inventory Packet",
+    "Parking Session Occupancy Metrics Packet",
+    "Route Toll Estimate Packet",
+    "WZDx Lane Closure Packet",
+    "DATEX Incident Feed Packet",
+    "Route Matrix ETA Uncertainty Packet",
+    "OSM Restriction Validation Packet",
+    "VIN Master Decode Packet",
+    "Recall Safety Hold Packet",
+    "ELD Hours Compliance Packet",
+    "Alternative Fuel Station Match Packet",
+    "OCPP Station Health Packet",
+    "OCPI Roaming Session Packet",
+    "SmartWay Emissions Reporting Packet",
+    "Work Zone Route Advisory Packet"
+  ],
+  "updated_at": "2026-06-10T04:19:31Z"
+}

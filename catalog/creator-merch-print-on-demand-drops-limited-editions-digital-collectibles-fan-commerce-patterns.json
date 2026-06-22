@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.creator_merch_print_on_demand_drops_limited_editions_digital_collectibles_fan_commerce_patterns.v1",
+  "patterns": [
+    "Creator Merch Brand IP Rights Clearance Packet",
+    "Creator Merch Influencer Endorsement Disclosure Packet",
+    "Creator Merch Fan Data Privacy Consent Packet",
+    "Creator Merch Product Page Accessibility Packet",
+    "Creator Merch Customer Review Testimonial Packet",
+    "Print-On-Demand Artwork File Preflight Packet",
+    "Print-On-Demand Variant Size Color Catalog Packet",
+    "Print-On-Demand Production Order Routing Packet",
+    "Print-On-Demand Quality Defect Reprint Packet",
+    "Print-On-Demand Shipping Delay Notice Packet",
+    "Drop Launch Window Queue Packet",
+    "Drop Limited Inventory Allocation Packet",
+    "Drop Presale Delivery Date Packet",
+    "Drop Anti-Bot Fraud Packet",
+    "Drop Sellout Restock Waitlist Packet",
+    "Limited Edition Numbering Provenance Packet",
+    "Limited Edition Authenticity Certificate Packet",
+    "Limited Edition Secondary Resale Policy Packet",
+    "Digital Collectibles Metadata Rights Mint Packet",
+    "Digital Collectibles Wallet Checkout Risk Packet",
+    "Digital Collectibles Royalty Payout Statement Packet",
+    "Digital Collectibles Token-Gated Access Entitlement Packet",
+    "Digital Collectibles Reveal Randomization Claim Packet",
+    "Fan Commerce Membership Discount Entitlement Packet",
+    "Fan Commerce Refund Return Support Packet"
+  ],
+  "updated_at": "2026-06-10T07:49:08Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.facilities_security_ehs_patterns.v1",
+  "patterns": [
+    "Space Master Packet",
+    "Room Booking Check-In Packet",
+    "Desk Neighborhood Assignment Packet",
+    "Workplace Service Request Packet",
+    "Occupancy Capacity Packet",
+    "Environmental Sensor Threshold Packet",
+    "Cleaning Turnover Task Packet",
+    "Visitor Preregistration Packet",
+    "Visitor Check-In Badge Packet",
+    "Access Request Approval Packet",
+    "Badge Lifecycle Revocation Packet",
+    "Access Group Periodic Review Packet",
+    "Door Event Exception Packet",
+    "Camera Event Evidence Packet",
+    "After Hours Access Anomaly Packet",
+    "Physical Incident Case Packet",
+    "EHS Inspection Checklist Packet",
+    "Hazard Observation Packet",
+    "Near Miss Incident Packet",
+    "Corrective Action Follow-Up Packet",
+    "EHS Training Certification Packet",
+    "PPE Inventory Compliance Packet",
+    "Emergency Drill Packet",
+    "Regulatory Recordkeeping Packet",
+    "Exposure Environmental Reading Packet"
+  ],
+  "updated_at": "2026-06-10T03:20:49Z"
+}

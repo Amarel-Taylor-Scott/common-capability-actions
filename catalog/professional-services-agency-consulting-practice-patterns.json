@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.professional_services_agency_consulting_practice_patterns.v1",
+  "patterns": [
+    "Client Intake Qualification Packet",
+    "Conflict Of Interest Precheck Packet",
+    "NDA Confidentiality Access Packet",
+    "Proposal Scope Assumptions Packet",
+    "SOW Deliverables Acceptance Packet",
+    "Change Order Scope Creep Packet",
+    "Retainer Engagement Letter Packet",
+    "Client Data Room Access Packet",
+    "Time Tracking Billable Hours Packet",
+    "Invoice Retainer Drawdown Packet",
+    "Deliverable Review Approval Packet",
+    "Client Meeting Action Items Packet",
+    "Client Feedback Satisfaction Packet",
+    "Project Status Risk Register Packet",
+    "Subcontractor Vendor Scope Packet",
+    "Campaign Brief Client Approval Packet",
+    "Creative Asset Rights Review Packet",
+    "Media Budget Pacing Approval Packet",
+    "Client Reporting Dashboard Packet",
+    "Discovery Workshop Requirements Packet",
+    "Consulting Recommendation Evidence Packet",
+    "Implementation Roadmap Dependency Packet",
+    "Practice Quality Peer Review Packet",
+    "Knowledge Reuse Redaction Packet",
+    "Client Offboarding Retention Packet"
+  ],
+  "updated_at": "2026-06-10T06:12:27Z"
+}

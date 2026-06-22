@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.ophthalmology_pharmacy_glaucoma_retinal_injection_device_benefits_authorization_dispensing_adverse_event_recall_patterns.v1",
+  "patterns": [
+    "Glaucoma Medication History Packet",
+    "Retinal Medication History Packet",
+    "Latanoprost Adherence Packet",
+    "Timolol Ophthalmic Safety Review Packet",
+    "Eye Drop Technique Check Packet",
+    "Glaucoma Test Follow-Up Packet",
+    "Anti-VEGF Injection History Packet",
+    "AMD Injection Handoff Packet",
+    "Diabetic Retinopathy Injection Handoff Packet",
+    "Post-Injection Symptom Escalation Packet",
+    "Dilated Exam Retinal Follow-Up Packet",
+    "Ranibizumab Prior Dose Packet",
+    "Aflibercept Interval Review Packet",
+    "OCT Device Result Handoff Packet",
+    "Home Tonometry Device Packet",
+    "Glaucoma Drop Dispense Education Packet",
+    "Ophthalmic Drop Storage Packet",
+    "Intravitreal Drug Cold Chain Packet",
+    "Glaucoma Test Benefit Packet",
+    "Retinal Injection Benefit Packet",
+    "Glaucoma Drop Prior Authorization Packet",
+    "Anti-VEGF Prior Authorization Packet",
+    "Eye Drop Adverse Event Packet",
+    "Intravitreal Injection Event Packet",
+    "Ophthalmic Drug Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T12:45:42Z"
+}

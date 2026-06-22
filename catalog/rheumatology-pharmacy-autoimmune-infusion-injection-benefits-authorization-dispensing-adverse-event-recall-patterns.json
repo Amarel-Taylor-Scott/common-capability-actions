@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.rheumatology_pharmacy_autoimmune_infusion_injection_benefits_authorization_dispensing_adverse_event_recall_patterns.v1",
+  "patterns": [
+    "Rheumatoid Arthritis Medication History Packet",
+    "Autoimmune Medication Reconciliation Packet",
+    "DMARD Laboratory Monitoring Packet",
+    "Methotrexate Weekly Dose Safety Packet",
+    "Hydroxychloroquine Eye Monitoring Packet",
+    "Lupus Flare Medication Handoff Packet",
+    "Biologic Infection Risk Screen Packet",
+    "Vaccine Immunosuppression Handoff Packet",
+    "RA Treat-To-Target Follow-Up Packet",
+    "Psoriatic Arthritis Biologic Adherence Packet",
+    "Ankylosing Spondylitis Biologic Handoff Packet",
+    "Infliximab Infusion Handoff Packet",
+    "Rheumatology Infusion Reaction Escalation Packet",
+    "Adalimumab Injection Training Packet",
+    "Etanercept Injection Storage Packet",
+    "DMARD Dispense Education Packet",
+    "Rheumatology Biologic Cold Chain Packet",
+    "Infliximab Infusion Benefit Packet",
+    "Biologic Injection Benefit Packet",
+    "Methotrexate Prior Authorization Packet",
+    "Rheumatology Biologic Prior Authorization Packet",
+    "Infusion Site-Of-Care Authorization Packet",
+    "DMARD Biologic Adverse Event Packet",
+    "Hydroxychloroquine Vision Event Packet",
+    "Autoimmune Drug Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T12:30:02Z"
+}

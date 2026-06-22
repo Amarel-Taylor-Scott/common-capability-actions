@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.telecom_cdn_streaming_compliance_patterns.v1",
+  "patterns": [
+    "CDN Cache Purge Approval Gate",
+    "CloudFront Invalidation Receipt",
+    "CDN Cache Key Variant Audit Packet",
+    "CDN Origin Failover Health Packet",
+    "Edge Config Deploy Diff Gate",
+    "Multi CDN Route Policy Packet",
+    "CDN Log Delivery Integrity Packet",
+    "Signed URL Token Policy Review",
+    "HTTP Cache Header Policy Validate",
+    "TLS HTTP3 QUIC Rollout Gate",
+    "Edge Firewall Rule Change Gate",
+    "HLS Manifest Validate",
+    "Low Latency HLS Preflight",
+    "Segment Timeline Drift Packet",
+    "Media Source Buffer Health Packet",
+    "Player QoE HTTP Telemetry Packet",
+    "Ad Marker Interstitial Review Packet",
+    "WebRTC Stats Ingest Packet",
+    "RTC Session Quality Alert",
+    "SMS Consent Opt Out Compliance Gate",
+    "Messaging Delivery Receipt Reconcile",
+    "A2P Brand Campaign Review Gate",
+    "STIR SHAKEN Call Authentication Evidence Packet",
+    "Robocall Mitigation Filing Packet",
+    "Broadband Availability Submission Packet"
+  ],
+  "updated_at": "2026-06-09T23:23:00Z"
+}

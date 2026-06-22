@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.menopause_reproductive_endocrinology_pharmacy_hormone_fertility_device_benefits_authorization_dispensing_adverse_event_recall_patterns.v1",
+  "patterns": [
+    "Menopause Symptom Medication History Packet",
+    "Systemic Hormone Therapy Eligibility Packet",
+    "Vaginal Estrogen Dispense Education Packet",
+    "Progestin Endometrial Protection Packet",
+    "Fezolinetant Liver Monitoring Packet",
+    "Nonhormonal Hot Flash Therapy Packet",
+    "Estrogen Risk Review Packet",
+    "Progesterone Adherence Packet",
+    "Compounded Bioidentical Hormone Review Packet",
+    "Postmenopausal Bleeding Escalation Packet",
+    "Infertility Medication History Packet",
+    "Clomiphene Cycle Safety Packet",
+    "Clomiphene Multiple Pregnancy Counseling Packet",
+    "Letrozole Reproductive Use Review Packet",
+    "Ovulation Induction Lab Timing Packet",
+    "Gonadotropin Injection Training Packet",
+    "OHSS Symptom Escalation Packet",
+    "Home Ovulation Test Result Packet",
+    "Embryo Storage Chain Of Custody Packet",
+    "ART Cycle Data Handoff Packet",
+    "Hormone Medication Dispense Education Packet",
+    "Fertility Treatment Benefit Packet",
+    "Hormone Therapy Prior Authorization Packet",
+    "Hormone Fertility Drug Event Packet",
+    "Hormone Fertility Drug Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T13:05:12Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.browser_computer_use_patterns.v1",
+  "patterns": [
+    "Playwright actionability preflight",
+    "Playwright locator contract probe",
+    "Playwright auth-state redaction review",
+    "Playwright network route mock gate",
+    "Playwright API/UI contract parity check",
+    "Playwright trace/video artifact retention gate",
+    "Selenium explicit wait locator health check",
+    "WebDriver session capability grid route receipt",
+    "WebDriver BiDi console/network event receipt",
+    "CDP target lifecycle guard",
+    "CDP DOM/accessibility/network snapshot pack",
+    "Puppeteer PDF/screenshot viewport pack",
+    "Crawlee request queue persistence receipt",
+    "Crawlee autoscaled browser pool guard",
+    "Scrapy AutoThrottle compliance receipt",
+    "Scrapy item pipeline schema receipt",
+    "OpenAI computer-call loop receipt",
+    "OpenAI computer-use allowlist gate",
+    "Anthropic computer-use VM boundary review",
+    "Anthropic prompt-injection confirmation gate",
+    "Stagehand observe/act replay contract",
+    "Stagehand extract schema receipt",
+    "Stagehand action-cache cost guard",
+    "Browser Use cloud task recording receipt",
+    "Browser Use CDP session boundary guard"
+  ],
+  "updated_at": "2026-06-09T22:42:31Z"
+}

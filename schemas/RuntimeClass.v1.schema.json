@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-done-right.local/schemas/RuntimeClass.v1.schema.json",
+  "title": "RuntimeClass",
+  "type": "string",
+  "enum": [
+    "local_function",
+    "managed_venv",
+    "local_job",
+    "queue_worker",
+    "cron_worker",
+    "cloud_function",
+    "cloud_run_job",
+    "k8s_job",
+    "keda_worker",
+    "durable_workflow",
+    "browser_worker",
+    "gpu_worker",
+    "edge_function",
+    "human_review"
+  ]
+}

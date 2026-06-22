@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.product_growth_patterns.v1",
+  "patterns": [
+    "Event Taxonomy Governance Packet",
+    "User Identity Group Scope Packet",
+    "Activation Funnel Definition Packet",
+    "Onboarding Checklist Milestone Packet",
+    "First Value Event Packet",
+    "Feature Adoption Metric Packet",
+    "Feature Flag Rollout Readiness Packet",
+    "In-App Message Targeting Packet",
+    "Product Tour Step Integrity Packet",
+    "Nudge Frequency Fatigue Packet",
+    "Retention Cohort Definition Packet",
+    "Churn Risk Signal Packet",
+    "User Segment Cohort Sync Packet",
+    "Product Survey Feedback Packet",
+    "Session Replay Privacy Review Packet",
+    "Path Analysis Dropoff Packet",
+    "Lifecycle Stage Transition Packet",
+    "Self Serve Upgrade Prompt Packet",
+    "Trial Onboarding Health Packet",
+    "Feature Request Signal Packet",
+    "Release Impact Analysis Packet",
+    "Experiment Exposure To Metric Packet",
+    "Activation Scorecard Packet",
+    "Product Qualified Lead Packet",
+    "PLG Operating Review Packet"
+  ],
+  "updated_at": "2026-06-10T02:44:13Z"
+}

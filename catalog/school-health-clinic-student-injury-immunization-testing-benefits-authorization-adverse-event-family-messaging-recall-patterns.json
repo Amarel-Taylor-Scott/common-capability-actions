@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.school_health_clinic_student_injury_immunization_testing_benefits_authorization_adverse_event_family_messaging_recall_patterns.v1",
+  "patterns": [
+    "School Nurse Visit Intake Privacy Packet",
+    "Student Health Record Release Packet",
+    "School Chronic Condition Action Plan Packet",
+    "Emergency Contact Guardian Authorization Packet",
+    "School Medication Administration Authorization Packet",
+    "School Rescue Medication Availability Packet",
+    "Field Trip Medication Packet",
+    "School Diabetes Supplies Medication Packet",
+    "Student Concussion Return-To-Learn Packet",
+    "Playground Sports Injury Triage Packet",
+    "Student First Aid Family Notification Packet",
+    "School Immunization Record Gap Packet",
+    "School VFC Eligibility Referral Packet",
+    "School VIS Delivery Consent Packet",
+    "School Respiratory Virus Test Follow-Up Packet",
+    "Medicaid School-Based Service Packet",
+    "School Health Service Documentation Packet",
+    "School Medication Administration Consent Packet",
+    "School Health Referral Authorization Packet",
+    "School Medication Reaction Packet",
+    "School Vaccine Adverse Event Packet",
+    "Family Aftercare Instruction Packet",
+    "School Medication Refill Supply Reminder Packet",
+    "School Dispensed Medication Recall Packet",
+    "School Vaccine Clinic Recall Safety Notice Packet"
+  ],
+  "updated_at": "2026-06-10T15:57:54Z"
+}

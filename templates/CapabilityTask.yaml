@@ -1,0 +1,17 @@
+kind: CapabilityTask
+name: example-capability-task
+purpose: Stable operational ability fulfilled by one or more implementations.
+input_contract: ExampleRequest.v1
+output_contract: ExampleReceipt.v1
+runtime_classes:
+  - cloud_function
+  - k8s_job
+success_criteria:
+  - receipt_written
+  - policy_checked
+promotion_policy:
+  require:
+    - source_urls_present
+    - harness_passed
+    - no_permission_expansion
+    - rollback_or_disable_path

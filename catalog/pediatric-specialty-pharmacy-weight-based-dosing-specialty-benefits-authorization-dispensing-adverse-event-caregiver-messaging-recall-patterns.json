@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.pediatric_specialty_pharmacy_weight_based_dosing_specialty_benefits_authorization_dispensing_adverse_event_caregiver_messaging_recall_patterns.v1",
+  "patterns": [
+    "Pediatric Specialty Medication History Packet",
+    "Current Weight Capture Validation Packet",
+    "Body Surface Area Dose Review Packet",
+    "Pediatric Renal Hepatic Adjustment Packet",
+    "Pediatric Liquid Concentration Check Packet",
+    "Pediatric Compounded Suspension Beyond-Use Packet",
+    "Pediatric Measuring Device Education Packet",
+    "Caregiver Consent Contact Packet",
+    "School Medication Authorization Handoff Packet",
+    "Pediatric Vaccine VIS Caregiver Packet",
+    "Pediatric Inhaler Spacer Education Packet",
+    "Pediatric Asthma Rescue Plan Packet",
+    "Pediatric CFTR Modulator Eligibility Packet",
+    "Pediatric Pancreatic Enzyme Dose Review Packet",
+    "Pediatric Insulin Pump Supply Authorization Packet",
+    "Pediatric CGM Supply Benefit Packet",
+    "Pediatric Growth Hormone Authorization Packet",
+    "Pediatric Growth Hormone Injection Training Packet",
+    "Pediatric Oral Oncology BSA Dose Packet",
+    "Pediatric Oncology Fever Escalation Packet",
+    "Pediatric Specialty Drug Benefit Packet",
+    "Weight-Based Prior Authorization Packet",
+    "Pediatric Drug Event Packet",
+    "Pediatric Drug Device Recall Notice Packet",
+    "Pediatric Vaccine Cold Chain Release Packet"
+  ],
+  "updated_at": "2026-06-10T13:26:15Z"
+}

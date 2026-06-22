@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.transplant_pharmacy_immunosuppressants_specialty_benefits_authorization_dispensing_adverse_event_infection_risk_recall_patterns.v1",
+  "patterns": [
+    "Immunosuppressant Medication History Packet",
+    "Transplant Team Medication Handoff Packet",
+    "Tacrolimus Trough Level Follow-Up Packet",
+    "Tacrolimus Formulation Switch Guardrail Packet",
+    "Tacrolimus Grapefruit Interaction Review Packet",
+    "Tacrolimus Nephrotoxicity Monitoring Packet",
+    "Cyclosporine Formulation Switch Guardrail Packet",
+    "Cyclosporine Blood Pressure Kidney Monitoring Packet",
+    "Mycophenolate Pregnancy Risk Counseling Packet",
+    "Mycophenolate CBC Infection Monitoring Packet",
+    "Sirolimus Wound Healing Lipid Monitoring Packet",
+    "Everolimus Immunosuppressant Monitoring Packet",
+    "Immunosuppression Infection Symptom Escalation Packet",
+    "Immunosuppression Live Vaccine Review Packet",
+    "Immunosuppression Skin Cancer Sun Safety Packet",
+    "Immunosuppressant Refill Continuity Packet",
+    "Transplant Specialty Delivery Coordination Packet",
+    "Transplant Medication Therapy Education Packet",
+    "Immunosuppressive Drug Coverage Packet",
+    "Kidney Transplant Service Benefit Packet",
+    "Tacrolimus Prior Authorization Packet",
+    "Mycophenolate Prior Authorization Packet",
+    "Immunosuppressant Adverse Event Packet",
+    "Opportunistic Infection Handoff Packet",
+    "Immunosuppressant Drug Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T13:11:49Z"
+}

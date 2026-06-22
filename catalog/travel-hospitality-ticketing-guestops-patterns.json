@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.travel_hospitality_ticketing_guestops_patterns.v1",
+  "patterns": [
+    "Flight Offer Search Normalize Receipt",
+    "Flight Offer Price Recheck Receipt",
+    "Flight Order Create Approval Gate",
+    "Flight Order Cancel Change Gate",
+    "Seatmap Seat Selection Hold Packet",
+    "Baggage Ancillary Offer Packet",
+    "Flight Status Disruption Monitor",
+    "Trip Itinerary Calendar Sync Packet",
+    "Air Cargo ONE Record Linkage Packet",
+    "Hotel Rate Availability ARI Snapshot",
+    "Lodging Reservation Intake Receipt",
+    "Room Inventory Overbooking Guard",
+    "Guest Profile Minimized Snapshot",
+    "Check-In Identity Payment Preflight",
+    "Housekeeping Turnover Task Packet",
+    "Maintenance Guest Issue Route",
+    "Hotel Charge Refund Adjustment Gate",
+    "Restaurant Table Reservation Packet",
+    "No-Show Cancellation Policy Gate",
+    "Event Listing Structured Data Validate",
+    "Ticket Inventory Availability Snapshot",
+    "Ticket Reserve Cart Hold Gate",
+    "Ticket Order Commit Approval Gate",
+    "Ticket Refund Transfer Policy Packet",
+    "Attendee Calendar Guest Sync Receipt"
+  ],
+  "updated_at": "2026-06-10T06:08:00Z"
+}

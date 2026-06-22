@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.beauty_salons_spas_medspas_aesthetics_booking_retail_treatment_patterns.v1",
+  "patterns": [
+    "Beauty Client Profile Consent Packet",
+    "Beauty Cosmetic Retail Product Label Packet",
+    "Beauty Patch Test Allergy Packet",
+    "Beauty Before After Photo Testimonial Packet",
+    "Beauty Membership Package Negative Option Packet",
+    "Salon Appointment Booking No-Show Packet",
+    "Salon License Roster Service Scope Packet",
+    "Salon Tool Disinfection Station Packet",
+    "Salon Chemical Service SDS Packet",
+    "Salon Minor Service Guardian Packet",
+    "Spa Treatment Intake Contraindication Packet",
+    "Spa Hot Tub Water Sanitation Packet",
+    "Spa Massage Privacy Boundary Packet",
+    "Spa Package Gift Card Refund Packet",
+    "Spa Retail Inventory Commission Packet",
+    "Medspa Provider Credential Scope Packet",
+    "Medspa Injectable Filler Consent Packet",
+    "Medspa Laser Device Safety Packet",
+    "Medspa Microneedling Consent Packet",
+    "Medspa Adverse Event Escalation Packet",
+    "Aesthetics Before After Claim Review Packet",
+    "Aesthetics Treatment Plan Series Packet",
+    "Aesthetics Post-Treatment Aftercare Packet",
+    "Beauty Booking Waitlist Reschedule Deposit Packet",
+    "Beauty Treatment Upsell Subscription Follow-Up Packet"
+  ],
+  "updated_at": "2026-06-10T08:14:51Z"
+}

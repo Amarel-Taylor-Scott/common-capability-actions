@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.agent_ops_tool_governance_patterns.v1",
+  "patterns": [
+    "MCP Server Capability Manifest Packet",
+    "MCP Tool Schema Contract Gate",
+    "MCP Authorization Scope Gate",
+    "MCP Resource Exposure Packet",
+    "MCP Prompt Template Release Packet",
+    "MCP Elicitation Human Input Gate",
+    "Claude Code Permission Profile Packet",
+    "Claude Code Hook Policy Receipt",
+    "Claude Subagent Tool Boundary Packet",
+    "Claude Skill Manifest Review Packet",
+    "Human Approval Interrupt Packet",
+    "Autonomous Run Budget Guard Packet",
+    "Prompt Version Release Gate",
+    "Prompt Regression Eval Matrix Packet",
+    "Agent Red Team Finding Triage Packet",
+    "Prompt Injection Context Gate",
+    "Tool Output Sanitization Gate",
+    "Agent Memory Write Review Packet",
+    "Agent Run Trace Receipt Packet",
+    "Tool Retry Timeout DLQ Packet",
+    "Tool Choice Policy Packet",
+    "Sensitive Action Approval Policy Packet",
+    "Shell Browser Action Allowlist Packet",
+    "Stop Condition Escalation Packet",
+    "Model Tool Context Minimization Packet"
+  ],
+  "updated_at": "2026-06-10T01:40:26Z"
+}

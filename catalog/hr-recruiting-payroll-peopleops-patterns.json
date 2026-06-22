@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.hr_recruiting_payroll_peopleops_patterns.v1",
+  "patterns": [
+    "Job Requisition Approval Gate",
+    "Job Posting Publish Check",
+    "Candidate Intake Dedupe Receipt",
+    "Resume Attachment Ingest Redaction",
+    "Interview Panel Schedule Packet",
+    "Scorecard Feedback Completeness Gate",
+    "Offer Approval Compensation Packet",
+    "Candidate Disposition Reason Review",
+    "EEO Demographic Anonymized Report",
+    "Employee Profile Change Review",
+    "Worker Identity SCIM Provisioning Receipt",
+    "Employee Onboarding Task Packet",
+    "Employment Eligibility I-9 Packet",
+    "Employee Offboarding Access Revoke Packet",
+    "Org Chart Manager Change Receipt",
+    "Employee Withholding Form Review",
+    "Payroll Run Preflight Register",
+    "Timecard Overtime Exception Review",
+    "Time Off Leave Balance Reconcile",
+    "FMLA Leave Eligibility Packet",
+    "Benefits Enrollment Life Event Review",
+    "Salary Change Approval Packet",
+    "Performance Review Cycle Completeness Snapshot",
+    "Training Assignment Completion Receipt",
+    "Compliance Training Due Escalation"
+  ],
+  "updated_at": "2026-06-10T03:08:44Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.urology_pharmacy_bph_oab_catheter_device_benefits_authorization_dispensing_adverse_event_recall_patterns.v1",
+  "patterns": [
+    "BPH Medication History Packet",
+    "Overactive Bladder Medication History Packet",
+    "Tamsulosin Adherence Packet",
+    "Finasteride Monitoring Packet",
+    "Alpha Blocker Fall Risk Packet",
+    "Urinary Retention Escalation Packet",
+    "Oxybutynin Anticholinergic Safety Packet",
+    "Mirabegron Blood Pressure Packet",
+    "Urge Incontinence Follow-Up Packet",
+    "UTI Symptom Rule-Out Handoff Packet",
+    "Intermittent Catheter Supply Reorder Packet",
+    "Foley Catheter Care Packet",
+    "Catheter Associated UTI Escalation Packet",
+    "Catheter Drainage Bag Supply Packet",
+    "Prostatic Urethral Lift Device Handoff Packet",
+    "Bladder Scan Device Result Packet",
+    "BPH Medication Dispense Education Packet",
+    "OAB Medication Dispense Education Packet",
+    "Catheter Storage Expiry Packet",
+    "Urinary Catheter Benefit Packet",
+    "BPH Procedure Device Benefit Packet",
+    "Mirabegron Prior Authorization Packet",
+    "BPH Combination Therapy Authorization Packet",
+    "Urology Drug Device Event Packet",
+    "Urology Drug Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T12:58:17Z"
+}

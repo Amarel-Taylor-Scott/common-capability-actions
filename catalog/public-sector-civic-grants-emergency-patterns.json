@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.public_sector_civic_grants_emergency_patterns.v1",
+  "patterns": [
+    "Grant Opportunity Fit Packet",
+    "Grant Application Package Readiness Gate",
+    "Grant Award Reporting Receipt",
+    "SAM Entity Registration Status Packet",
+    "SAM Exclusion Screen",
+    "USAspending Award Reconcile",
+    "Contract Opportunity Capture Packet",
+    "Regulations.gov Docket Comment Packet",
+    "Federal Register Rule Monitor",
+    "Login.gov Integration Readiness Gate",
+    "Open311 Service Request Packet",
+    "Permit Application Intake Receipt",
+    "Permit Inspection Schedule Gate",
+    "License Renewal Packet",
+    "FOIA Public Records Request Packet",
+    "Voter Registration Info Packet",
+    "Polling Place Change Review Gate",
+    "Voting System Certification Evidence Packet",
+    "Election Incident Escalation Packet",
+    "Election Accessibility Language Access Packet",
+    "FEMA Disaster Declaration Monitor",
+    "IPAWS Alert Review Gate",
+    "NWS Alert Area Packet",
+    "Shelter Resource Status Packet",
+    "Open Data Dataset Publish Gate"
+  ],
+  "updated_at": "2026-06-09T23:51:55Z"
+}

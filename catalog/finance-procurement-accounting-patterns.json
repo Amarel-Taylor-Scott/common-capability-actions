@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.finance_procurement_accounting_patterns.v1",
+  "patterns": [
+    "AP Bill Capture Validation",
+    "Purchase Order Three-Way Match",
+    "Requisition Budget Policy Check",
+    "Purchase Order Change Order Review",
+    "Supplier Onboarding Tax Bank Review",
+    "Supplier Bank Account Change Gate",
+    "Outbound Payment Approval Pack",
+    "ISO 20022 Payment File Validation",
+    "Bank Statement Balance Import Check",
+    "Bank Transaction Reconciliation Match",
+    "Card Transaction Policy Review",
+    "Receipt Expense Match Review",
+    "GL Journal Entry Approval Gate",
+    "Accounting Period Close Checklist Receipt",
+    "Chart Of Accounts Mapping Review",
+    "Intercompany Elimination Packet",
+    "FX Rate Revaluation Snapshot",
+    "AR AP Aging Snapshot",
+    "Cashflow Forecast Input Pack",
+    "VAT GST Invoice Validation Receipt",
+    "Vendor W-9 1099 Classification Packet",
+    "TIN Matching Preflight Packet",
+    "Sales Tax Nexus Threshold Monitor",
+    "E-Invoice Peppol UBL Validation",
+    "Customer Payment Cash Application Match"
+  ],
+  "updated_at": "2026-06-10T01:31:52Z"
+}

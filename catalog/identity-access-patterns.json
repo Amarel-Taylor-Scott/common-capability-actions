@@ -1,0 +1,30 @@
+{
+  "schema": "common-capability-actions.identity_access_patterns.v1",
+  "patterns": [
+    "OAuth callback verify exchange",
+    "OIDC discovery JWKS snapshot",
+    "JWT claim validation receipt",
+    "session token rotation receipt",
+    "SCIM user provision sync",
+    "SCIM group membership sync",
+    "RBAC policy snapshot",
+    "permission decision receipt",
+    "role change approval pack",
+    "identity audit log event ingest",
+    "identity audit log retention export pack",
+    "tenant boundary access check",
+    "API key lifecycle sync",
+    "service account scope review",
+    "SSO metadata certificate monitor",
+    "MFA enrollment enforcement check",
+    "JIT access request approval",
+    "access review campaign packet",
+    "policy as code eval gate",
+    "K8s RBAC dry run review",
+    "K8s secret inventory receipt",
+    "secret rotation proposal",
+    "identity secret scanning alert route",
+    "break glass access receipt"
+  ],
+  "updated_at": "2026-06-09T19:40:35Z"
+}

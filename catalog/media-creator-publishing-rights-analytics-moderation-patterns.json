@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.media_creator_publishing_rights_analytics_moderation_patterns.v1",
+  "patterns": [
+    "Creator Account Payout Compliance Packet",
+    "Creator Membership Entitlement Sync Packet",
+    "Sponsor Disclosure Review Packet",
+    "Creator Platform Policy Preflight Packet",
+    "RSS Feed Release Packet",
+    "Editorial Correction Retraction Packet",
+    "Paywall Entitlement Access Packet",
+    "Syndication Partner Feed Packet",
+    "Content Provenance Disclosure Packet",
+    "C2PA Manifest Validation Packet",
+    "Photo Metadata Credit Packet",
+    "Music ISRC Registration Packet",
+    "DDEX Release Delivery Packet",
+    "DMCA Takedown Counter-Notice Packet",
+    "Content Claim Dispute Packet",
+    "YouTube Channel Analytics Packet",
+    "Web Content Performance Packet",
+    "Creator Revenue Snapshot Packet",
+    "Social Insights Snapshot Packet",
+    "Podcast Feed Download Packet",
+    "Reddit Modqueue Triage Packet",
+    "Discord AutoMod Rule Packet",
+    "Twitch AutoMod Unban Packet",
+    "Federated Report Appeal Packet",
+    "Ticketed Event Listing Packet"
+  ],
+  "updated_at": "2026-06-10T03:56:44Z"
+}

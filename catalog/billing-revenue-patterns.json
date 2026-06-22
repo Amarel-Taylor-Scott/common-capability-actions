@@ -1,0 +1,28 @@
+{
+  "schema": "common-capability-actions.billing_revenue_patterns.v1",
+  "patterns": [
+    "billing webhook event verify ingest",
+    "subscription lifecycle sync",
+    "entitlement access reconcile",
+    "usage meter event ingest",
+    "usage meter preaggregate flush",
+    "meter error report route",
+    "invoice lifecycle sync",
+    "invoice finalization failure triage",
+    "payment failure recovery route",
+    "payment action required notify",
+    "refund dispute reconcile",
+    "catalog price snapshot",
+    "plan change proration quote",
+    "trial end preflight",
+    "customer portal session policy",
+    "tax location requirement check",
+    "revenue recognition schedule snapshot",
+    "MRR ARR metric snapshot",
+    "credit balance adjustment review",
+    "seat count sync",
+    "subscription migration dry run",
+    "payout reconciliation pack"
+  ],
+  "updated_at": "2026-06-09T19:31:10Z"
+}

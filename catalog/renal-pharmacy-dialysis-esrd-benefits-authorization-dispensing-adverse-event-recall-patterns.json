@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.renal_pharmacy_dialysis_esrd_benefits_authorization_dispensing_adverse_event_recall_patterns.v1",
+  "patterns": [
+    "Kidney Failure Medication History Packet",
+    "Dialysis Medication Reconciliation Packet",
+    "Renal Dose Adjustment Review Packet",
+    "Hyperkalemia Medication Review Packet",
+    "Anemia CKD Medication Packet",
+    "Mineral Bone Disorder Medication Packet",
+    "Hemodialysis Medication Timing Packet",
+    "Intradialytic Anticoagulation Review Packet",
+    "Dialysis Hypotension Medication Review Packet",
+    "Dialysis Access Infection Antibiotic Packet",
+    "Peritoneal Dialysis Solution Order Packet",
+    "Peritoneal Dialysis Peritonitis Antibiotic Packet",
+    "PD Catheter Exit Site Medication Packet",
+    "Phosphate Binder Adherence Packet",
+    "Erythropoiesis Stimulating Agent Monitoring Packet",
+    "Transplant Immunosuppression Adherence Packet",
+    "Transplant Drug Interaction Packet",
+    "Dialysate Solution Storage Expiry Packet",
+    "Home Dialysis Supply Dispense Packet",
+    "Dialysis Medication Adverse Event Packet",
+    "PD Solution Reaction Packet",
+    "Transplant Immunosuppressant Event Packet",
+    "Medicare Dialysis Services Packet",
+    "ESRD Medication Prior Authorization Packet",
+    "Dialysis Drug Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T11:35:33Z"
+}

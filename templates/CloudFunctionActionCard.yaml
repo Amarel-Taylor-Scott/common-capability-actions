@@ -1,0 +1,12 @@
+kind: CloudFunctionActionCard
+name: example-cloud-function-action
+capability_action_id: example.action
+trigger:
+  - HTTP API
+  - event trigger
+runtime_class: cloud_function
+security:
+  secrets_required: false
+  forbidden:
+    - secret_logging
+    - unapproved_external_write

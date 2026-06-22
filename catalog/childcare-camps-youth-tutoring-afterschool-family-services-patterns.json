@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.childcare_camps_youth_tutoring_afterschool_family_services_patterns.v1",
+  "patterns": [
+    "Childcare License Capacity Ratio Packet",
+    "Childcare Staff Background Training Packet",
+    "Childcare Enrollment Guardian Emergency Contact Packet",
+    "Childcare Health Immunization Medication Packet",
+    "Childcare Daily Attendance Release Authorization Packet",
+    "Childcare Incident Injury Parent Notification Packet",
+    "Childcare Food Allergy Meal CACFP Packet",
+    "Childcare Safe Sleep Infant Room Packet",
+    "Childcare Playground Safety Inspection Packet",
+    "Childcare Emergency Drill Reunification Packet",
+    "Camper Registration Waiver Packet",
+    "Camp Transportation Pickup Dropoff Packet",
+    "Camp Activity Risk Permission Packet",
+    "Camp Water Activity Swim Safety Packet",
+    "Camp Medication Allergy Care Packet",
+    "Youth Program Staff Volunteer Screen Packet",
+    "Youth Digital Privacy COPPA Media Packet",
+    "Youth Behavior Bullying Incident Packet",
+    "Youth Field Trip Permission Roster Packet",
+    "Tutoring Student Intake Learning Plan Packet",
+    "Tutoring Session Attendance Progress Packet",
+    "Tutoring Assessment Accommodation Packet",
+    "After-School Homework Pickup Snack Packet",
+    "Family Services Referral Consent Case Note Packet",
+    "Family Services Subsidy Eligibility Document Packet"
+  ],
+  "updated_at": "2026-06-10T06:38:51Z"
+}

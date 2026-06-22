@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.live_events_ticketing_venues_fan_meetups_concessions_event_operations_patterns.v1",
+  "patterns": [
+    "Live Event Permit Site Plan Packet",
+    "Live Event Crowd Capacity Egress Packet",
+    "Live Event Weather Power Emergency Packet",
+    "Live Event Run Of Show Staffing Packet",
+    "Live Event Accessibility Accommodation Service Animal Packet",
+    "Ticketing Event Listing Price Fee Disclosure Packet",
+    "Ticketing Seat Inventory Hold Release Packet",
+    "Ticketing Refund Cancellation Exchange Packet",
+    "Ticketing Presale Code Waitlist Packet",
+    "Ticketing Chargeback Fraud Dispute Packet",
+    "Venue Seating Map Accessible Seat Packet",
+    "Venue Entry Scan ID Bag Policy Packet",
+    "Venue Incident Medical Security Report Packet",
+    "Venue Lost Found Privacy Chain Packet",
+    "Venue Vendor Credential Backstage Access Packet",
+    "Fan Meetup VIP Check-In Photo Release Packet",
+    "Fan Meetup Meet Greet Queue Timing Packet",
+    "Fan Meetup Minor Guardian Consent Packet",
+    "Fan Meetup Harassment Safety Escalation Packet",
+    "Concessions Menu Allergen Label Packet",
+    "Concessions Inventory Prep Temperature Packet",
+    "Concessions POS Cashless Refund Packet",
+    "Event Ops Vendor Load-In Out Route Packet",
+    "Event Ops Settlement Revenue Share Packet",
+    "Event Ops Post-Event Reconciliation Report Packet"
+  ],
+  "updated_at": "2026-06-10T07:59:27Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.community_social_services_shelters_benefits_case_management_resource_referral_patterns.v1",
+  "patterns": [
+    "Community Needs Intake Packet",
+    "Social Services Release Information Consent Packet",
+    "Multi-Agency Social Services Case Plan Packet",
+    "Social Services Benefits Screening Prioritization Packet",
+    "Social Services Transportation Voucher Referral Packet",
+    "Shelter Emergency Bed Intake Packet",
+    "Shelter Coordinated Entry HMIS Packet",
+    "Shelter Diversion Safety Plan Packet",
+    "Shelter Domestic Violence Safe Referral Packet",
+    "Shelter Veteran Homelessness Referral Packet",
+    "SNAP Benefits Document Packet",
+    "WIC Referral Packet",
+    "TANF Cash Assistance Packet",
+    "Medicaid Application Packet",
+    "SSI Disability Benefits Packet",
+    "LIHEAP Utility Assistance Packet",
+    "FEMA Disaster Assistance Packet",
+    "Food Pantry TEFAP Packet",
+    "Case Management Goal Service Plan Packet",
+    "Case Management Appointment Reminder Follow-Up Packet",
+    "Case Management Client Document Vault Packet",
+    "Case Management Referral Warm Handoff Packet",
+    "211 Service Match Packet",
+    "Closed Loop Resource Referral Packet",
+    "Community VITA Tax Prep Referral Packet"
+  ],
+  "updated_at": "2026-06-10T08:41:37Z"
+}

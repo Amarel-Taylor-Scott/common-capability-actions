@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.restaurant_grocery_foodservice_menu_coldchain_patterns.v1",
+  "patterns": [
+    "Food Code Inspection Readiness Packet",
+    "Person In Charge Duty Packet",
+    "Employee Health Exclusion Packet",
+    "Handwashing Personal Hygiene Packet",
+    "TCS Time Temperature Control Packet",
+    "Cooling Reheating Log Packet",
+    "Consumer Advisory Raw Undercooked Packet",
+    "Ready-To-Eat Date Marking Packet",
+    "Clean Sanitize Concentration Packet",
+    "Pest And Facility Sanitation Packet",
+    "Food Contact Equipment Maintenance Packet",
+    "Power Outage Food Safety Packet",
+    "Receiving Temperature Supplier Packet",
+    "Recall Shelf Pull Scan Packet",
+    "Perishable Markdown Expiration Packet",
+    "Deli Slicer Sanitation Listeria Packet",
+    "Bulk Food Cross-Contact Packet",
+    "Menu Allergen Matrix Cross-Contact Packet",
+    "Menu Nutrition Claim Recipe Calculation Packet",
+    "Menu Substitution Allergen Change Packet",
+    "Catering Transport Hot Cold Holding Packet",
+    "Self-Service Buffet Monitoring Packet",
+    "Last-Mile Delivery Temperature Packet",
+    "Frozen Thawing Refreeze Packet",
+    "Click Collect Substitution Cold Chain Packet"
+  ],
+  "updated_at": "2026-06-10T05:16:43Z"
+}

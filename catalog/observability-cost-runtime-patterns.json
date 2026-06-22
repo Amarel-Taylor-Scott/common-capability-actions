@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.observability_cost_runtime_patterns.v1",
+  "patterns": [
+    "OTel Instrumentation Coverage Packet",
+    "OTLP Collector Pipeline Receipt",
+    "Semantic Convention Attribute Gate",
+    "Trace Context Propagation Packet",
+    "Log Trace Correlation Packet",
+    "OpenMetrics Scrape Contract Packet",
+    "Prometheus Recording Rule Review Packet",
+    "Prometheus Alert Rule Runbook Gate",
+    "OpenSLO Object Validation Packet",
+    "Error Budget Burn Rate Packet",
+    "SLI Datasource Query Receipt",
+    "Alert Fatigue Dedup Suppression Packet",
+    "Post Incident Metric Learning Packet",
+    "CloudEvents Delivery Telemetry Packet",
+    "OpenCost Allocation Reconciliation Packet",
+    "FinOps Scope Allocation Packet",
+    "FinOps Anomaly Management Packet",
+    "Unit Economics KPI Packet",
+    "Kubernetes Request Limit Rightsize Packet",
+    "HPA Metric Scaling Policy Packet",
+    "VPA Recommendation Review Packet",
+    "KEDA Event Scaling Packet",
+    "Resource Quota Capacity Packet",
+    "Continuous Profiling Hotspot Packet",
+    "Saturation Headroom Optimization Packet"
+  ],
+  "updated_at": "2026-06-10T01:19:27Z"
+}

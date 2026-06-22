@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.microretail_kiosks_vending_popups_farmersmarkets_temporary_commerce_patterns.v1",
+  "patterns": [
+    "Micro-Retail Permit License Location Packet",
+    "Micro-Retail POS Tax Receipt Closeout Packet",
+    "Micro-Retail Inventory SKU Restock Packet",
+    "Micro-Retail Price Display Fee Disclosure Packet",
+    "Micro-Retail Cash Drawer Shift Variance Packet",
+    "Kiosk Self-Service Accessibility Privacy Packet",
+    "Kiosk Device Health Remote Restock Packet",
+    "Kiosk Outage Offline Order Reconciliation Packet",
+    "Vending Machine Label Calorie Allergen Packet",
+    "Vending Temperature Food Safety Packet",
+    "Vending Cashless Payment Refund Packet",
+    "Vending Restock Route Spoilage Packet",
+    "Vending Product Recall Lockout Packet",
+    "Pop-Up Event Permit Site Plan Packet",
+    "Pop-Up Temporary Food Booth Sanitation Packet",
+    "Pop-Up Power Cord Fire Weather Packet",
+    "Pop-Up Sales Tax Receipt Reporting Packet",
+    "Farmers Market Vendor Application Stall Assignment Packet",
+    "Farmers Market SNAP EBT Authorization Packet",
+    "Farmers Market Produce Label Origin Price Packet",
+    "Farmers Market Food Sample Allergen Packet",
+    "Farmers Market Organic Claim Receipt Packet",
+    "Temporary Commerce Event Settlement Revenue Share Packet",
+    "Temporary Commerce Multivendor Refund Dispute Packet",
+    "Temporary Commerce End Of Event Cleanup Waste Packet"
+  ],
+  "updated_at": "2026-06-10T07:41:15Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.parking_mobility_carwash_fueling_evcharging_tolling_curbside_patterns.v1",
+  "patterns": [
+    "Parking Permit Session Authorization Packet",
+    "Parking Rate Fee Disclosure Packet",
+    "Parking Accessible Space Inventory Packet",
+    "Parking Violation Citation Appeal Packet",
+    "Parking Garage Safety Incident Packet",
+    "Monthly Parking Permit Subscription Packet",
+    "Mobility Hub Station Asset Inventory Packet",
+    "Shared Mobility Availability Packet",
+    "Mobility Hub Transfer Accessibility Wayfinding Packet",
+    "Mobility Hub Lost Found Safety Incident Packet",
+    "Car Wash Package Subscription Cancel Packet",
+    "Car Wash Vehicle Damage Claim Packet",
+    "Car Wash Chemical SDS PPE Packet",
+    "Car Wash Wastewater Stormwater Discharge Packet",
+    "Car Wash Equipment Maintenance Safety Packet",
+    "Fueling UST Spill Release Response Packet",
+    "Fuel Price Grade Inventory Packet",
+    "Fueling Pump Payment Dispute Packet",
+    "Fuel Delivery Safety Packet",
+    "Fueling Fleet Card Loyalty Packet",
+    "EV Charging Accessibility Site Readiness Packet",
+    "EV Charging Payment Receipt Dispute Packet",
+    "EV Charging Energy Tariff Idle Fee Packet",
+    "Tolling Transponder Violation Appeal Packet",
+    "Curbside Loading Zone Permit Enforcement Packet"
+  ],
+  "updated_at": "2026-06-10T07:03:43Z"
+}

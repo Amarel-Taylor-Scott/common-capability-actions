@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.support_customer_success_patterns.v1",
+  "patterns": [
+    "Help Center Article Manifest Packet",
+    "Article Freshness Staleness Packet",
+    "KB Translation Locale Coverage Packet",
+    "Article Visibility Segment Gate",
+    "Ticket Intake Channel Normalization Packet",
+    "Ticket Classification Priority Packet",
+    "Ticket Assignment Routing Packet",
+    "SLA Policy Breach Packet",
+    "Escalation Runbook Packet",
+    "Macro Saved Reply Review Packet",
+    "AI Answer Deflection Quality Packet",
+    "Bot Handoff Context Packet",
+    "Conversation Thread Summarization Packet",
+    "Reply Draft Approval Packet",
+    "Customer Sentiment CSAT Packet",
+    "CSAT Survey Quality Packet",
+    "Ticket Duplicate Merge Packet",
+    "Root Cause Tagging Packet",
+    "Support QA Scorecard Packet",
+    "Agent Coaching Feedback Packet",
+    "Refund Return Policy Reconcile Packet",
+    "Status Incident Customer Update Packet",
+    "Customer Health Risk Packet",
+    "Renewal Expansion Signal Packet",
+    "Community Forum Deflection Packet"
+  ],
+  "updated_at": "2026-06-10T02:14:12Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.durable_workflow_patterns.v1",
+  "patterns": [
+    "Temporal history replay determinism check",
+    "Temporal activity retry idempotency review",
+    "Temporal schedule overlap backfill review",
+    "Step Functions callback token timeout review",
+    "Step Functions retry catch compensation review",
+    "Azure Durable orchestrator replay determinism check",
+    "Azure Durable external event timer review",
+    "Google Workflows callback execution receipt",
+    "Cloud Scheduler target retry auth review",
+    "EventBridge Scheduler flexible window DLQ review",
+    "Kubernetes CronJob concurrency deadline review",
+    "Kubernetes Job backoff TTL completion review",
+    "Argo Workflow DAG retry artifact review",
+    "Argo CronWorkflow missed concurrency review",
+    "Airflow DAG catchup backfill dependency review",
+    "Airflow deferrable operator trigger review",
+    "Prefect flow state retry cache review",
+    "Dagster schedule sensor asset partition review",
+    "Celery task ack timeout retry review",
+    "Celery beat periodic task overlap review",
+    "Inngest step checkpoint flow control review",
+    "Dapr workflow compensation timer review",
+    "DBOS transactional step recovery review",
+    "Trigger.dev long-running task queue review",
+    "Camunda user and service task assignment retry review"
+  ],
+  "updated_at": "2026-06-09T21:32:18Z"
+}

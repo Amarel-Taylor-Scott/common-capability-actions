@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.vision_pharmacy_ophthalmic_optometry_optical_benefits_authorization_dispensing_adverse_event_recall_patterns.v1",
+  "patterns": [
+    "Ophthalmic Medication History Packet",
+    "Eye Drop Administration Counseling Packet",
+    "Glaucoma Drop Adherence Packet",
+    "Dry Eye Therapy Review Packet",
+    "Contact Lens Solution Safety Packet",
+    "Ocular Allergy Medication Packet",
+    "Post Cataract Drop Schedule Packet",
+    "Anti-Infective Eye Drop Review Packet",
+    "Steroid Eye Drop Monitoring Packet",
+    "Retinal Injection Premedication Packet",
+    "Pediatric Ophthalmic Medication Packet",
+    "Contact Lens Red Eye Triage Packet",
+    "Myopia Control Medication Packet",
+    "Diabetic Eye Medication Handoff Packet",
+    "Low Vision Medication Review Packet",
+    "Contact Lens Solution Dispense Packet",
+    "Ophthalmic Sample Log Packet",
+    "Eye Drop Storage Expiry Packet",
+    "Eye Drop Adverse Event Packet",
+    "Contact Lens Solution Reaction Packet",
+    "Ophthalmic Device Medication Event Packet",
+    "Ophthalmic Medication Coverage Packet",
+    "Contact Lens Solution Benefit Packet",
+    "Ophthalmic Medication Prior Authorization Packet",
+    "Ophthalmic Drug Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T11:13:54Z"
+}

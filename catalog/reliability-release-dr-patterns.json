@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.reliability_release_dr_patterns.v1",
+  "patterns": [
+    "service readiness probe manifest",
+    "PDB disruption coverage check",
+    "multi-zone topology review",
+    "graceful degradation game-day plan",
+    "error budget release hold gate",
+    "deployment environment approval gate",
+    "progressive delivery plan review",
+    "GitOps sync wave manifest",
+    "Helm rollback plan receipt",
+    "SLSA provenance release gate",
+    "deployment revision rollback plan",
+    "database migration rollback review",
+    "feature flag kill switch receipt",
+    "config change revert plan",
+    "chaos experiment plan review",
+    "network fault experiment receipt",
+    "pod kill resilience receipt",
+    "steady state hypothesis check",
+    "backup policy coverage snapshot",
+    "restore test evidence pack",
+    "K8s volume snapshot manifest",
+    "Velero backup restore drill",
+    "RPO RTO objective snapshot",
+    "etcd snapshot restore drill",
+    "cross-region failover runbook dry run"
+  ],
+  "updated_at": "2026-06-09T20:05:58Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.procurement_ap_patterns.v1",
+  "patterns": [
+    "Vendor Onboarding Packet",
+    "Vendor Master Dedupe Packet",
+    "Supplier Risk Screen Packet",
+    "Spend Request Intake Packet",
+    "Approval Routing Policy Packet",
+    "Budget Availability Check Packet",
+    "Purchase Requisition Packet",
+    "Purchase Order Creation Packet",
+    "Purchase Order Change Packet",
+    "Goods Receipt Match Packet",
+    "Invoice Capture Extraction Packet",
+    "Invoice Coding Packet",
+    "Three-Way Match Packet",
+    "Invoice Approval Packet",
+    "AP Payment Run Packet",
+    "Expense Policy Review Packet",
+    "Card Transaction Coding Packet",
+    "AP Accrual Packet",
+    "Contract Intake Packet",
+    "Contract Signature Status Packet",
+    "Contract Renewal Alert Packet",
+    "SOW Milestone Acceptance Packet",
+    "ERP Sync Reconciliation Packet",
+    "Vendor Payment Detail Change Packet",
+    "Month-End AP Close Packet"
+  ],
+  "updated_at": "2026-06-10T02:58:05Z"
+}

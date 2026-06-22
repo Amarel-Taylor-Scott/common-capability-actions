@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.hospice_pharmacy_palliative_medication_management_comfort_kit_benefits_authorization_adverse_event_patient_messaging_recall_patterns.v1",
+  "patterns": [
+    "Hospice Election Medication Scope Packet",
+    "Hospice Initial Medication Reconciliation Packet",
+    "Hospice Related / Unrelated Drug Determination Packet",
+    "Palliative Symptom Medication Goal Alignment Packet",
+    "Palliative Pain Opioid Rotation Packet",
+    "Palliative Dyspnea Medication Packet",
+    "Palliative Agitation Delirium Medication Packet",
+    "Palliative Nausea Vomiting Medication Packet",
+    "Palliative Secretions Medication Packet",
+    "Palliative Seizure Emergency Medication Packet",
+    "Comfort Kit Readiness Audit Packet",
+    "Comfort Kit STAT Delivery Triage Packet",
+    "Comfort Kit Caregiver Open Instruction Packet",
+    "End-Of-Life Deprescribing Goal Concordance Packet",
+    "End-Of-Life Swallowing Route Conversion Packet",
+    "Hospice Controlled Substance Disposal Packet",
+    "Hospice Refill Timing Symptom Burden Packet",
+    "Hospice Medication Coverage Packet",
+    "Hospice Revocation Transition Medication Packet",
+    "Hospice Nonformulary Comfort Medication Authorization Packet",
+    "Hospice Oversedation Respiratory Concern Packet",
+    "Hospice Medication Error After-Hours Packet",
+    "Hospice Caregiver Symptom Check-In Packet",
+    "Bereavement Medication Return Notice Packet",
+    "Hospice Comfort Medication Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T15:08:48Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.sales_marketing_crm_success_patterns.v1",
+  "patterns": [
+    "CRM Lead Source Attribution Receipt",
+    "CRM Account Contact Role Map Receipt",
+    "CRM Opportunity Stage Change Approval Gate",
+    "CRM Pipeline Forecast Snapshot",
+    "CRM Quote To Contract Handoff Packet",
+    "CRM Activity Meeting Sync Receipt",
+    "CRM Owner Territory Assignment Check",
+    "CRM Record Merge Candidate Review",
+    "Lead To Account Matching Review",
+    "Routing Assignment SLA Receipt",
+    "Territory Quota Coverage Check",
+    "Marketing Campaign Send Checklist Gate",
+    "Audience Consent Suppression Sync",
+    "Marketing Lifecycle Journey Trigger Receipt",
+    "Email Bounce Unsubscribe Reconcile",
+    "Ad Conversion Upload Health Check",
+    "Customer Match Audience Policy Gate",
+    "UTM Campaign Attribution Snapshot",
+    "Marketing Content Approval Publish Packet",
+    "Referral Reward Fraud Review",
+    "Free Trial Activation Nudge Gate",
+    "Customer Health Score Snapshot",
+    "Renewal Risk Packet",
+    "Expansion Opportunity Signal Pack",
+    "QBR Account Summary Packet"
+  ],
+  "updated_at": "2026-06-10T02:24:11Z"
+}

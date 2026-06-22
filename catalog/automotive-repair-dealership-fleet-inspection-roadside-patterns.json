@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.automotive_repair_dealership_fleet_inspection_roadside_patterns.v1",
+  "patterns": [
+    "Vehicle Intake VIN Decode Packet",
+    "Automotive Recall Safety Hold Packet",
+    "Automotive Service Estimate Authorization Packet",
+    "Automotive Odometer Title Disclosure Packet",
+    "Automotive Parts Labor Warranty Packet",
+    "Customer Vehicle Data Privacy Packet",
+    "Repair Shop Diagnostic Trouble Code Triage Packet",
+    "Repair Shop Lockout Tagout Lift Safety Packet",
+    "Repair Shop Hazardous Fluid Disposal Packet",
+    "Repair Shop Tire Service Repair Replacement Packet",
+    "Repair Shop A/C Refrigerant Service Packet",
+    "Repair Shop EV High Voltage Service Packet",
+    "Repair Shop Post-Repair Quality Road Test Packet",
+    "Dealership Used Car Buyers Guide Packet",
+    "Dealership Vehicle Advertising Price Fee Packet",
+    "Dealership Finance Credit Adverse Action Packet",
+    "Dealership Trade-In Appraisal Disclosure Packet",
+    "Dealership Test Drive License Insurance Packet",
+    "Fleet Maintenance PM Schedule Record Packet",
+    "Fleet Maintenance DVIR Defect Repair Closeout Packet",
+    "Fleet Maintenance Tire Brake Safety Inspection Packet",
+    "Fleet Maintenance EV Charging Battery Safety Packet",
+    "Fleet Maintenance Fuel Emissions SmartWay Packet",
+    "Emissions Safety Inspection Packet",
+    "Roadside Dispatch Tow Jump Lockout Packet"
+  ],
+  "updated_at": "2026-06-10T06:55:14Z"
+}

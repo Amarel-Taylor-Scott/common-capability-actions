@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.gaming_appstores_digitalgoods_liveops_patterns.v1",
+  "patterns": [
+    "App Store Connect Release Train Gate",
+    "Google Play Edit Commit Gate",
+    "Store Listing Localization Packet",
+    "Review Reply Moderation Gate",
+    "Voided Purchase Refund Reconcile",
+    "Steam Microtransaction Order Gate",
+    "PlayFab Economy Catalog Publish Gate",
+    "Unity IAP Product Config Validate",
+    "Digital Goods Entitlement Reconcile",
+    "Unity Remote Config Rollout Gate",
+    "Unity Cloud Code Release Receipt",
+    "PlayFab Segment Offer Event Gate",
+    "Game Event Schedule Publish Gate",
+    "Player Inventory Grant Review Gate",
+    "Leaderboard Season Reset Gate",
+    "Matchmaking Queue Health Packet",
+    "Game Server Allocation Receipt",
+    "Discord App Permission Review Gate",
+    "Twitch Stream Moderation Event Packet",
+    "UGC Moderation Publish Gate",
+    "Steam Inventory Schema Diff Gate",
+    "Steam Build Depot Release Gate",
+    "glTF Asset Validation Packet",
+    "OpenXR Runtime Capability Packet",
+    "Age Rating Submission Packet"
+  ],
+  "updated_at": "2026-06-09T23:33:00Z"
+}

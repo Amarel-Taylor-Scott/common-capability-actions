@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.dental_pharmacy_oral_surgery_orthodontic_medication_benefits_authorization_dispensing_adverse_event_recall_patterns.v1",
+  "patterns": [
+    "Dental Medical History Medication Review Packet",
+    "Local Anesthetic Screening Packet",
+    "Dental Antibiotic Stewardship Packet",
+    "Dental Analgesic Counseling Packet",
+    "Fluoride Prescription Packet",
+    "Dental Sedation Medication Readiness Packet",
+    "Extraction Pain Medication Packet",
+    "Postoperative Oral Surgery Antibiotic Review Packet",
+    "Oral Surgery Controlled Substance Boundary Packet",
+    "Dry Socket Follow-Up Medication Packet",
+    "Dental Implant Perioperative Medication Packet",
+    "Orthodontic Appliance Pain Irritation Packet",
+    "Clear Aligner Medication Counseling Packet",
+    "Orthodontic Emergency Medication Packet",
+    "Dental In-Office Medication Log Packet",
+    "Dental Emergency Drug Kit Check Packet",
+    "Dental Prescription Handoff Packet",
+    "Dental Drug Reaction Packet",
+    "Local Anesthetic Reaction Packet",
+    "Dental Device Medication Event Packet",
+    "Medicaid Oral Surgery Medication Packet",
+    "Medicare Dental Exception Medication Packet",
+    "Oral Surgery Prior Authorization Packet",
+    "Orthodontic Medication Support Authorization Packet",
+    "Dental Drug Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T11:00:04Z"
+}

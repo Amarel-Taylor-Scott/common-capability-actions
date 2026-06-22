@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.pharmacy_medication_access_prescriptions_prior_authorization_adherence_patterns.v1",
+  "patterns": [
+    "Pharmacy Prescription Intake Validation Packet",
+    "E-Prescription Patient Match Packet",
+    "Pharmacy NDC Label Lookup Packet",
+    "Pharmacy Drug Utilization Review Handoff Packet",
+    "Pharmacy Allergy Contraindication Handoff Packet",
+    "Pharmacy Compounding Boundary Packet",
+    "Drug Shortage Substitution Handoff Packet",
+    "Pharmacy Delivery Temperature Chain Packet",
+    "Medication Guide Counseling Packet",
+    "Medication Reconciliation Source Packet",
+    "Medication Therapy Management Follow-Up Packet",
+    "Medication Safe Disposal Take-Back Packet",
+    "Medication Adverse Event MedWatch Packet",
+    "Prescription Refill Renewal Request Packet",
+    "Prescription Transfer Request Packet",
+    "Controlled Substance Prescription Safety Packet",
+    "Generic Substitution Review Packet",
+    "Prior Authorization Coverage Requirement Packet",
+    "Prior Authorization Documentation Submission Packet",
+    "Prior Authorization Denial Appeal Packet",
+    "Step Therapy Exception Packet",
+    "Medication Adherence Refill Reminder Packet",
+    "Medication Adherence Missed Dose Follow-Up Packet",
+    "Part D Formulary Coverage Compare Packet",
+    "Drug Access Extra Help Patient Assistance Packet"
+  ],
+  "updated_at": "2026-06-10T08:56:01Z"
+}

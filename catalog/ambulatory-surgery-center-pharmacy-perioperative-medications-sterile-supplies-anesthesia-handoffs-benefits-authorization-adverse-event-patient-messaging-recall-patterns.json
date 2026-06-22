@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.ambulatory_surgery_center_pharmacy_perioperative_medications_sterile_supplies_anesthesia_handoffs_benefits_authorization_adverse_event_patient_messaging_recall_patterns.v1",
+  "patterns": [
+    "ASC Pre-Op Medication Reconciliation Packet",
+    "Same-Day Medication Hold Resume Packet",
+    "Anticoagulant Hold Clearance Packet",
+    "Diabetes Medication Perioperative Packet",
+    "ASC Surgical Antibiotic Prophylaxis Packet",
+    "Procedure Time-Out Medication Readiness Packet",
+    "Implant Lot Traceability Packet",
+    "ASC Discharge Analgesia Plan Packet",
+    "Local Anesthetic Maximum Dose Packet",
+    "Neuromuscular Blocker Reversal Packet",
+    "Procedure Sedation Medication Monitoring Packet",
+    "Recovery Readiness Medication Packet",
+    "Airway Risk Medication Handoff Packet",
+    "Anesthesia Controlled Substance Waste Packet",
+    "Single-Dose Vial Safety Packet",
+    "Multi-Dose Vial Date Packet",
+    "Sterile Syringe Preparation Packet",
+    "ASC USP 797 Point-Of-Care Prep Packet",
+    "ASC Hazardous Drug Procedure Packet",
+    "Post-Op Prescription Access Packet",
+    "Post-Op Antibiotic Or Pain Follow-Up Packet",
+    "ASC Procedure Medication Coverage Packet",
+    "Implant Or Specialty Medication Authorization Packet",
+    "Perioperative Medication Event Packet",
+    "ASC Drug Device Supply Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T14:18:45Z"
+}

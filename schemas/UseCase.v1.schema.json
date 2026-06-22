@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-done-right.local/schemas/UseCase.v1.schema.json",
+  "title": "UseCase",
+  "type": "object",
+  "required": ["use_case_id", "domain", "action_ids", "buyer_value"],
+  "properties": {
+    "use_case_id": {"type": "string"},
+    "domain": {"type": "string"},
+    "action_ids": {"type": "array", "items": {"type": "string"}},
+    "buyer_value": {"type": "string"},
+    "risk_notes": {"type": "string"}
+  },
+  "additionalProperties": false
+}

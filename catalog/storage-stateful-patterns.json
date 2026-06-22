@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.storage_stateful_patterns.v1",
+  "patterns": [
+    "object lifecycle policy review",
+    "bucket inventory snapshot",
+    "object batch operation plan",
+    "object versioning retention check",
+    "bucket replication drift review",
+    "K8s PVC binding health snapshot",
+    "K8s VolumeSnapshot readiness check",
+    "StatefulSet storage identity audit",
+    "Postgres vacuum analyze candidate",
+    "Postgres XID wraparound risk check",
+    "Postgres reindex plan",
+    "Postgres backup restore receipt",
+    "RDS automated backup retention review",
+    "DynamoDB TTL policy review",
+    "DynamoDB PITR status receipt",
+    "DynamoDB secondary index capacity review",
+    "Redis persistence mode review",
+    "Redis eviction policy tuning receipt",
+    "ElastiCache snapshot retention review",
+    "Elasticsearch ILM policy review",
+    "Elasticsearch snapshot restore plan",
+    "OpenSearch ISM policy review",
+    "OpenSearch index rollover template check",
+    "MongoDB index plan review",
+    "MongoDB backup method receipt"
+  ],
+  "updated_at": "2026-06-09T20:42:09Z"
+}

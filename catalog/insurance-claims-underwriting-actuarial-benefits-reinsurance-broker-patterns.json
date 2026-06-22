@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.insurance_claims_underwriting_actuarial_benefits_reinsurance_broker_patterns.v1",
+  "patterns": [
+    "Policy Change Endorsement Review Packet",
+    "Renewal Nonrenewal Notice Packet",
+    "Premium Audit Exposure Packet",
+    "Certificate Of Insurance Issue Packet",
+    "FNOL Triage Severity Packet",
+    "Litigation Hold Claim File Packet",
+    "Salvage Recovery Title Packet",
+    "Healthcare 837 Claim Validation Packet",
+    "Healthcare 835 Remittance Reconciliation Packet",
+    "Prior Authorization Medical Necessity Packet",
+    "Appeal Grievance Deadline Packet",
+    "Catastrophe Event Exposure Match Packet",
+    "Property Cat Model Input Packet",
+    "Auto Driver Vehicle Risk Packet",
+    "Life Insurance Evidence Packet",
+    "Commercial Submission Loss Run Packet",
+    "IBNR Triangle Data Quality Packet",
+    "Rate Indication Assumption Packet",
+    "Reserve Adequacy Review Packet",
+    "ERISA Plan Document Packet",
+    "COBRA Qualifying Event Notice Packet",
+    "Plan Eligibility Census Reconciliation Packet",
+    "Treaty Cession Bordereau Packet",
+    "Recoverable Collateral Packet",
+    "Producer License Appointment Packet"
+  ],
+  "updated_at": "2026-06-10T04:47:11Z"
+}

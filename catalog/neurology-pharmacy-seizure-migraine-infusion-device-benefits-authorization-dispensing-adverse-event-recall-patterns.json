@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.neurology_pharmacy_seizure_migraine_infusion_device_benefits_authorization_dispensing_adverse_event_recall_patterns.v1",
+  "patterns": [
+    "Seizure Medication History Packet",
+    "Migraine Medication History Packet",
+    "Anti-Seizure Medication Reconciliation Packet",
+    "Levetiracetam Adherence Packet",
+    "Valproate Monitoring Packet",
+    "Topiramate Cognitive Side Effect Packet",
+    "Breakthrough Seizure Escalation Packet",
+    "Seizure Rescue Medication Handoff Packet",
+    "Pregnancy Teratogenic Risk Review Packet",
+    "Triptan Use Review Packet",
+    "CGRP Injectable Adherence Packet",
+    "Medication Overuse Headache Packet",
+    "Migraine Preventive Therapy Handoff Packet",
+    "Vagus Nerve Stimulator Handoff Packet",
+    "Neuromodulation Device Benefit Packet",
+    "Neurology Infusion Pump Medication Packet",
+    "Anti-Seizure Medication Dispense Education Packet",
+    "Migraine Injectable Cold Chain Packet",
+    "Seizure Rescue Medication Storage Packet",
+    "Neurology Infusion Pump Benefit Packet",
+    "Migraine Biologic Benefit Packet",
+    "Anti-Seizure Medication Prior Authorization Packet",
+    "CGRP Prior Authorization Packet",
+    "Anti-Seizure Migraine Drug Event Packet",
+    "Neurology Drug Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T12:22:49Z"
+}

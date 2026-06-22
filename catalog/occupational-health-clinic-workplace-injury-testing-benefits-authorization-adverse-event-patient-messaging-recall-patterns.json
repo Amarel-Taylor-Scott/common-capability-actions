@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.occupational_health_clinic_workplace_injury_testing_benefits_authorization_adverse_event_patient_messaging_recall_patterns.v1",
+  "patterns": [
+    "Occupational Health Clinic Injury Intake Recordability Packet",
+    "First Aid Medical Treatment Boundary Packet",
+    "Return-To-Work Restriction Packet",
+    "Hazard Communication SDS Exposure Packet",
+    "Respirator Medical Clearance Packet",
+    "Hearing Conservation Audiogram Packet",
+    "Heat Stress Medication Risk Packet",
+    "Bloodborne Exposure Follow-Up Packet",
+    "Needlestick Body Fluid Exposure Packet",
+    "Chemical Exposure SDS Medication Packet",
+    "Musculoskeletal Injury Medication Packet",
+    "Eye Skin Exposure First Aid Packet",
+    "DOT Drug Alcohol Chain Of Custody Packet",
+    "Drug-Free Workplace Result Review Packet",
+    "Fitness For Duty Medical Exam Packet",
+    "Employee Health Immunization Clearance Packet",
+    "Employee Respiratory Virus Work Restriction Packet",
+    "Workers Compensation Claim Medical Evidence Packet",
+    "OWCP Federal Injury Benefit Packet",
+    "Work Injury Treatment Authorization Packet",
+    "Physical Therapy Referral Authorization Packet",
+    "Workplace Medication Adverse Event Packet",
+    "Return-To-Work Instruction Message Packet",
+    "Exposure Follow-Up Message Packet",
+    "Workplace Medication Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T15:49:47Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.media_publishing_creator_provenance_rights_patterns.v1",
+  "patterns": [
+    "CMS Post Publish Approval Gate",
+    "CMS Media Asset Intake Receipt",
+    "Editorial Status Transition Gate",
+    "Content Model Schema Migration Packet",
+    "Slug Canonical URL Redirect Guard",
+    "Structured Data Article Validate",
+    "Newswire NewsML Package Normalize",
+    "Embargo Scheduled Release Guard",
+    "Video Metadata Upload Packet",
+    "Video Caption Track Publish Gate",
+    "Thumbnail SafeSearch Review Packet",
+    "Asset Derivative Render Job Receipt",
+    "YouTube Comment Moderation Queue",
+    "Video Channel Content Calendar Sync",
+    "Cross Platform Publish Packet",
+    "Community Report Triage Packet",
+    "C2PA Manifest Verify Receipt",
+    "IPTC Photo Metadata Validate",
+    "Media Asset Hash Deduplicate",
+    "Creative Commons License Verify",
+    "Image License Metadata Extract",
+    "Usage Rights Claim Review Gate",
+    "Media SafeSearch Preflight",
+    "Federated Abuse Report Packet",
+    "Editorial Annotation Fact Check Review Packet"
+  ],
+  "updated_at": "2026-06-10T07:42:00Z"
+}

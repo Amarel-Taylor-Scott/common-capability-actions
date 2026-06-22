@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.scientific_research_labs_clinical_patterns.v1",
+  "patterns": [
+    "Data Management Sharing Plan Gate",
+    "Dataset Repository Deposit Packet",
+    "Dataset DOI Metadata Registration Gate",
+    "RO-Crate Package Validate",
+    "CFF Software Citation Validate",
+    "CWL Workflow Reproducibility Packet",
+    "FAIR Metadata Assessment Packet",
+    "Protocol Snapshot Version Packet",
+    "PubMed Literature Query Receipt",
+    "Public Access Compliance Packet",
+    "NSF Award Portfolio Packet",
+    "NSF PAPPG Budget Compliance Gate",
+    "ClinicalTrials.gov Registration Results Packet",
+    "FHIR ResearchStudy Resource Packet",
+    "CDISC SDTM Define-XML Conformance Packet",
+    "openFDA Adverse Event Signal Packet",
+    "NIH Clinical Trial Policy Gate",
+    "BioSample Metadata Submission Gate",
+    "SRA Sequence Submission Packet",
+    "GenBank Accession Submission Packet",
+    "Instrument Calibration Accreditation Packet",
+    "Sample Chain Of Custody Packet",
+    "Assay Run QC Receipt",
+    "LIMS To Repository Metadata Crosswalk",
+    "Controlled Access Data Use Gate"
+  ],
+  "updated_at": "2026-06-10T00:05:49Z"
+}

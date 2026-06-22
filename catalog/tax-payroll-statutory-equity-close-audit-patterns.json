@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.tax_payroll_statutory_equity_close_audit_patterns.v1",
+  "patterns": [
+    "Tax Calendar Deadline Monitor Packet",
+    "Payroll Deposit Schedule Packet",
+    "Form 941 Reconciliation Packet",
+    "W-2 W-3 Wage File Validation Packet",
+    "Form 1099 NEC MISC Packet",
+    "Vendor TIN Backup Withholding Packet",
+    "Sales VAT Exemption Certificate Packet",
+    "FLSA Overtime Minimum Wage Packet",
+    "Employee Withholding Onboarding Packet",
+    "I-9 E-Verify Work Authorization Packet",
+    "Garnishment Deduction Limit Packet",
+    "State Local Tax Mapping Packet",
+    "SEC EDGAR Filing Intake Packet",
+    "XBRL Tagging Validation Packet",
+    "ESEF Annual Report Package Packet",
+    "IFRS Taxonomy Disclosure Packet",
+    "Form 3921 ISO Reporting Packet",
+    "Form 3922 ESPP Reporting Packet",
+    "Rule 701 Disclosure Threshold Packet",
+    "Section 16 Ownership Filing Packet",
+    "Month-End Close Task Evidence Packet",
+    "Intercompany Reconciliation Packet",
+    "Accrual Estimate Review Packet",
+    "SOX Control Evidence Packet",
+    "Yellow Book Evidence Request Packet"
+  ],
+  "updated_at": "2026-06-10T04:40:05Z"
+}

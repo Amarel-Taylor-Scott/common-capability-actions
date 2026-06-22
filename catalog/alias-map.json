@@ -1,0 +1,56 @@
+{
+  "schema": "common-capability-actions.alias_map.v1",
+  "created_from": "Hilbert side-agent batch-1 report plus local canonical catalog",
+  "aliases": [
+    {
+      "reported_action_id": "worker.idempotency_key_check",
+      "canonical_action_ids": ["function.queue_message_consumer", "k8s.retry_dlq_worker"],
+      "notes": "Represented as idempotency strategy and retry/DLQ policy in the canonical queue worker entries."
+    },
+    {
+      "reported_action_id": "worker.queue_claim_ack",
+      "canonical_action_ids": ["function.queue_message_consumer"],
+      "notes": "Canonical entry covers claim, validate, process, and acknowledge behavior."
+    },
+    {
+      "reported_action_id": "worker.retry_dlq",
+      "canonical_action_ids": ["k8s.retry_dlq_worker", "function.dead_letter_replay"],
+      "notes": "Split into runtime policy worker and manual replay/remediation action."
+    },
+    {
+      "reported_action_id": "context.source_freshness_check",
+      "canonical_action_ids": ["function.scheduled_refresh", "k8s.cronjob_freshness_check"],
+      "notes": "Represented as cloud-function and Kubernetes scheduled freshness variants."
+    },
+    {
+      "reported_action_id": "source.object_file_processor",
+      "canonical_action_ids": ["function.object_storage_file_processor"],
+      "notes": "Canonical provider-neutral name for object-storage-triggered file processing."
+    },
+    {
+      "reported_action_id": "worker.report_generate",
+      "canonical_action_ids": ["function.report_generator"],
+      "notes": "Canonical report generator includes scheduled and artifact-backed receipts."
+    },
+    {
+      "reported_action_id": "source.webhook_event_verify",
+      "canonical_action_ids": ["function.http_webhook_ingest"],
+      "notes": "Webhook verification is modeled inside the ingest action success criteria."
+    },
+    {
+      "reported_action_id": "worker.scheduled_refresh",
+      "canonical_action_ids": ["function.scheduled_refresh", "k8s.cronjob_freshness_check"],
+      "notes": "Cloud and K8s scheduled variants are both retained."
+    },
+    {
+      "reported_action_id": "worker.status_poll",
+      "canonical_action_ids": ["k8s.worker_status_poll", "function.health_check_status_poll"],
+      "notes": "Split into worker-fleet status and endpoint health status."
+    },
+    {
+      "reported_action_id": "data.stream_record_transform",
+      "canonical_action_ids": ["k8s.etl_transform_job", "function.database_change_handler"],
+      "notes": "Covered by ETL transform and database/change event normalization entries."
+    }
+  ]
+}

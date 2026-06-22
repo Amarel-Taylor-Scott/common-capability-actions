@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.education_learning_patterns.v1",
+  "patterns": [
+    "Course Catalog Section Packet",
+    "Roster Sync Packet",
+    "Enrollment Status Packet",
+    "LMS Course Shell Packet",
+    "Assignment Publication Packet",
+    "Submission Gradebook Packet",
+    "Grade Passback Packet",
+    "Learning Outcome Alignment Packet",
+    "LTI Tool Launch Packet",
+    "Caliper Learning Event Packet",
+    "Attendance Participation Packet",
+    "Student Accommodation Packet",
+    "Academic Integrity Case Packet",
+    "Student Support Case Packet",
+    "Advising Early Alert Packet",
+    "Degree Audit Progress Packet",
+    "Admissions Application Intake Packet",
+    "Admissions Document Checklist Packet",
+    "Transcript Evaluation Packet",
+    "Admissions Decision Release Packet",
+    "Offer Acceptance Enrollment Packet",
+    "Open Badge Issuance Packet",
+    "Verifiable Credential Packet",
+    "Credential Revocation Packet",
+    "FERPA Privacy Consent Packet"
+  ],
+  "updated_at": "2026-06-10T03:28:22Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.infusion_center_pharmacy_biologics_chemotherapy_support_medications_infusion_pumps_benefits_authorization_adverse_event_patient_messaging_recall_patterns.v1",
+  "patterns": [
+    "Infusion Regimen Intake Reconciliation Packet",
+    "Infusion Premedication Order Check Packet",
+    "Treatment Day Lab Gate Packet",
+    "Chemotherapy Dose BSA Weight Check Packet",
+    "Chemotherapy Cycle Delay Reschedule Packet",
+    "Chemotherapy Antiemetic Protocol Packet",
+    "Growth Factor Timing Packet",
+    "Extravasation Kit Readiness Packet",
+    "Biologic First-Dose Observation Packet",
+    "Immune-Related Adverse Event Packet",
+    "Biosimilar Interchangeability Authorization Packet",
+    "Oncology Infusion REMS Enrollment Packet",
+    "Acute Infusion Reaction Response Packet",
+    "Delayed Infusion Reaction Follow-Up Packet",
+    "Central Line Patency Packet",
+    "Infusion Line Infection Escalation Packet",
+    "Infusion Pump Programming Verification Packet",
+    "Infusion USP 797 Compounded Prep Packet",
+    "Infusion USP 800 Hazardous Drug Packet",
+    "Chemotherapy Infusion Coverage Packet",
+    "Infusion Pump Supply Coverage Packet",
+    "Biologic Prior Authorization Packet",
+    "Infusion Drug Device Event Packet",
+    "Treatment Day Instruction Message Packet",
+    "Infusion Drug Pump Supply Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T14:43:36Z"
+}

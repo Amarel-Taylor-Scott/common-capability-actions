@@ -1,0 +1,109 @@
+{
+  "schema": "common-capability-actions.starting_places.v1",
+  "created_at": "2026-06-09T15:20:00Z",
+  "internal_workspace_check": {
+    "searched_for": [
+      "START-HERE-CLAUDE-CODE.md",
+      "START-HERE*",
+      "products.js",
+      "BACKEND-STACK.md",
+      "POSITIONING-AUDIT.md",
+      "HANDOFF.md",
+      "CLAUDE-CODE.md"
+    ],
+    "result": "not_found_at_inspected_depth",
+    "current_internal_starting_points": [
+      "/home/username/code_projects/docs/architecture/common-capability-actions-side-agent-prompt.md",
+      "/home/username/code_projects/docs/architecture/teleon-task-decomposition.md",
+      "/home/username/code_projects/common-capability-actions/GOAL.md",
+      "/home/username/code_projects/common-capability-actions/catalog/capability-actions.jsonl"
+    ]
+  },
+  "starting_places": [
+    {
+      "rank": 1,
+      "name": "AWS Lambda and AWS serverless processing patterns",
+      "category": "cloud_functions",
+      "why_start_here": "High-signal official source for common function triggers, SQS workers, scheduled events, and serverless processing use cases.",
+      "source_ids": ["aws.lambda.samples", "aws.lambda.sqs", "aws.lambda.scheduled", "aws.serverless.usecases", "aws.eventbridge.docs"],
+      "extract_first": ["webhook_ingest", "queue_claim_ack", "scheduled_refresh", "object_file_processor", "event_bus_router", "retry_dlq"]
+    },
+    {
+      "rank": 2,
+      "name": "Google Cloud Functions and Cloud Run Jobs",
+      "category": "cloud_functions_and_jobs",
+      "why_start_here": "Official sample and job docs expose HTTP/event functions, job-style processing, parallel task jobs, and worker-pool-like runtime choices.",
+      "source_ids": ["gcp.functions.samples", "gcp.cloudrun.jobs", "gcp.cloudrun.overview"],
+      "extract_first": ["http_function", "file_processor", "parallel_task_job", "api_poll_sync", "scheduled_job"]
+    },
+    {
+      "rank": 3,
+      "name": "Azure Functions triggers and bindings",
+      "category": "cloud_functions",
+      "why_start_here": "The trigger/binding model maps cleanly to portable CapabilityAction trigger and input/output contracts.",
+      "source_ids": ["azure.functions.triggers", "azure.functions.cli.samples", "azure.samples.flex"],
+      "extract_first": ["http_trigger", "timer_trigger", "queue_trigger", "blob_trigger", "service_bus_trigger", "binding_adapter"]
+    },
+    {
+      "rank": 4,
+      "name": "Kubernetes Jobs, CronJobs, and KEDA ScaledJobs",
+      "category": "k8s_workers",
+      "why_start_here": "These sources define the core K8s runtime shapes for bounded jobs, scheduled jobs, and event-scaled queue workers.",
+      "source_ids": ["kubernetes.job", "kubernetes.cronjob", "keda.scaling.jobs", "keda.scaledjob.spec"],
+      "extract_first": ["k8s_batch_job", "cron_freshness_check", "scaled_queue_worker", "worker_status_poll", "retry_dlq_worker"]
+    },
+    {
+      "rank": 5,
+      "name": "Knative Functions and Dapr Workflow",
+      "category": "k8s_serverless_and_workflow",
+      "why_start_here": "Knative bridges function ergonomics with Kubernetes, while Dapr Workflow provides a durable workflow model for long-running tasks.",
+      "source_ids": ["knative.functions", "dapr.workflow.overview", "dapr.workflow"],
+      "extract_first": ["function_adapter", "durable_multi_step_task", "approval_pause_resume", "workflow_receipts"]
+    },
+    {
+      "rank": 6,
+      "name": "DBOS and Trigger.dev durable background jobs",
+      "category": "durable_workflows",
+      "why_start_here": "Both expose modern background-job and durable-workflow patterns relevant to agent work, retries, queues, observability, and status receipts.",
+      "source_ids": ["dbos.queues", "dbos.workflows", "trigger.docs", "trigger.how_it_works"],
+      "extract_first": ["background_task", "queue_concurrency", "long_running_ai_task", "workflow_status_poll", "run_receipt"]
+    },
+    {
+      "rank": 7,
+      "name": "MCP Registry and MCP server discovery",
+      "category": "mcp_tools",
+      "why_start_here": "Official MCP registry metadata can seed read-only tool catalogs, conformance checks, sandbox policies, and OpenMCPHub entries.",
+      "source_ids": ["mcp.registry.about", "mcp.registry.hosted"],
+      "extract_first": ["mcp_server_metadata_fetch", "mcp_tool_visibility_policy_check", "mcp_server_conformance_check", "tool_receipt"]
+    },
+    {
+      "rank": 8,
+      "name": "n8n workflow templates",
+      "category": "workflow_templates",
+      "why_start_here": "Workflow-template catalogs reveal high-frequency business automations that can become PurposeTask and CapabilityTask candidates.",
+      "source_ids": ["n8n.templates.docs", "n8n.workflows.docs"],
+      "extract_first": ["lead_enrichment", "support_ticket_summary", "invoice_processing", "slack_alert_route", "crm_update"]
+    },
+    {
+      "rank": 9,
+      "name": "Structured-agent and schema-bound tool ecosystems",
+      "category": "llm_skills_and_tools",
+      "why_start_here": "PydanticAI, BAML, Instructor, Semantic Kernel, LangGraph, Haystack, and Atomic Agents expose schema/tool/skill patterns that should become OpenSkillsHub and OpenToolsHub candidates.",
+      "source_ids": ["pydanticai.tools", "baml.why", "baml.home", "instructor.structured_outputs", "semantic_kernel.plugins", "langgraph.workflows_agents", "langgraph.overview", "haystack.componenttool", "atomic_agents.repo", "atomic_agents.tools"],
+      "extract_first": ["structured_extraction", "tool_schema_validate", "agent_tool_wrapper", "component_to_tool", "workflow_agent_receipt"]
+    }
+  ],
+  "recommended_batch_order": [
+    "AWS Lambda and AWS serverless processing patterns",
+    "Google Cloud Functions and Cloud Run Jobs",
+    "Azure Functions triggers and bindings",
+    "Kubernetes Jobs, CronJobs, and KEDA ScaledJobs",
+    "Knative Functions and Dapr Workflow",
+    "DBOS and Trigger.dev durable background jobs",
+    "MCP Registry and MCP server discovery",
+    "n8n workflow templates",
+    "Structured-agent and schema-bound tool ecosystems",
+    "Document processing and RAG ingestion repos",
+    "Official free/limited LLM endpoint due diligence with aggressive quarantine"
+  ]
+}

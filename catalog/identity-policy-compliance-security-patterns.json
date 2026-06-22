@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.identity_policy_compliance_security_patterns.v1",
+  "patterns": [
+    "SAML Assertion Metadata Validation Receipt",
+    "OAuth Introspection Revocation Lifecycle Receipt",
+    "WebAuthn Registration Attestation Policy Check",
+    "WebAuthn Assertion Step-Up Receipt",
+    "OIDC Logout Session Revocation Receipt",
+    "Conditional Access Policy Coverage Diff",
+    "Privileged Access Activation Review Pack",
+    "Account Recovery Factor Risk Packet",
+    "Cedar Schema Policy Validation Gate",
+    "Cedar Authorization Decision Receipt",
+    "Verified Permissions Policy Store Review",
+    "OPA Rego Unit Test Coverage Gate",
+    "AWS Access Analyzer Generated Policy Review",
+    "GCP IAM Recommender Least Privilege Pack",
+    "SpiceDB Relationship Tuple Snapshot",
+    "Vault Audit Device Integrity Check",
+    "Vault Response Wrapping TTL Review",
+    "External Secret Sync Status Receipt",
+    "SOPS Encrypted File Policy Check",
+    "OSCAL Control Evidence Packet",
+    "NIST Control Mapping Receipt",
+    "CIS Control Exception Review",
+    "SLSA Provenance Level Review",
+    "Sigstore Rekor Inclusion Receipt",
+    "SBOM License Policy Gate"
+  ],
+  "updated_at": "2026-06-10T01:06:24Z"
+}

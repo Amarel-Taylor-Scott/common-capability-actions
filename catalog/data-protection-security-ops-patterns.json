@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.data_protection_security_ops_patterns.v1",
+  "patterns": [
+    "encryption key inventory snapshot",
+    "encrypted resource coverage check",
+    "KMS key policy drift review",
+    "KMS key rotation readiness",
+    "data key usage receipt",
+    "secret inventory snapshot",
+    "secret rotation readiness review",
+    "secret rotation execution receipt",
+    "secret lease renew revoke receipt",
+    "K8s secret mount policy check",
+    "secret scanning remediation pack",
+    "plaintext secret exposure triage",
+    "certificate expiry renewal snapshot",
+    "ACME challenge readiness check",
+    "PKI issuer policy review",
+    "trust bundle distribution snapshot",
+    "mTLS workload identity receipt",
+    "TLS private key reuse check",
+    "admission policy bundle validate",
+    "Kyverno exception review",
+    "Gatekeeper ConstraintTemplate lint",
+    "policy report triage route",
+    "runtime detection rule pack",
+    "runtime alert evidence pack",
+    "security incident containment dry run"
+  ],
+  "updated_at": "2026-06-09T20:14:19Z"
+}

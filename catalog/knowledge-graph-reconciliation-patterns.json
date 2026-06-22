@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.knowledge_graph_reconciliation_patterns.v1",
+  "patterns": [
+    "RDF named graph import receipt",
+    "JSON-LD context compaction review",
+    "SPARQL query result receipt",
+    "SHACL shape validation gate",
+    "PROV lineage pack",
+    "Schema.org type mapping receipt",
+    "RDF canonicalization receipt",
+    "Reasoner inference delta review",
+    "Property graph ingest constraint receipt",
+    "GraphRAG vector graph retrieval fusion receipt",
+    "Graph neighborhood context pack",
+    "Entity resolution blocking candidate pack",
+    "Probabilistic match threshold review",
+    "Active-learning entity labels receipt",
+    "Record-linkage feature compare receipt",
+    "OpenRefine reconciliation service receipt",
+    "Source authority precedence check",
+    "Conflicting claim reconciliation packet",
+    "Entity alias merge/split review",
+    "OpenLineage event normalize",
+    "Metadata aspect sync receipt",
+    "Asset quality context pack",
+    "Context dataset quality gate",
+    "Soda quality check receipt",
+    "Context staleness supersession review"
+  ],
+  "updated_at": "2026-06-09T23:52:38Z"
+}

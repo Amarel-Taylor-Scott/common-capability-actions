@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.marketing_growth_patterns.v1",
+  "patterns": [
+    "Campaign Brief Intake Packet",
+    "Audience Segment Definition Packet",
+    "Consent Suppression Gate",
+    "Email Campaign Preflight Packet",
+    "Lifecycle Flow Entry Exit Packet",
+    "SMS Push Channel Policy Packet",
+    "Event Tracking Plan Packet",
+    "UTM Campaign Taxonomy Packet",
+    "Conversion API Payload Packet",
+    "Attribution Touchpoint Reconcile Packet",
+    "Landing Page Form Capture Packet",
+    "List Hygiene Bounce Unsubscribe Packet",
+    "Personalization Token Review Packet",
+    "A/B Experiment Design Packet",
+    "Experiment Assignment Integrity Packet",
+    "Campaign Performance Report Packet",
+    "Deliverability Domain Health Packet",
+    "Creative Asset Approval Packet",
+    "Frequency Cap Fatigue Packet",
+    "Cross Channel Journey Packet",
+    "Analytics Identity Resolution Packet",
+    "Marketing Qualified Lead Handoff Packet",
+    "Privacy Deletion Suppression Packet",
+    "Cohort Retention Analysis Packet",
+    "Growth Hypothesis Backlog Packet"
+  ],
+  "updated_at": "2026-06-10T02:35:29Z"
+}

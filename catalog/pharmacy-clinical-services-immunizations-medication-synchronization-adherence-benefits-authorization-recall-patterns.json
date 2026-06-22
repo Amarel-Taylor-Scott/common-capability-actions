@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.pharmacy_clinical_services_immunizations_medication_synchronization_adherence_benefits_authorization_recall_patterns.v1",
+  "patterns": [
+    "Comprehensive Medication Review Packet",
+    "Medication Therapy Management Packet",
+    "Chronic Disease Medication Follow-Up Packet",
+    "Pharmacy Point Of Care Testing Referral Packet",
+    "Pharmacy Immunization Assessment Packet",
+    "REMS Enrollment Verification Packet",
+    "Adult Immunization Schedule Gap Packet",
+    "Child Adolescent Immunization Schedule Gap Packet",
+    "VIS Delivery Consent Packet",
+    "VFC Eligibility Packet",
+    "Vaccine Storage Handling Packet",
+    "VAERS Adverse Event Packet",
+    "Medication Synchronization Enrollment Packet",
+    "Refill Alignment Packet",
+    "Short Fill Bridge Packet",
+    "Pickup Delivery Coordination Packet",
+    "Proportion Days Covered Review Packet",
+    "Adherence Barrier Intervention Packet",
+    "Nonadherence Risk Escalation Packet",
+    "Part D Coverage Review Packet",
+    "Extra Help LIS Packet",
+    "Medicaid Formulary Packet",
+    "Step Therapy Exception Packet",
+    "Pharmacy Prior Authorization Renewal Packet",
+    "Drug Recall Patient Notice Packet"
+  ],
+  "updated_at": "2026-06-10T10:16:31Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.inventory_logistics_patterns.v1",
+  "patterns": [
+    "SKU Master Packet",
+    "Location Bin Mapping Packet",
+    "Inventory Level Reconciliation Packet",
+    "Cycle Count Variance Packet",
+    "Reorder Replenishment Packet",
+    "Purchase Receipt Putaway Packet",
+    "Allocation Reservation Packet",
+    "Order Fulfillment Release Packet",
+    "Pick Pack Wave Packet",
+    "Shipment Label Manifest Packet",
+    "Carrier Rate Service Selection Packet",
+    "Tracking Event Ingestion Packet",
+    "Delivery Exception Packet",
+    "Return Authorization Packet",
+    "Return Receipt Disposition Packet",
+    "Refund Exchange Policy Packet",
+    "Stockout Backorder Alert Packet",
+    "Safety Stock Forecast Packet",
+    "Lot Serial Traceability Packet",
+    "Expiration Recall Hold Packet",
+    "Inventory Adjustment Approval Packet",
+    "Channel Inventory Sync Packet",
+    "Warehouse Task Priority Packet",
+    "Transfer Crossdock Packet",
+    "Supply Chain Exception Review Packet"
+  ],
+  "updated_at": "2026-06-10T03:05:43Z"
+}

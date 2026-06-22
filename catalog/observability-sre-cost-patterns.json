@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.observability_sre_cost_patterns.v1",
+  "patterns": [
+    "metric SLO snapshot",
+    "error budget burn alert",
+    "alert fingerprint dedupe",
+    "alert route silence policy",
+    "incident timeline evidence pack",
+    "telemetry schema drift check",
+    "synthetic probe receipt",
+    "dashboard panel manifest snapshot",
+    "log sampling policy gate",
+    "trace sampling policy receipt",
+    "runbook execution dry run",
+    "incident postmortem evidence pack",
+    "change failure rate snapshot",
+    "Kubernetes HPA recommendation pack",
+    "Kubernetes resource request and limit review",
+    "KEDA scaling policy snapshot",
+    "capacity forecast pack",
+    "queue backlog scaling decision",
+    "cloud budget guardrail receipt",
+    "Kubernetes namespace cost allocation snapshot",
+    "unused resource recommendation review",
+    "cost anomaly alert triage route",
+    "CI runner usage budget check",
+    "runtime class route scorecard",
+    "canary promotion health gate"
+  ],
+  "updated_at": "2026-06-09T19:58:14Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.agriculture_food_land_forestry_water_patterns.v1",
+  "patterns": [
+    "NASS QuickStats Estimate Snapshot",
+    "Crop Progress Yield Forecast Packet",
+    "Cropland Data Layer Area Extract",
+    "Soil Survey Field Capability Packet",
+    "Irrigation Water Demand Feature Packet",
+    "Farm Economics ARMS Snapshot",
+    "Commodity Market News Price Snapshot",
+    "FoodData Nutrient Profile Normalize",
+    "FDA Food Recall Enforcement Snapshot",
+    "Recall Lot Trace Review Gate",
+    "Food Price Supply Chain Alert Packet",
+    "NLCD Land Cover Change Packet",
+    "Landsat STAC Scene Selection Packet",
+    "LANDFIRE Fuel Vegetation Packet",
+    "FIRMS Fire Hotspot Alert Packet",
+    "Wildfire Hazard Prioritization Packet",
+    "FIA Inventory Summary Snapshot",
+    "Forest Research Archive Dataset Receipt",
+    "GBIF Occurrence Download Packet",
+    "Habitat Species Occurrence Review Packet",
+    "USGS Streamgage Measurement Snapshot",
+    "Water Quality Portal Result Ingest",
+    "Watershed Quality Station Index Packet",
+    "Irrigation Drought Risk Packet",
+    "Protected Land Cover Resource Packet"
+  ],
+  "updated_at": "2026-06-09T23:16:00Z"
+}

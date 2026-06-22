@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-done-right.local/schemas/Scoring.v1.schema.json",
+  "title": "Scoring",
+  "type": "object",
+  "required": [
+    "frequency",
+    "contract_clarity",
+    "determinism",
+    "token_savings",
+    "runtime_portability",
+    "evaluation_clarity",
+    "safety_governance_need",
+    "revenue_potential",
+    "open_source_availability",
+    "demoability"
+  ],
+  "properties": {
+    "frequency": {"type": "integer", "minimum": 1, "maximum": 5},
+    "contract_clarity": {"type": "integer", "minimum": 1, "maximum": 5},
+    "determinism": {"type": "integer", "minimum": 1, "maximum": 5},
+    "token_savings": {"type": "integer", "minimum": 1, "maximum": 5},
+    "runtime_portability": {"type": "integer", "minimum": 1, "maximum": 5},
+    "evaluation_clarity": {"type": "integer", "minimum": 1, "maximum": 5},
+    "safety_governance_need": {"type": "integer", "minimum": 1, "maximum": 5},
+    "revenue_potential": {"type": "integer", "minimum": 1, "maximum": 5},
+    "open_source_availability": {"type": "integer", "minimum": 1, "maximum": 5},
+    "demoability": {"type": "integer", "minimum": 1, "maximum": 5}
+  },
+  "additionalProperties": false
+}

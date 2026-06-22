@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.networking_connectivity_patterns.v1",
+  "patterns": [
+    "K8s service endpoint manifest",
+    "K8s ingress rule review",
+    "Gateway API route binding snapshot",
+    "NetworkPolicy coverage check",
+    "Cilium policy lint",
+    "DNS record change plan",
+    "ExternalDNS sync dry run",
+    "DNS health failover receipt",
+    "firewall rule drift review",
+    "security group least privilege review",
+    "NACL ordering conflict check",
+    "egress allowlist policy check",
+    "ingress TLS host route audit",
+    "load balancer health target snapshot",
+    "connectivity probe matrix",
+    "Istio VirtualService route review",
+    "Istio DestinationRule resilience check",
+    "Istio ServiceEntry egress review",
+    "mTLS policy consistency check",
+    "mesh traffic split canary gate",
+    "API gateway route auth rate limit review",
+    "gateway custom domain TLS mapping snapshot",
+    "WAF attachment policy check",
+    "Envoy xDS config drift snapshot",
+    "DNS TLS HTTP trace pack"
+  ],
+  "updated_at": "2026-06-09T20:21:01Z"
+}

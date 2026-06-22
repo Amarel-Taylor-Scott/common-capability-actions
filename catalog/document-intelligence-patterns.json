@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.document_intelligence_patterns.v1",
+  "patterns": [
+    "Docling multiformat conversion receipt",
+    "Docling layout/table/OCR pipeline review",
+    "MarkItDown Office-to-Markdown receipt",
+    "Apache Tika MIME metadata text extraction receipt",
+    "Tika Server batch extraction worker",
+    "Email MSG/EML attachment parse receipt",
+    "Tesseract language/PSM OCR receipt",
+    "OCRmyPDF searchable PDF layer receipt",
+    "PyMuPDF page text block geometry pack",
+    "PyMuPDF embedded file and image extract pack",
+    "pdfplumber object/table debug receipt",
+    "Camelot table flavor validation receipt",
+    "tabula-py area template table receipt",
+    "Unstructured partition strategy receipt",
+    "Unstructured chunk element lineage receipt",
+    "PaddleOCR multilingual layout receipt",
+    "EasyOCR script/language receipt",
+    "Textract AnalyzeDocument block graph receipt",
+    "Textract query human-loop review gate",
+    "Google Document AI processor version receipt",
+    "Google Document AI batch operation receipt",
+    "Azure Document Intelligence layout spans/tables receipt",
+    "Azure custom extraction model review",
+    "Document quality scorecard OCR routing",
+    "Document extraction confidence human review route"
+  ],
+  "updated_at": "2026-06-09T23:17:44Z"
+}

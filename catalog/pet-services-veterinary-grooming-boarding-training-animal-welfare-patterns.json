@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.pet_services_veterinary_grooming_boarding_training_animal_welfare_patterns.v1",
+  "patterns": [
+    "Client Pet Profile Vaccination Packet",
+    "Pet Service Appointment Booking Care Instruction Packet",
+    "Pet Service Consent Liability Waiver Packet",
+    "Pet Medication Feeding Instruction Packet",
+    "Pet Incident Bite Scratch Exposure Packet",
+    "Lost Pet Microchip Contact Packet",
+    "Pet Service Subscription Package Billing Packet",
+    "Grooming Coat Skin Condition Intake Packet",
+    "Grooming Shampoo Topical Product Safety Packet",
+    "Grooming Restraint Handling Stress Packet",
+    "Grooming Injury Burn Cut Report Packet",
+    "Boarding Vaccination Eligibility Packet",
+    "Boarding Kennel Run Assignment Cleaning Packet",
+    "Boarding Feed Medication Observation Log Packet",
+    "Boarding Emergency Veterinary Authorization Packet",
+    "Boarding Pickup Release Authorized Person Packet",
+    "Training Behavior Assessment Risk Packet",
+    "Training Class Roster Waiver Attendance Packet",
+    "Service Animal Access Boundary Packet",
+    "Veterinary-Adjacent Appointment Medical Record Request Packet",
+    "Veterinary-Adjacent Vaccination Reminder Certificate Packet",
+    "Veterinary-Adjacent Prescription Refill Authorization Packet",
+    "Pet Travel Health Certificate Packet",
+    "Animal Welfare Shelter Intake Quarantine Packet",
+    "Animal Welfare Adoption Foster Match Home Packet"
+  ],
+  "updated_at": "2026-06-10T06:46:56Z"
+}

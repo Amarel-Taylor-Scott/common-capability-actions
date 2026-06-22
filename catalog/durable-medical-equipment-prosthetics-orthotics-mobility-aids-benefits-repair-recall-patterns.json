@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.durable_medical_equipment_prosthetics_orthotics_mobility_aids_benefits_repair_recall_patterns.v1",
+  "patterns": [
+    "DME Intake Medical Necessity Packet",
+    "DME Prior Authorization Order Packet",
+    "Wheelchair Mobility Assessment Packet",
+    "Walker Cane Fit Packet",
+    "Hospital Bed Order Packet",
+    "Oxygen Equipment Order Packet",
+    "CPAP Device Order Packet",
+    "Enteral Nutrition Supplies Packet",
+    "DME Home Delivery Setup Packet",
+    "DME Repair Maintenance Ticket Packet",
+    "DME Rental Capped Monthly Packet",
+    "DME Recall Safety Notice Packet",
+    "Limb Prosthesis Evaluation Packet",
+    "Prosthetics Fit Delivery Follow-Up Packet",
+    "Prosthetics Repair Replacement Packet",
+    "Orthotic Brace Medical Necessity Packet",
+    "Spinal Orthosis Fit Packet",
+    "Diabetic Therapeutic Shoes Packet",
+    "Power Mobility Device Packet",
+    "Seating Positioning Packet",
+    "Scooter Benefits Packet",
+    "Medicare DME Coverage Packet",
+    "Medicaid DME Coverage Packet",
+    "Marketplace DME Coverage Packet",
+    "DME Supply Reorder Packet"
+  ],
+  "updated_at": "2026-06-10T09:37:02Z"
+}

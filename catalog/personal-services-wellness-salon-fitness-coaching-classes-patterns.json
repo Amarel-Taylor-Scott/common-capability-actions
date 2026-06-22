@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.personal_services_wellness_salon_fitness_coaching_classes_patterns.v1",
+  "patterns": [
+    "Client Intake Privacy Profile Packet",
+    "Personal Service Appointment Booking Reschedule Packet",
+    "Personal Service Deposit Cancellation No-Show Packet",
+    "Package Membership Billing Packet",
+    "Gift Card Package Redemption Packet",
+    "Waitlist Fill Notification Packet",
+    "Minor Guardian Consent Packet",
+    "Photo Media Release Packet",
+    "Incident Injury Report Packet",
+    "Client Notes Retention Packet",
+    "Cosmetic Product Label Safety Packet",
+    "Sanitation Tool Disinfection Packet",
+    "Chemical Patch Test Contraindication Packet",
+    "Salon License Roster Renewal Packet",
+    "Tattoo Permanent Makeup Consent Packet",
+    "Fitness Class Capacity Attendance Packet",
+    "Fitness Member Waiver Readiness Packet",
+    "Personal Training Plan Progress Packet",
+    "Fitness Equipment Room Safety Inspection Packet",
+    "Fitness Subscription Pause Cancel Packet",
+    "Health Claim Advertising Review Packet",
+    "Wellness Treatment Consent Contraindication Packet",
+    "Coaching Goal Session Progress Packet",
+    "Coaching Program Outcome Claim Review Packet",
+    "Class Instructor Credentials Attendance Packet"
+  ],
+  "updated_at": "2026-06-10T06:20:23Z"
+}

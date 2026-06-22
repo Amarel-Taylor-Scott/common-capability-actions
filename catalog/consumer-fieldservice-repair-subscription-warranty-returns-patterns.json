@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.consumer_fieldservice_repair_subscription_warranty_returns_patterns.v1",
+  "patterns": [
+    "Appointment Booking Reschedule Packet",
+    "Service Identity Privacy Intake Packet",
+    "Contact Preference Consent Packet",
+    "Complaint Resolution Escalation Packet",
+    "Remote Support Session Privacy Packet",
+    "Dispatch Skill Parts Route Packet",
+    "Arrival Window ETA Exception Packet",
+    "Lockout Tagout Safety Packet",
+    "Electrical Service Safety Packet",
+    "HazCom PPE Material Packet",
+    "Refrigerant Section 608 Service Packet",
+    "Work Completion Customer Signoff Packet",
+    "Repair Estimate Authorization Packet",
+    "Device Data Privacy Packet",
+    "Repair Restriction Warranty Review Packet",
+    "Parts Serial Recall Screen Packet",
+    "Negative Option Disclosure Packet",
+    "ROSCA Enrollment Consent Packet",
+    "Trial Conversion Notice Packet",
+    "Cancel Save Offer Review Packet",
+    "Recurring Billing Dispute Packet",
+    "Magnuson-Moss Warranty Coverage Packet",
+    "Warranty Claim Entitlement RMA Packet",
+    "Mail Order Delay Refund Packet",
+    "Product Recall Remedy Packet"
+  ],
+  "updated_at": "2026-06-10T05:33:29Z"
+}

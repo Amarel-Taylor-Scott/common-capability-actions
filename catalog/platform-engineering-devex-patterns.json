@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.platform_engineering_devex_patterns.v1",
+  "patterns": [
+    "Platform Product Intake Packet",
+    "Golden Path Template Catalog Packet",
+    "Golden Path Scaffolder Dry Run Gate",
+    "Service Catalog Entity Quality Packet",
+    "Catalog Ownership Orphan Reconcile",
+    "Catalog API Surface Packet",
+    "TechDocs Freshness Coverage Packet",
+    "Developer Portal Permission Policy Packet",
+    "Kubernetes Plugin Visibility Packet",
+    "Template Action Authorization Gate",
+    "Platform Scorecard Rule Packet",
+    "Developer Experience Survey Packet",
+    "DORA Metrics Team Packet",
+    "Deployment Frequency Receipt",
+    "Change Failure Rate Packet",
+    "Lead Time For Changes Packet",
+    "MTTR Recovery Metric Packet",
+    "Devcontainer Environment Packet",
+    "API Standards OpenAPI Lint Gate",
+    "Event API AsyncAPI Lint Gate",
+    "Self Service Request Fulfillment Packet",
+    "Platform Capability Adoption Packet",
+    "Service Maturity Scorecard Packet",
+    "Repository Ruleset Compliance Packet",
+    "CODEOWNERS Ownership Review Packet"
+  ],
+  "updated_at": "2026-06-10T01:19:27Z"
+}

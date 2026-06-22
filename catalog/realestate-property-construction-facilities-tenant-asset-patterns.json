@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.realestate_property_construction_facilities_tenant_asset_patterns.v1",
+  "patterns": [
+    "Listing Compliance Publish Packet",
+    "Offer Disclosure Deadline Packet",
+    "Rent Roll Reconciliation Packet",
+    "Lease Abstract Obligation Packet",
+    "Tenant Screening Adverse Action Packet",
+    "Move-In Condition Packet",
+    "Move-Out Security Deposit Packet",
+    "Tenant Maintenance Request SLA Packet",
+    "Reasonable Accommodation Request Packet",
+    "Lease Renewal Notice Packet",
+    "Rent Delinquency Payment Plan Packet",
+    "Construction RFI Response Due Packet",
+    "Construction Submittal Review Gate Packet",
+    "Construction Change Order Exposure Packet",
+    "Construction Daily Log Safety Packet",
+    "Construction Punch List Closeout Packet",
+    "BIM BCF Issue Packet",
+    "IFC Model Handover Packet",
+    "COBie Asset Handover Packet",
+    "BMS Point Mapping Packet",
+    "HVAC Alarm Fault Triage Packet",
+    "IAQ Exception Review Packet",
+    "Demand Response Event Packet",
+    "Warranty Claim Evidence Packet",
+    "Capex Renewal Prioritization Packet"
+  ],
+  "updated_at": "2026-06-10T04:05:43Z"
+}

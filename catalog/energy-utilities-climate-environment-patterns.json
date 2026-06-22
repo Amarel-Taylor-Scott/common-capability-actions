@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.energy_utilities_climate_environment_patterns.v1",
+  "patterns": [
+    "Green Button Interval Data Import",
+    "Customer Energy Data Authorization Gate",
+    "ENERGY STAR Portfolio Meter Sync",
+    "ENERGY STAR Benchmark Alert Packet",
+    "EIA Balancing Authority Demand Snapshot",
+    "EIA Power Generation Emissions Snapshot",
+    "Load Forecast Weather Feature Packet",
+    "OpenADR Demand Response Event Gate",
+    "Elexon Balancing Market Snapshot",
+    "Grid Frequency And Demand Event Packet",
+    "NERC Reliability Standard Evidence Pack",
+    "Critical Infrastructure Access Review Gate",
+    "NOAA Climate Observation Snapshot",
+    "NASA POWER Renewable Resource Feature Packet",
+    "GHG Scope 1 Scope 2 Inventory Packet",
+    "Scope 2 Market Location Reconcile",
+    "eGRID Emissions Factor Refresh",
+    "REC Claim Review Gate",
+    "Green Power Market Claim Packet",
+    "EPA ECHO Facility Compliance Snapshot",
+    "EPA AQS Air Quality Data Ingest",
+    "AirNow Air Quality Alert Packet",
+    "GHGRP Facility Emissions Snapshot",
+    "USGS Water Measurement Snapshot",
+    "Permit Limit Exceedance Review Gate"
+  ],
+  "updated_at": "2026-06-09T23:09:00Z"
+}

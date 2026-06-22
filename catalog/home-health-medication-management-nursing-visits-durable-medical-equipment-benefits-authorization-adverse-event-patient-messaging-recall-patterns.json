@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.home_health_medication_management_nursing_visits_durable_medical_equipment_benefits_authorization_adverse_event_patient_messaging_recall_patterns.v1",
+  "patterns": [
+    "Home Health Start-Of-Care Medication Reconciliation Packet",
+    "Home Health Plan-Of-Care Medication Order Packet",
+    "Skilled Nursing Medication Teach-Back Packet",
+    "PRN Medication Use Monitor Packet",
+    "Home Health High-Risk Medication Fall Packet",
+    "Home Health Insulin Glucose Monitor Packet",
+    "Home Health Anticoagulant Monitor Packet",
+    "Home Health Wound Medication Supply Packet",
+    "Home Health Injection Training Packet",
+    "Home Health Medication Adherence Barrier Packet",
+    "Nursing Visit Medication Administration Observation Packet",
+    "Missed Visit Medication Risk Packet",
+    "Vital Sign Medication Escalation Packet",
+    "Oxygen Equipment Medication Safety Packet",
+    "Nebulizer Supply Medication Packet",
+    "Mobility Device Fall Medication Packet",
+    "Home Health Eligibility Plan Packet",
+    "Home Health DME Coverage Coordination Packet",
+    "Home Health Service Authorization Packet",
+    "Home Health DME Prior Authorization Packet",
+    "Home Visit Medication Error Packet",
+    "Home Health Device Drug Adverse Event Packet",
+    "Home Health Visit Medication Reminder Packet",
+    "Caregiver Medication Instruction Packet",
+    "Home Health Drug Device Supply Recall Packet"
+  ],
+  "updated_at": "2026-06-10T15:15:32Z"
+}

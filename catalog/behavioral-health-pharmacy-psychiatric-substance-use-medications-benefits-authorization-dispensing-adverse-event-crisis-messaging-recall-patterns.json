@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.behavioral_health_pharmacy_psychiatric_substance_use_medications_benefits_authorization_dispensing_adverse_event_crisis_messaging_recall_patterns.v1",
+  "patterns": [
+    "Psychiatric Medication History Packet",
+    "Diagnosis Medication Goal Review Packet",
+    "Antidepressant Start Monitoring Packet",
+    "Antidepressant Suicidality Watch Period Packet",
+    "Serotonin Syndrome Interaction Packet",
+    "Antipsychotic Metabolic Monitoring Packet",
+    "Antipsychotic Dementia Use Boundary Packet",
+    "Clozapine ANC Monitoring Packet",
+    "Clozapine Constipation Myocarditis Seizure Safety Packet",
+    "Lithium Level Monitoring Packet",
+    "Lithium Toxicity Escalation Packet",
+    "Valproate Liver Pregnancy Risk Packet",
+    "Stimulant Blood Pressure Misuse Monitoring Packet",
+    "Benzodiazepine Short-Term Taper Packet",
+    "OUD Medication History Packet",
+    "Buprenorphine Follow-Up Packet",
+    "Methadone Coordination Packet",
+    "Naloxone Access Education Packet",
+    "Alcohol Use Disorder Medication Packet",
+    "Suicide Risk Escalation Packet",
+    "Crisis Line Message Boundary Packet",
+    "Mental Health Substance Use Coverage Packet",
+    "Psychiatric Medication Prior Authorization Packet",
+    "Psychiatric Drug Event Packet",
+    "Psychiatric Drug Device Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T13:54:40Z"
+}

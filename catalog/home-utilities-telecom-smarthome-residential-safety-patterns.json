@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.home_utilities_telecom_smarthome_residential_safety_patterns.v1",
+  "patterns": [
+    "Home Service Estimate Scope Authorization Packet",
+    "Lead Safe Renovation RRP Packet",
+    "Mold Moisture Cleanup Triage Packet",
+    "Radon Test Mitigation Packet",
+    "Smoke Alarm Installation Test Packet",
+    "Carbon Monoxide Generator Safety Packet",
+    "Home Energy Assessment Retrofit Packet",
+    "Smart Thermostat Rebate Setup Packet",
+    "Disaster Power Outage Home Safety Packet",
+    "Utility Outage Notification Restoration Credit Packet",
+    "Utility High Bill Usage Investigation Packet",
+    "Utility Payment Arrangement Disconnect Notice Packet",
+    "Utility Meter Access Service Order Packet",
+    "Broadband Consumer Label Offer Packet",
+    "Broadband Install Premise Access Packet",
+    "Speed Performance Complaint Packet",
+    "Telecom Equipment Return Billing Packet",
+    "Cable TV Billing Package Change Packet",
+    "CPNI Account Auth Packet",
+    "Number Porting Unlock Packet",
+    "Emergency 911 Outage Escalation Packet",
+    "Smart Home IoT Device Security Setup Packet",
+    "Smart Home Camera Audio Privacy Handoff Packet",
+    "Residential Recall Appliance Remedy Packet",
+    "Home Fire Escape Plan Packet"
+  ],
+  "updated_at": "2026-06-10T05:47:31Z"
+}

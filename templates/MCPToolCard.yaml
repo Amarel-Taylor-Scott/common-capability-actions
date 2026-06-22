@@ -1,0 +1,10 @@
+kind: MCPToolCard
+name: example-mcp-tool
+capability_action_id: example.action
+interface: MCP tool
+input_schema: ExampleRequest.v1
+output_schema: ExampleReceipt.v1
+safety:
+  read_only_default: true
+  secrets_required: false
+  human_review_required_for_external_effects: true

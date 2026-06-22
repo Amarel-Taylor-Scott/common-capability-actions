@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.education_campus_grants_research_patterns.v1",
+  "patterns": [
+    "Roster Sync OneRoster Packet",
+    "Course Section Membership Delta Receipt",
+    "LTI Tool Launch Security Packet",
+    "LTI Grade Passback Approval Gate",
+    "Classroom Assignment Material Publish Gate",
+    "Student Submission Return Feedback Gate",
+    "Gradebook Result Reconciliation Packet",
+    "Guardian Invitation Scope Gate",
+    "Learning Analytics Caliper Event Normalize",
+    "Early Warning Learning Activity Signal",
+    "LMS Course Copy Backup Progress Receipt",
+    "Student Account Lifecycle Gate",
+    "Room Resource Calendar Reservation Guard",
+    "Digital Accessibility Course Content Audit",
+    "FERPA Disclosure Consent Review Gate",
+    "Education Record Access Amendment Packet",
+    "Institution Program Outcome Snapshot",
+    "IPEDS Peer Benchmark Packet",
+    "Grant Opportunity Discovery Normalize Receipt",
+    "Grant Application Package Intake Hash",
+    "Grant Submission Approval Gate",
+    "NIH Award Portfolio Monitor",
+    "ORCID Profile Public Record Verify",
+    "DOI Metadata Publication Resolve",
+    "Organization Affiliation ROR Reconcile"
+  ],
+  "updated_at": "2026-06-10T06:52:00Z"
+}

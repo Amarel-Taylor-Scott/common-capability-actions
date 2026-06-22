@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.radiology_interventional_imaging_pharmacy_contrast_medications_sedation_handoffs_device_supplies_benefits_authorization_adverse_event_patient_messaging_recall_patterns.v1",
+  "patterns": [
+    "Contrast Allergy History Packet",
+    "Renal Function Contrast Screen Packet",
+    "Metformin Contrast Hold Resume Packet",
+    "Iodinated Contrast Dose Packet",
+    "Gadolinium Contrast Risk Packet",
+    "Contrast Premedication Protocol Packet",
+    "Acute Contrast Reaction Response Packet",
+    "Delayed Contrast Reaction Follow-Up Packet",
+    "MRI Implant Device Safety Screen Packet",
+    "Gadolinium Patient Instruction Packet",
+    "Low-Osmolality Contrast Substitution Packet",
+    "Oral Contrast Prep Instruction Packet",
+    "IR Sedation Medication Handoff Packet",
+    "IR Anticoagulant Hold Resume Packet",
+    "IR Post-Procedure Pain Nausea Packet",
+    "Radiology Sedation Reversal Agent Readiness Packet",
+    "Power Injector Supply Packet",
+    "Catheter Wire Lot Traceability Packet",
+    "Radiopharmaceutical Identity Packet",
+    "Nuclear Medicine Extravasation Event Packet",
+    "Imaging Contrast Coverage Packet",
+    "Advanced Imaging Prior Authorization Packet",
+    "Contrast Device Event Packet",
+    "Post-Contrast Instruction Message Packet",
+    "Contrast Device Supply Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T14:26:26Z"
+}

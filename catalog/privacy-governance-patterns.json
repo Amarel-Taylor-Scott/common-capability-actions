@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.privacy_governance_patterns.v1",
+  "patterns": [
+    "consent preference receipt",
+    "GPC signal enforcement gate",
+    "consent mode signal gateway",
+    "cookie banner audit snapshot",
+    "data subject request intake",
+    "DSAR identity verification pack",
+    "data subject access export pack",
+    "erasure request impact review",
+    "rectification request reconcile",
+    "processing activity record snapshot",
+    "data retention policy snapshot",
+    "retention deletion job receipt",
+    "legal hold retention override gate",
+    "DLP classification batch",
+    "PII redaction transform receipt",
+    "sensitive data discovery snapshot",
+    "data residency region policy check",
+    "cross-border transfer assessment pack",
+    "vendor subprocessor change monitor",
+    "breach incident notification clock",
+    "privacy notice change diff",
+    "data lineage privacy impact pack",
+    "dataset access purpose check",
+    "training data privacy filter",
+    "DLP alert triage route"
+  ],
+  "updated_at": "2026-06-09T19:48:27Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.long_term_care_pharmacy_skilled_nursing_medication_management_transitions_benefits_authorization_adverse_event_patient_messaging_recall_patterns.v1",
+  "patterns": [
+    "SNF Admission Medication Reconciliation Packet",
+    "SNF Part A Consolidated Billing Medication Packet",
+    "SNF Discharge Medication Handoff Packet",
+    "MDS Medication Assessment Packet",
+    "PDPM NTA Medication Evidence Packet",
+    "Resident Medication Profile Packet",
+    "Fall-Risk Medication Review Packet",
+    "Long-Term Care Renal Dose Monitor Packet",
+    "Consultant Pharmacist Monthly MRR Packet",
+    "Consultant Pharmacist Irregularity Follow-Up Packet",
+    "Gradual Dose Reduction Psychotropic Review Packet",
+    "LTC Anticoagulant Monitoring Packet",
+    "LTC Antibiotic Stewardship Review Packet",
+    "Pain Opioid Bowel Regimen Packet",
+    "Crush / Alternative Formulation Packet",
+    "LTC Emergency Box Audit Packet",
+    "LTC Controlled Substance Reconciliation Packet",
+    "LTC Part D Transition Fill Packet",
+    "SNF Discharge Coverage Transition Packet",
+    "LTC Noncovered Drug Prior Authorization Packet",
+    "LTC Suspected Adverse Drug Event Packet",
+    "LTC Medication Error Root-Cause Packet",
+    "Family Medication Change Notice Packet",
+    "Facility Prescriber Clarification Request Packet",
+    "LTC Unit-Dose Cart Recall Packet"
+  ],
+  "updated_at": "2026-06-10T15:00:43Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.knowledge_rag_retrieval_patterns.v1",
+  "patterns": [
+    "Repository Connector Manifest Packet",
+    "Document ACL Inheritance Packet",
+    "Delta Sync Tombstone Packet",
+    "Document Partition Extraction Packet",
+    "OCR Multimodal Ingest Packet",
+    "Chunking Strategy Receipt",
+    "Embedding Model Version Packet",
+    "Vector Index Schema Packet",
+    "Hybrid Retrieval Policy Packet",
+    "Metadata Filter ACL Gate",
+    "Reindex Backfill Plan Packet",
+    "Search Relevance Judgment Packet",
+    "Query Rewrite Expansion Packet",
+    "Rerank Policy Packet",
+    "RAG Context Pack Receipt",
+    "Citation Coverage Grounding Packet",
+    "Retrieval Eval Dataset Packet",
+    "Ragas Metric Report Packet",
+    "Semantic Cache Invalidation Packet",
+    "Dedup Canonical Document Packet",
+    "PII Secret Redaction Index Gate",
+    "Knowledge Graph Entity Link Packet",
+    "Document Deletion Tombstone Packet",
+    "Retrieval Latency Cost SLO Packet",
+    "RAG Feedback Review Packet"
+  ],
+  "updated_at": "2026-06-10T02:06:07Z"
+}

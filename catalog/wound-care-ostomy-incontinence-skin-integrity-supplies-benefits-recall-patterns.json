@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.wound_care_ostomy_incontinence_skin_integrity_supplies_benefits_recall_patterns.v1",
+  "patterns": [
+    "Wound Care Intake Assessment Packet",
+    "Pressure Injury Risk Packet",
+    "Wound Dressing Order Packet",
+    "Negative Pressure Wound Therapy Packet",
+    "Wound Infection Escalation Packet",
+    "Wound Debridement Referral Packet",
+    "Diabetic Foot Ulcer Packet",
+    "Wound Care Home Health Visit Packet",
+    "Wound Photo Measurement Boundary Packet",
+    "Wound Supplies Reorder Packet",
+    "Ostomy Preoperative Education Packet",
+    "Ostomy Pouching System Fit Packet",
+    "Peristomal Skin Issue Packet",
+    "Ostomy Supplies Reorder Packet",
+    "Ostomy Leakage Escalation Packet",
+    "Incontinence Intake Assessment Packet",
+    "Absorbent Supplies Packet",
+    "Catheter Supply Packet",
+    "Incontinence Skin Breakdown Prevention Packet",
+    "Moisture Associated Skin Damage Packet",
+    "Turning Repositioning Schedule Packet",
+    "Barrier Cream Protocol Packet",
+    "Medicare Wound Dressing Coverage Packet",
+    "Medicaid Wound Ostomy Incontinence Supplies Packet",
+    "Wound Ostomy Supply Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T09:50:47Z"
+}

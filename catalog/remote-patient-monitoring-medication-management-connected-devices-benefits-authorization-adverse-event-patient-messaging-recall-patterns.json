@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.remote_patient_monitoring_medication_management_connected_devices_benefits_authorization_adverse_event_patient_messaging_recall_patterns.v1",
+  "patterns": [
+    "RPM Patient Device Onboarding Consent Packet",
+    "Connected Device Identity Match Packet",
+    "RPM Device Data Quality Gap Packet",
+    "RPM Threshold Protocol Configuration Packet",
+    "RPM Medication Parameter Escalation Packet",
+    "Connected Blood Pressure Cuff Medication Packet",
+    "Connected Weight Scale Diuretic Packet",
+    "Connected Pulse Ox Respiratory Medication Packet",
+    "Connected Glucose Meter Insulin Packet",
+    "Connected Wearable Arrhythmia Medication Packet",
+    "Digital Health Observation Mapping Packet",
+    "Digital Health Software Update Validation Packet",
+    "Remote Monitoring Coverage Packet",
+    "RPM Chronic Care Linkage Packet",
+    "Connected Device Prior Authorization Packet",
+    "Telehealth RPM Service Authorization Packet",
+    "RPM Device Reading Safety Event Packet",
+    "RPM Medication Adjustment Event Packet",
+    "RPM Device Cybersecurity Safety Packet",
+    "Abnormal RPM Reading Patient Message Packet",
+    "RPM Device Setup Reminder Packet",
+    "RPM Medication Adherence Prompt Packet",
+    "Connected Device Recall Notice Packet",
+    "Sensor App Safety Alert Packet",
+    "Digital Health Data Privacy Access Review Packet"
+  ],
+  "updated_at": "2026-06-10T15:22:13Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.ai_governance_eval_risk_patterns.v1",
+  "patterns": [
+    "NIST AI RMF Mapping Packet",
+    "AI RMF Playbook Action Register",
+    "Generative AI Profile Risk Register Packet",
+    "ISO 42001 AIMS Control Packet",
+    "EU AI Act Role Risk Classification Packet",
+    "AI System Inventory Model Card Packet",
+    "AI Impact Assessment Approval Gate",
+    "Model Risk Effective Challenge Packet",
+    "Third Party Model Supplier Due Diligence Packet",
+    "Eval Dataset Card Lineage Packet",
+    "OpenAI Evals Run Receipt",
+    "Inspect Task Scoring Packet",
+    "HELM Benchmark Selection Packet",
+    "MLCommons AILuminate Report Packet",
+    "NIST Dioptra Testbed Job Packet",
+    "Fairness Metric Threshold Packet",
+    "Adversarial Robustness Regression Packet",
+    "OWASP LLM Top 10 Threat Model Packet",
+    "MITRE ATLAS Technique Mapping Packet",
+    "Prompt Injection Regression Suite Packet",
+    "Model Release Approval Gate",
+    "High Risk AI Human Oversight Gate",
+    "Post Deployment Monitoring Drift Packet",
+    "AI Incident Rollback Packet",
+    "AI System Card Evidence Packet"
+  ],
+  "updated_at": "2026-06-10T00:49:24Z"
+}

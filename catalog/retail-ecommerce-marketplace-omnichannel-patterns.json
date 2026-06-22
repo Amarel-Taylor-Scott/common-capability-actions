@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.retail_ecommerce_marketplace_omnichannel_patterns.v1",
+  "patterns": [
+    "Product Catalog Schema Validate",
+    "Product Identifier GTIN Digital Link Check",
+    "Merchandising Structured Data Packet",
+    "Price Promotion Approval Gate",
+    "Inventory Availability Multichannel Snapshot",
+    "Inventory Adjustment Approval Gate",
+    "Store Pickup Availability Receipt",
+    "Order Intake Normalize Receipt",
+    "Order Risk Review Packet",
+    "Payment Authorization Capture Gate",
+    "Order Fulfillment Allocation Packet",
+    "Shipment Tracking Customer Promise Packet",
+    "Return Authorization Policy Gate",
+    "Refund Approval Receipt",
+    "Chargeback Dispute Evidence Packet",
+    "Marketplace Listing Publish Readiness Gate",
+    "Marketplace Offer Quantity Sync Receipt",
+    "Amazon SP-API Order Sync Receipt",
+    "eBay Inventory Offer Publish Gate",
+    "Google Merchant Product Feed Validate",
+    "POS Online Order Reconciliation",
+    "Customer Profile Order History Snapshot",
+    "Loyalty Promotion Eligibility Check",
+    "Product Review Return Reason Trend Packet",
+    "Retail Webhook Event Replay Idempotency Check"
+  ],
+  "updated_at": "2026-06-10T05:34:00Z"
+}

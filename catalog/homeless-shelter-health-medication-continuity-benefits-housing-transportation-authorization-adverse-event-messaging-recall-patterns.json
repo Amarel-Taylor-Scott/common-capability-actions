@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.homeless_shelter_health_medication_continuity_benefits_housing_transportation_authorization_adverse_event_messaging_recall_patterns.v1",
+  "patterns": [
+    "Shelter Intake Health Needs Packet",
+    "Homeless Community Health Center Referral Packet",
+    "Homeless Behavioral Health Crisis Resource Packet",
+    "Homeless Substance Use Treatment Referral Packet",
+    "Homeless Infectious Disease Follow-Up Packet",
+    "Shelter Health Consent Release Minimum-Necessary Packet",
+    "Shelter Care Gap Escalation Packet",
+    "Shelter Health Discharge Warm Handoff Packet",
+    "Homeless Medication List Reconciliation Packet",
+    "Homeless Medication Continuity Storage Packet",
+    "Homeless Refill Bridge Pharmacy Packet",
+    "Homeless High-Risk Medication Monitoring Packet",
+    "Homeless Medicaid Marketplace Coverage Packet",
+    "Homeless Coverage Appeal Evidence Packet",
+    "Homeless Prior Authorization Evidence Packet",
+    "Homeless CoC Referral Housing Status Packet",
+    "Homeless Housing Choice Voucher Navigation Packet",
+    "Homeless PATH Outreach Service Packet",
+    "Shelter Health Center Transportation Plan Packet",
+    "Shelter Pharmacy Pickup Transportation Packet",
+    "Homeless Specialty Referral Authorization Packet",
+    "Homeless Medication Reaction MedWatch Packet",
+    "Homeless Appointment Medication Reminder Packet",
+    "Homeless Medication Recall Shelter Notice Packet",
+    "Shelter Outbreak Notice Packet"
+  ],
+  "updated_at": "2026-06-10T16:32:13Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.correctional_health_medication_intake_injury_testing_benefits_authorization_adverse_event_messaging_recall_patterns.v1",
+  "patterns": [
+    "Correctional Health Intake Medical Screening Packet",
+    "Correctional Medication Continuity Reconciliation Packet",
+    "Correctional Chronic Condition Care Plan Packet",
+    "Correctional Mental Health Suicide Risk Referral Packet",
+    "Correctional Substance Use Withdrawal MOUD Packet",
+    "Correctional Infectious Disease Screening Packet",
+    "Jail Booking Medication Property Transfer Packet",
+    "Segregation Health Round Packet",
+    "Correctional Specialty Referral Request Packet",
+    "Correctional Emergency Response Handoff Packet",
+    "Incarcerated Patient Consent Release Privacy Packet",
+    "Observed Medication Administration Packet",
+    "Controlled Medication Count Discrepancy Packet",
+    "Correctional Formulary Substitution Review Packet",
+    "Release Medication Supply Packet",
+    "Correctional Respiratory Symptom Test Packet",
+    "Correctional Intake STI Bloodborne Referral Packet",
+    "Release Health Coverage Navigation Packet",
+    "Correctional Nonformulary Medication Authorization Packet",
+    "Offsite Specialty Transport Authorization Packet",
+    "Custody Medication Reaction Packet",
+    "Injury Use-Of-Force Health Review Packet",
+    "Release Care Instruction Message Packet",
+    "Custody Medication Recall Packet",
+    "Community Care Warm Handoff Packet"
+  ],
+  "updated_at": "2026-06-10T16:13:38Z"
+}

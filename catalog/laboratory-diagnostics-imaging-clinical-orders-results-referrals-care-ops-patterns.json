@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.laboratory_diagnostics_imaging_clinical_orders_results_referrals_care_ops_patterns.v1",
+  "patterns": [
+    "Laboratory Order Medical Necessity Packet",
+    "Laboratory Specimen Collection Label Packet",
+    "Laboratory Accession Chain Of Custody Packet",
+    "Laboratory CLIA Quality Control Exception Packet",
+    "Laboratory Reference Range Interpretation Packet",
+    "Laboratory Critical Value Escalation Packet",
+    "External Reference Lab Sendout Packet",
+    "Patient Laboratory Result Release Packet",
+    "Imaging Order Appropriateness Packet",
+    "Imaging Prior Authorization Scheduling Packet",
+    "Imaging Contrast Allergy Kidney Screen Packet",
+    "Imaging Radiation Safety Consent Packet",
+    "MRI Implant Safety Packet",
+    "Imaging Incidental Finding Follow-Up Packet",
+    "Imaging Record Release Packet",
+    "Clinical Order Provider Validation Packet",
+    "Standing Order Protocol Packet",
+    "Clinical Order Change Cancellation Packet",
+    "Patient Preparation Instruction Packet",
+    "Abnormal Result Follow-Up Packet",
+    "Diagnostic Result Correction Addendum Packet",
+    "Diagnostic Result FHIR Exchange Packet",
+    "Specialist Referral Intake Packet",
+    "Closed-Loop Referral Status Packet",
+    "Care Operations Diagnostic Recall Packet"
+  ],
+  "updated_at": "2026-06-10T09:03:03Z"
+}

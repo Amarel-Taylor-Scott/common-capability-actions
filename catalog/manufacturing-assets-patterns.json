@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.manufacturing_assets_patterns.v1",
+  "patterns": [
+    "BOM Version Control Packet",
+    "Routing Work Center Packet",
+    "Manufacturing Work Order Release Packet",
+    "Material Availability Packet",
+    "Production Schedule Capacity Packet",
+    "Component Issue Consumption Packet",
+    "Operation Start Complete Packet",
+    "Scrap Rework Packet",
+    "Finished Goods Receipt Packet",
+    "Lot Serial Genealogy Packet",
+    "Inspection Plan Packet",
+    "In-Process Inspection Result Packet",
+    "Nonconformance CAPA Packet",
+    "Calibration Compliance Packet",
+    "Asset Master Packet",
+    "Preventive Maintenance Schedule Packet",
+    "Maintenance Work Order Triage Packet",
+    "Spare Parts Reservation Packet",
+    "Downtime Root Cause Packet",
+    "Safety Lockout Packet",
+    "Field Service Work Order Dispatch Packet",
+    "Technician Route Schedule Packet",
+    "Service Visit Completion Packet",
+    "Customer Asset Service History Packet",
+    "Asset Lifecycle Cost Packet"
+  ],
+  "updated_at": "2026-06-10T03:13:19Z"
+}

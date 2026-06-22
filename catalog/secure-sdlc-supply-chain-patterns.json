@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.secure_sdlc_supply_chain_patterns.v1",
+  "patterns": [
+    "SSDF Practice Mapping Packet",
+    "Secure Design Threat Model Gate",
+    "Secure Code Review Receipt",
+    "Secrets Scan Premerge Gate",
+    "SAST Findings Triage Packet",
+    "Release Security Checklist Gate",
+    "Dependency Graph Inventory Packet",
+    "Dependabot Alert Triage Packet",
+    "Renovate Update Policy Packet",
+    "OSV Scanner Result Reconcile",
+    "Transitive Dependency Reachability Packet",
+    "License Policy Review Packet",
+    "CycloneDX SPDX Generation Packet",
+    "SBOM Diff Release Gate",
+    "CSAF VEX Publication Packet",
+    "SLSA Build Provenance Packet",
+    "in-toto Attestation Verify Gate",
+    "GitHub Artifact Attestation Packet",
+    "Sigstore Cosign Signature Verify Gate",
+    "Rekor Transparency Log Inclusion Packet",
+    "OCI Image Digest Promotion Gate",
+    "npm Package Provenance Gate",
+    "PyPI Trusted Publishing Gate",
+    "OpenSSF Scorecard Policy Packet",
+    "Package Analysis Behavior Packet"
+  ],
+  "updated_at": "2026-06-10T01:11:37Z"
+}

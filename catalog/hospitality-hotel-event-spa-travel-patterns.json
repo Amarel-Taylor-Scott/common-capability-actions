@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.hospitality_hotel_event_spa_travel_patterns.v1",
+  "patterns": [
+    "Accessible Room Inventory Assignment Packet",
+    "Service Animal Policy Response Packet",
+    "Fire-Safe Lodging Registry Packet",
+    "Total Price Resort Fee Disclosure Packet",
+    "Payment Card Incidental Authorization Packet",
+    "Housekeeping Turnover Quality Safety Packet",
+    "Bed Bug Guest Room Response Packet",
+    "Legionella Water Management Packet",
+    "Pool Spa MAHC Operations Packet",
+    "Hotel Energy Water Benchmark Packet",
+    "Indoor Air Quality Guest Comfort Packet",
+    "Lost Found Guest Property Chain Packet",
+    "Guest Privacy Preference Minimization Packet",
+    "Guest Service Recovery Refund Comp Packet",
+    "Guest Injury Incident Report Packet",
+    "Capacity Egress Life Safety Packet",
+    "Accessible Seating Assistive Listening Packet",
+    "Ticket Fee Disclosure Packet",
+    "Event Emergency Weather Action Packet",
+    "Spa Treatment Consent Contraindication Packet",
+    "Hot Tub Chemical Log Packet",
+    "Fitness Equipment Room Safety Packet",
+    "Travel Advisory Health Packet",
+    "Air Disruption Hotel Voucher Packet",
+    "Identity Document Travel Preflight Packet"
+  ],
+  "updated_at": "2026-06-10T05:25:12Z"
+}

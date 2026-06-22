@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.laundry_drycleaning_textile_uniform_locker_pickupdelivery_patterns.v1",
+  "patterns": [
+    "Laundry Order Intake Care Label Packet",
+    "Wash Fold Sorting Preference Packet",
+    "Laundry Stain Treatment Consent Packet",
+    "Laundry Lost Damaged Item Claim Packet",
+    "Laundry Subscription Pickup Billing Packet",
+    "Laundry Payment Refund Dispute Packet",
+    "Laundry Water Discharge Housekeeping Packet",
+    "Dry Cleaning Garment Care Label Acceptance Packet",
+    "Dry Cleaning Perc Solvent Air Rule Packet",
+    "Dry Cleaning Spotting Chemical SDS PPE Packet",
+    "Dry Cleaning Preexisting Damage Discoloration Packet",
+    "Dry Cleaning Specialty Item Flammability Packet",
+    "Healthcare Linen Infection Control Packet",
+    "Soiled Linen Biohazard Transport Packet",
+    "Textile Repair Alteration Measurement Packet",
+    "Textile Inventory Barcode EPCIS Packet",
+    "Uniform Employee Issue Return Packet",
+    "Uniform PPE Flame-Resistant Care Packet",
+    "Uniform Size Fit Role Assignment Packet",
+    "Uniform Soiled Biohazard Return Packet",
+    "Smart Locker Access Release Packet",
+    "Locker Failed Pickup Exception Packet",
+    "Locker Accessibility Placement Packet",
+    "Pickup Delivery Route Window Proof Packet",
+    "Pickup Delivery Driver Handoff Chain Packet"
+  ],
+  "updated_at": "2026-06-10T07:12:50Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.ambulatory_primarycare_transitions_remote_monitoring_benefits_authorization_recall_patterns.v1",
+  "patterns": [
+    "Ambulatory Clinic Medication Review Packet",
+    "Collaborative Practice Protocol Packet",
+    "Outpatient Antibiotic Stewardship Packet",
+    "Ambulatory Lab Follow-Up Medication Packet",
+    "Immunization Medication Screening Packet",
+    "Chronic Care Management Medication Packet",
+    "Diabetes Medication Follow-Up Packet",
+    "Hypertension Medication Follow-Up Packet",
+    "Primary Care Polypharmacy Deprescribing Packet",
+    "Primary Care Adherence Care Plan Packet",
+    "Post-Discharge Medication Reconciliation Packet",
+    "Discharge Follow-Up Call Medication Packet",
+    "ED To Primary Care Medication Packet",
+    "Referral Prescription Handoff Packet",
+    "Blood Pressure Medication Alert Packet",
+    "Glucose Medication Alert Packet",
+    "Device Data Medication Review Packet",
+    "Telehealth Medication Check-In Packet",
+    "Sample Medication Log Packet",
+    "Clinic Administered Medication Packet",
+    "Part B Part D Site Of Care Packet",
+    "Chronic Care Management Consent Packet",
+    "Outpatient Medication Prior Authorization Packet",
+    "Quantity Limit Exception Packet",
+    "Outpatient Medication Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T10:46:54Z"
+}

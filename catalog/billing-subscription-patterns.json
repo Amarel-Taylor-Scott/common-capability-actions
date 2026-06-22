@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.billing_subscription_patterns.v1",
+  "patterns": [
+    "Product Price Catalog Packet",
+    "Subscription Lifecycle State Packet",
+    "Checkout Purchase Confirmation Packet",
+    "Entitlement Provisioning Packet",
+    "Usage Meter Event Packet",
+    "Usage Aggregation Reconciliation Packet",
+    "Invoice Lifecycle Control Packet",
+    "Invoice Payment Failure Packet",
+    "Dunning Revenue Recovery Packet",
+    "Trial Conversion Guardrail Packet",
+    "Plan Upgrade Downgrade Packet",
+    "Proration Credit Adjustment Packet",
+    "Discount Coupon Policy Packet",
+    "Tax Currency Localization Packet",
+    "Payment Method Update Packet",
+    "Webhook Idempotency Packet",
+    "Subscription Cancellation Retention Packet",
+    "Pause Resume Access Packet",
+    "Customer Portal Policy Packet",
+    "Refund Credit Note Packet",
+    "Entitlement Audit Drift Packet",
+    "Revenue Recognition Export Packet",
+    "Contract Commit Credit Packet",
+    "Seat Quantity True-Up Packet",
+    "Renewal Risk Alert Packet"
+  ],
+  "updated_at": "2026-06-10T02:51:04Z"
+}

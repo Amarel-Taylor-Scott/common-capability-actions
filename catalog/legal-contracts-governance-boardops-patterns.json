@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.legal_contracts_governance_boardops_patterns.v1",
+  "patterns": [
+    "Contract Intake Triage Packet",
+    "NDA Request Approval Gate",
+    "Contract Template Version Policy Check",
+    "Contract Clause Extract Risk Register",
+    "Contract Redline Diff Review Packet",
+    "Contract Metadata Obligation Index",
+    "Contract Renewal Notice Monitor",
+    "eSignature Recipient Authority Preflight",
+    "Signature Request Send Approval Gate",
+    "Signed Agreement Archive Custody Receipt",
+    "Legal Hold Preservation Packet",
+    "Matter Privilege Access Review",
+    "Outside Counsel Guideline Review Packet",
+    "Legal Invoice Matter Budget Review",
+    "Contract To Purchase Order Linkage Check",
+    "Supplier Contract Risk Register",
+    "Public Contract OCDS Schema Validate",
+    "Board Agenda Packet Assembly",
+    "Board Minutes Approval Packet",
+    "Board Resolution Execution Receipt",
+    "Corporate Entity Profile Snapshot",
+    "Officer Director Registry Snapshot",
+    "SEC EDGAR Filing Diff Receipt",
+    "Annual Report Deadline Monitor",
+    "Open Source License Obligation Packet"
+  ],
+  "updated_at": "2026-06-10T03:43:17Z"
+}

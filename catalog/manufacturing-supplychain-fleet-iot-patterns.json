@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.manufacturing_supplychain_fleet_iot_patterns.v1",
+  "patterns": [
+    "Production Order Release Gate",
+    "Work Instruction Version Receipt",
+    "Machine State MTConnect Snapshot",
+    "OPC UA Tag Map Conformance Check",
+    "OEE Event Rollup Receipt",
+    "Quality Nonconformance Intake Packet",
+    "Batch Lot Genealogy Trace Receipt",
+    "Maintenance Condition Monitor Alert",
+    "PLC Change Approval Packet",
+    "ICS Security Profile Gap Packet",
+    "EPCIS Event Capture Validate",
+    "GS1 CBV Disposition Transition Check",
+    "PO ASN Invoice Match Receipt",
+    "Supplier Shipment Delay Risk Packet",
+    "Recall Traceability Packet",
+    "Inventory Cycle Count Reconciliation",
+    "Pick Pack Ship Exception Packet",
+    "Receiving Putaway Slotting Receipt",
+    "Cold Chain Sensor Excursion Packet",
+    "Field Service Work Order Dispatch Route Packet",
+    "Technician Parts Readiness Check",
+    "Vehicle Position ETA Realtime Packet",
+    "Geofence Departure Arrival Receipt",
+    "IoT Device Telemetry Ingest Validate",
+    "Sparkplug Birth Death Session Monitor"
+  ],
+  "updated_at": "2026-06-10T04:58:00Z"
+}

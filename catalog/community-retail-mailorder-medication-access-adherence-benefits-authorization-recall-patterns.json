@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.community_retail_mailorder_medication_access_adherence_benefits_authorization_recall_patterns.v1",
+  "patterns": [
+    "Community Prescription Intake Triage Packet",
+    "New Prescription Counseling Packet",
+    "Refill Request Resolution Packet",
+    "Drug Interaction Allergy Review Packet",
+    "Controlled Substance Due Diligence Packet",
+    "Outpatient Antibiotic Counseling Packet",
+    "Retail Vaccine Walk-In Screening Packet",
+    "Point Of Sale Reject Triage Packet",
+    "Retail Inventory Substitution Shortage Packet",
+    "Medication Disposal Takeback Packet",
+    "Retail Adverse Event Report Routing Packet",
+    "OTC Drug Interaction Screening Packet",
+    "Mail-Order Enrollment Address Verification Packet",
+    "Mail-Order Shipment Temperature Exception Packet",
+    "Lost Delayed Package Resolution Packet",
+    "Ninety-Day Supply Alignment Packet",
+    "Patient Assistance Screening Packet",
+    "Copay Savings Eligibility Packet",
+    "Prior Fill Bridge Packet",
+    "Retail Refill Gap Outreach Packet",
+    "Retail Synchronization Follow-Up Packet",
+    "Medication Pickup Reminder Packet",
+    "Part D Formulary Cost Review Packet",
+    "Retail Prior Authorization Follow-Up Packet",
+    "Patient Lot Recall Notice Packet"
+  ],
+  "updated_at": "2026-06-10T10:53:25Z"
+}

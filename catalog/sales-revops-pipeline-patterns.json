@@ -1,0 +1,31 @@
+{
+  "schema": "common-capability-actions.sales_revops_pipeline_patterns.v1",
+  "patterns": [
+    "Account Research Source Packet",
+    "ICP Fit Scoring Packet",
+    "Company Firmographic Enrichment Packet",
+    "Contact Enrichment Provenance Packet",
+    "Email Phone Consent Optout Packet",
+    "Prospect List Dedupe Packet",
+    "CRM Lead Contact Merge Packet",
+    "Lead To Account Match Packet",
+    "Account Hierarchy Buying Committee Packet",
+    "Owner Assignment Territory Packet",
+    "Pipeline Stage Policy Packet",
+    "Stale Opportunity Next Step Packet",
+    "Pipeline Forecast Receipt Packet",
+    "Campaign Member Attribution Packet",
+    "Sales Activity Sync Packet",
+    "Sequence Enrollment Approval Packet",
+    "Outbound Reply Draft Review Packet",
+    "Meeting Booking Handoff Packet",
+    "Account Signal Monitor Packet",
+    "Buyer Intent Signal Review Packet",
+    "RevOps Field Mapping Packet",
+    "CRM Required Field Completeness Packet",
+    "Territory Conflict Resolution Packet",
+    "Proposal Quote Handoff Packet",
+    "Pipeline Quality Scorecard Packet"
+  ],
+  "updated_at": "2026-06-10T02:24:19Z"
+}
