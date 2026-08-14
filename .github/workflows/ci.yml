@@ -13,18 +13,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Validate catalog JSON parses
-        run: |
-          python - <<'PY'
-          import json, glob, sys
-          bad = 0
-          for f in glob.glob("catalog/**/*.json", recursive=True) + glob.glob("schemas/**/*.json", recursive=True):
-              try:
-                  json.load(open(f))
-              except Exception as e:
-                  print(f"INVALID: {f}: {e}"); bad += 1
-          print(f"validated {len(glob.glob('catalog/**/*.json', recursive=True))} catalog json files")
-          sys.exit(1 if bad else 0)
-          PY
+      - name: Install validation dependencies
+        run: python -m pip install -r requirements-dev.txt pytest
+      - name: Validate schemas, JSONL, and CSV projection
+        run: python scripts/validate_catalog.py
+      - name: Run tests
+        run: pytest -q
       - name: Compile generator scripts
-        run: python -m compileall -q .agent || true
+        run: python -m compileall -q .agent scripts tests

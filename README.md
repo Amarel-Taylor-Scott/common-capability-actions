@@ -27,3 +27,17 @@ Primary artifacts:
 - `reports/`: ranked findings and pattern summaries
 - `sources/`: source ledger and notes
 - `.agent/`: loop state, receipts, and blocker ledger
+
+Validate every schema, JSONL record, conditional secret policy, score total,
+ordering invariant, and CSV projection locally:
+
+```bash
+python -m pip install -r requirements-dev.txt
+python scripts/validate_catalog.py
+pytest -q
+```
+
+`security_policy.secrets_required` is always boolean. Conditional availability
+is represented separately as `secrets_condition` using the constrained
+`depends_on_<condition>` vocabulary; a condition implies
+`secrets_required: true`.

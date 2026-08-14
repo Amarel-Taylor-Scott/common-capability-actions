@@ -45,6 +45,10 @@
       "required": ["secrets_required", "forbidden"],
       "properties": {
         "secrets_required": {"type": "boolean"},
+        "secrets_condition": {
+          "type": "string",
+          "pattern": "^depends_on_[a-z0-9_]+$"
+        },
         "forbidden": {"type": "array", "items": {"type": "string"}}
       },
       "additionalProperties": true
