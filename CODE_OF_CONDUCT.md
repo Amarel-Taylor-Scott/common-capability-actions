@@ -15,7 +15,7 @@ publishing others' private information.
 
 ## Enforcement
 
-Report abuse to **amarel.taylor.s@gmail.com**. All complaints will be reviewed
+Report abuse through [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/common-capability-actions/security/advisories/new). All complaints will be reviewed
 and investigated promptly and fairly.
 
 Adapted from the [Contributor Covenant](https://www.contributor-covenant.org), v2.1.

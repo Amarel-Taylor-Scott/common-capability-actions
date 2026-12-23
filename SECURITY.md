@@ -10,5 +10,5 @@ this repository.
 ## Reporting
 
 If you find a committed secret, a catalog entry that leaks private data, or any
-other concern, please email **amarel.taylor.s@gmail.com** rather than opening a
+other concern, please use [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/common-capability-actions/security/advisories/new) rather than opening a
 public issue.
