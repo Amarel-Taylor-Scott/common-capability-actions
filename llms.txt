@@ -1,0 +1,16 @@
+# common-capability-actions
+
+> Evidence-first catalog of worker/cloud/K8s/MCP/LLM-tool capability-action candidates across industry verticals.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/common-capability-actions/blob/main/README.md): what it is and how to use it
+
+## Parts
+
+- [validate_catalog.py](https://github.com/Amarel-Taylor-Scott/common-capability-actions/blob/main/scripts/validate_catalog.py): Strict schema and projection validation for the capability catalogue. File scripts/validate_catalog.py.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/common-capability-actions/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/common-capability-actions/blob/main/graph/connections.jsonl): what belongs to what

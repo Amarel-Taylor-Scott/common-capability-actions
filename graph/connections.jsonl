@@ -1,0 +1,9 @@
+{"from": "github:Amarel-Taylor-Scott/common-capability-actions/catalog", "to": "github:Amarel-Taylor-Scott/common-capability-actions", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/common-capability-actions/reports", "to": "github:Amarel-Taylor-Scott/common-capability-actions", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/common-capability-actions/schemas", "to": "github:Amarel-Taylor-Scott/common-capability-actions", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/common-capability-actions/scripts", "to": "github:Amarel-Taylor-Scott/common-capability-actions", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/common-capability-actions/scripts/validate_catalog.py", "to": "github:Amarel-Taylor-Scott/common-capability-actions", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/common-capability-actions/sources", "to": "github:Amarel-Taylor-Scott/common-capability-actions", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/common-capability-actions/templates", "to": "github:Amarel-Taylor-Scott/common-capability-actions", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/common-capability-actions/tests", "to": "github:Amarel-Taylor-Scott/common-capability-actions", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/common-capability-actions/use-cases", "to": "github:Amarel-Taylor-Scott/common-capability-actions", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
